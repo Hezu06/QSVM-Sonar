@@ -1,0 +1,9 @@
+Target,Mode,QSVM,Matched RBF,Delta,A SE,A p,B CI low,B CI high,C CI low,C CI high
+top3 [selected map labels],Fixed prep,95.1,93.79,1.3103,1.9117,0.4963,-0.4138,3.2414,-0.6081,3.0986
+top3 [selected map labels],P2 refit,92.9,92.83,0.069,2.0949,0.9739,-1.381,1.519,-1.1724,1.3014
+top3 [selected matched-RBF labels],Fixed prep,91.17,93.1,-1.931,2.3224,0.4097,-4.2759,0.4138,-5.0676,0.7432
+top3 [selected matched-RBF labels],P2 refit,92.0,93.38,-1.3793,2.172,0.5283,-3.2414,0.4138,-3.0769,0.2759
+top10 [selected map labels],Fixed prep,93.24,91.38,1.8621,1.6274,0.2581,0.4828,3.4483,0.6207,3.0875
+top10 [selected map labels],P2 refit,92.07,91.72,0.3448,1.8547,0.8533,-0.8966,1.6552,-0.8904,1.5972
+top10 [selected matched-RBF labels],Fixed prep,92.97,92.97,0.0,1.9494,1.0,-1.6552,1.6552,-1.0274,1.4685
+top10 [selected matched-RBF labels],P2 refit,92.14,91.38,0.7586,1.8561,0.6845,-0.3448,1.931,0.1351,1.5278

@@ -1,0 +1,7 @@
+Kernel,Rank,Directions in null space,Share of r_lambda^2 from null space (%),Directions with lambda < lam,Share of r_lambda^2 from those directions (%)
+Linear,6,139,100.0,139,100.0
+Polynomial (d=3),56,89,75.4,103,91.2
+Gaussian RBF,145,0,0.0,14,44.5
+Quantum Kernel,145,0,0.0,1,0.0
+Identity (no information),145,0,0.0,0,0.0
+Random Wishart (n=20 features),20,125,100.0,125,100.0

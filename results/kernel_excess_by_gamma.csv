@@ -1,0 +1,5 @@
+gamma,CKA observed,Null mean,Null SD,Excess,Excess / Null SD,Quantum minus RBF (observed),Quantum minus RBF null SD,Quantum minus RBF / SD,Permutations
+0.39,0.1442,0.0275,0.009,0.1167,13.0,0.0131,0.009,1.5,2000
+1.301,0.1321,0.0446,0.0082,0.0875,10.7,0.0251,0.0082,3.1,2000
+1.0,0.1342,0.0396,0.0085,0.0946,11.1,0.023,0.0085,2.7,2000
+2.0,0.1284,0.0538,0.0075,0.0745,10.0,0.0289,0.0075,3.9,2000

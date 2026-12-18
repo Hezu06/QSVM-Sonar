@@ -1,0 +1,5 @@
+Family,Config,CV Mean (%),Holdout Acc (%),Holdout F1 (%)
+RBF,"{'C': 10, 'gamma': 2.0}",80.69,85.71,85.48
+Polynomial,"{'degree': 2, 'C': 2, 'gamma': 'scale', 'coef0': 0.0}",80.0,79.37,79.28
+Linear,{'C': 0.5},77.24,71.43,71.36
+Quantum,{'C': 5.0},75.17,80.95,80.91

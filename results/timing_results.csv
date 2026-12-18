@@ -1,0 +1,10 @@
+Quantity,Value
+samples simulated,145
+repetitions,5
+"state-vector time, median (s)",0.303
+"state-vector time, min-max (s)",0.300-0.307
+circuits per second (median),479.3
+"cached kernel time, median (s)",0.0012
+cached total incl. states (s),0.304
+naive pairwise estimate (s),43.6
+speedup factor,143.0

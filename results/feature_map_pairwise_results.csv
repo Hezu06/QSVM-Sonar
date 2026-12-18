@@ -1,0 +1,11 @@
+A,B,A mean (%),B mean (%),Diff (pp),t,p,Nadeau-Bengio p
+"Ring ZZ, 2 reps",Polynomial,79.31,78.62,0.69,0.25,0.8149,0.8757
+"Ring ZZ, 2 reps",RBF,79.31,72.42,6.89,2.39,0.0752,0.1863
+"Ring ZZ, 2 reps","RBF (C only), gamma=4.00 (ring match)",79.31,76.55,2.76,0.784,0.4771,0.629
+"Ring ZZ, 2 reps","RBF (C only), gamma=1.30 (full-map match)",79.31,81.38,-2.07,-0.689,0.5288,0.6699
+"Ring ZZ, 2 reps","RBF (C only), gamma=2.00 (tuned)",79.31,77.93,1.38,0.589,0.5875,0.7146
+"Adjacent ZZ, 1 rep (proposed)","RBF (C only), gamma=1.30 (full-map match)",74.48,81.38,-6.9,-1.907,0.1293,0.2726
+"Adjacent ZZ, 1 rep (proposed)",Polynomial,74.48,78.62,-4.14,-1.237,0.2837,0.4559
+Full ZZ (15 pairs),Polynomial,75.86,78.62,-2.76,-0.492,0.6484,0.7593
+"Ring ZZ, 2 reps","Adjacent ZZ, 1 rep (proposed)",79.31,74.48,4.83,2.064,0.108,0.2409
+"Ring ZZ, 2 reps",Full ZZ (15 pairs),79.31,75.86,3.45,0.79,0.4735,0.6261

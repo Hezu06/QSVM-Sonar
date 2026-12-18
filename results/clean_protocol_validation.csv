@@ -1,0 +1,5 @@
+Model,inner_refit_sensitivity mean (%),clean_protocol mean (%),Delta (pp),Match
+Quantum (C only),76.69,76.69,0.0,True
+"RBF tuned (C,gamma)",75.1,75.1,0.0,True
+"Polynomial (d,C,gamma)",75.59,75.59,0.0,True
+Linear (C),75.59,75.59,0.0,True

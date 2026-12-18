@@ -1,0 +1,451 @@
+Model,Seed,Fold,Selected,Inner val mean (%),Outer fold acc (%)
+Quantum (C only),42,0,{'C': 5.0},79.35,72.41
+Quantum (C only),42,1,{'C': 5.0},81.92,65.52
+Quantum (C only),42,2,{'C': 0.5},72.46,72.41
+Quantum (C only),42,3,{'C': 1.0},83.59,68.97
+Quantum (C only),42,4,{'C': 10.0},79.24,75.86
+Quantum (C only),43,0,{'C': 2.0},75.07,82.76
+Quantum (C only),43,1,{'C': 5.0},80.94,72.41
+Quantum (C only),43,2,{'C': 10.0},77.54,62.07
+Quantum (C only),43,3,{'C': 10.0},76.67,93.1
+Quantum (C only),43,4,{'C': 5.0},71.49,89.66
+Quantum (C only),44,0,{'C': 0.5},81.09,79.31
+Quantum (C only),44,1,{'C': 0.5},74.24,79.31
+Quantum (C only),44,2,{'C': 10.0},80.98,82.76
+Quantum (C only),44,3,{'C': 1.0},75.87,65.52
+Quantum (C only),44,4,{'C': 5.0},75.76,79.31
+Quantum (C only),45,0,{'C': 10.0},77.57,75.86
+Quantum (C only),45,1,{'C': 10.0},74.93,82.76
+Quantum (C only),45,2,{'C': 5.0},75.91,75.86
+Quantum (C only),45,3,{'C': 1.0},76.7,75.86
+Quantum (C only),45,4,{'C': 10.0},81.01,75.86
+Quantum (C only),46,0,{'C': 0.5},80.18,72.41
+Quantum (C only),46,1,{'C': 10.0},73.26,82.76
+Quantum (C only),46,2,{'C': 10.0},84.46,58.62
+Quantum (C only),46,3,{'C': 0.5},75.04,86.21
+Quantum (C only),46,4,{'C': 10.0},73.22,82.76
+Quantum (C only),47,0,{'C': 10.0},73.37,79.31
+Quantum (C only),47,1,{'C': 10.0},81.85,65.52
+Quantum (C only),47,2,{'C': 2.0},79.28,75.86
+Quantum (C only),47,3,{'C': 2.0},78.48,79.31
+Quantum (C only),47,4,{'C': 10.0},74.96,68.97
+Quantum (C only),48,0,{'C': 0.5},79.31,65.52
+Quantum (C only),48,1,{'C': 5.0},82.79,72.41
+Quantum (C only),48,2,{'C': 10.0},67.21,96.55
+Quantum (C only),48,3,{'C': 2.0},78.48,79.31
+Quantum (C only),48,4,{'C': 10.0},79.31,75.86
+Quantum (C only),49,0,{'C': 2.0},71.52,93.1
+Quantum (C only),49,1,{'C': 2.0},75.83,82.76
+Quantum (C only),49,2,{'C': 1.0},73.26,79.31
+Quantum (C only),49,3,{'C': 10.0},81.96,75.86
+Quantum (C only),49,4,{'C': 10.0},76.85,75.86
+Quantum (C only),50,0,{'C': 10.0},68.99,86.21
+Quantum (C only),50,1,{'C': 0.5},77.57,79.31
+Quantum (C only),50,2,{'C': 10.0},77.5,65.52
+Quantum (C only),50,3,{'C': 2.0},75.0,62.07
+Quantum (C only),50,4,{'C': 10.0},75.83,82.76
+Quantum (C only),51,0,{'C': 5.0},82.75,68.97
+Quantum (C only),51,1,{'C': 10.0},81.92,72.41
+Quantum (C only),51,2,{'C': 2.0},77.64,75.86
+Quantum (C only),51,3,{'C': 1.0},81.09,75.86
+Quantum (C only),51,4,{'C': 0.5},74.06,89.66
+"RBF tuned (C,gamma)",42,0,"{'C': 10, 'gamma': 1.0}",79.42,72.41
+"RBF tuned (C,gamma)",42,1,"{'C': 5, 'gamma': 1.0}",81.96,65.52
+"RBF tuned (C,gamma)",42,2,"{'C': 10, 'gamma': 0.1}",75.94,79.31
+"RBF tuned (C,gamma)",42,3,"{'C': 0.5, 'gamma': 0.1}",80.98,72.41
+"RBF tuned (C,gamma)",42,4,"{'C': 50, 'gamma': 0.3}",79.24,68.97
+"RBF tuned (C,gamma)",43,0,"{'C': 50, 'gamma': 'scale'}",81.09,79.31
+"RBF tuned (C,gamma)",43,1,"{'C': 1, 'gamma': 2.0}",83.51,72.41
+"RBF tuned (C,gamma)",43,2,"{'C': 10, 'gamma': 1.0}",80.11,72.41
+"RBF tuned (C,gamma)",43,3,"{'C': 50, 'gamma': 1.0}",77.61,82.76
+"RBF tuned (C,gamma)",43,4,"{'C': 5, 'gamma': 0.1}",79.35,79.31
+"RBF tuned (C,gamma)",44,0,"{'C': 2, 'gamma': 0.3}",81.92,72.41
+"RBF tuned (C,gamma)",44,1,"{'C': 1, 'gamma': 2.0}",78.55,79.31
+"RBF tuned (C,gamma)",44,2,"{'C': 5, 'gamma': 2.0}",78.44,75.86
+"RBF tuned (C,gamma)",44,3,"{'C': 1, 'gamma': 1.0}",77.57,75.86
+"RBF tuned (C,gamma)",44,4,"{'C': 50, 'gamma': 0.1}",78.41,72.41
+"RBF tuned (C,gamma)",45,0,"{'C': 1, 'gamma': 0.1}",79.35,72.41
+"RBF tuned (C,gamma)",45,1,"{'C': 0.5, 'gamma': 0.1}",80.07,82.76
+"RBF tuned (C,gamma)",45,2,"{'C': 10, 'gamma': 1.0}",81.01,75.86
+"RBF tuned (C,gamma)",45,3,"{'C': 2, 'gamma': 2.0}",78.48,79.31
+"RBF tuned (C,gamma)",45,4,"{'C': 5, 'gamma': 1.0}",82.79,72.41
+"RBF tuned (C,gamma)",46,0,"{'C': 1, 'gamma': 1.0}",81.05,72.41
+"RBF tuned (C,gamma)",46,1,"{'C': 2, 'gamma': 0.03}",81.88,68.97
+"RBF tuned (C,gamma)",46,2,"{'C': 10, 'gamma': 1.0}",85.36,65.52
+"RBF tuned (C,gamma)",46,3,"{'C': 50, 'gamma': 1.0}",80.14,72.41
+"RBF tuned (C,gamma)",46,4,"{'C': 0.5, 'gamma': 2.0}",76.63,86.21
+"RBF tuned (C,gamma)",47,0,"{'C': 2, 'gamma': 0.03}",75.04,72.41
+"RBF tuned (C,gamma)",47,1,"{'C': 50, 'gamma': 'scale'}",84.46,68.97
+"RBF tuned (C,gamma)",47,2,"{'C': 5, 'gamma': 2.0}",80.07,82.76
+"RBF tuned (C,gamma)",47,3,"{'C': 5, 'gamma': 1.0}",81.92,82.76
+"RBF tuned (C,gamma)",47,4,"{'C': 5, 'gamma': 1.0}",80.14,79.31
+"RBF tuned (C,gamma)",48,0,"{'C': 2, 'gamma': 0.01}",81.09,62.07
+"RBF tuned (C,gamma)",48,1,"{'C': 10, 'gamma': 3.0}",80.25,79.31
+"RBF tuned (C,gamma)",48,2,"{'C': 50, 'gamma': 1.0}",78.41,82.76
+"RBF tuned (C,gamma)",48,3,"{'C': 1, 'gamma': 3.0}",77.61,79.31
+"RBF tuned (C,gamma)",48,4,"{'C': 0.5, 'gamma': 0.03}",80.14,62.07
+"RBF tuned (C,gamma)",49,0,"{'C': 10, 'gamma': 0.01}",74.17,79.31
+"RBF tuned (C,gamma)",49,1,"{'C': 50, 'gamma': 3.0}",80.14,79.31
+"RBF tuned (C,gamma)",49,2,"{'C': 2, 'gamma': 0.1}",77.64,75.86
+"RBF tuned (C,gamma)",49,3,"{'C': 50, 'gamma': 'scale'}",79.38,62.07
+"RBF tuned (C,gamma)",49,4,"{'C': 0.5, 'gamma': 2.0}",78.41,68.97
+"RBF tuned (C,gamma)",50,0,"{'C': 2, 'gamma': 3.0}",77.5,79.31
+"RBF tuned (C,gamma)",50,1,"{'C': 50, 'gamma': 'scale'}",83.59,62.07
+"RBF tuned (C,gamma)",50,2,"{'C': 5, 'gamma': 2.0}",78.3,72.41
+"RBF tuned (C,gamma)",50,3,"{'C': 2, 'gamma': 0.1}",75.94,75.86
+"RBF tuned (C,gamma)",50,4,"{'C': 50, 'gamma': 'scale'}",81.88,86.21
+"RBF tuned (C,gamma)",51,0,"{'C': 50, 'gamma': 2.0}",82.72,79.31
+"RBF tuned (C,gamma)",51,1,"{'C': 50, 'gamma': 1.0}",84.57,72.41
+"RBF tuned (C,gamma)",51,2,"{'C': 2, 'gamma': 0.01}",79.31,72.41
+"RBF tuned (C,gamma)",51,3,"{'C': 2, 'gamma': 3.0}",83.62,82.76
+"RBF tuned (C,gamma)",51,4,"{'C': 5, 'gamma': 2.0}",73.22,86.21
+RBF C only gamma=1.30,42,0,"{'C': 5, 'gamma': 1.3}",78.55,72.41
+RBF C only gamma=1.30,42,1,"{'C': 5, 'gamma': 1.3}",80.25,68.97
+RBF C only gamma=1.30,42,2,"{'C': 0.5, 'gamma': 1.3}",71.63,75.86
+RBF C only gamma=1.30,42,3,"{'C': 5, 'gamma': 1.3}",78.44,93.1
+RBF C only gamma=1.30,42,4,"{'C': 10, 'gamma': 1.3}",78.41,82.76
+RBF C only gamma=1.30,43,0,"{'C': 5, 'gamma': 1.3}",81.12,82.76
+RBF C only gamma=1.30,43,1,"{'C': 5, 'gamma': 1.3}",80.94,75.86
+RBF C only gamma=1.30,43,2,"{'C': 10, 'gamma': 1.3}",79.28,72.41
+RBF C only gamma=1.30,43,3,"{'C': 10, 'gamma': 1.3}",77.61,86.21
+RBF C only gamma=1.30,43,4,"{'C': 2, 'gamma': 1.3}",76.7,86.21
+RBF C only gamma=1.30,44,0,"{'C': 0.5, 'gamma': 1.3}",80.22,72.41
+RBF C only gamma=1.30,44,1,"{'C': 2, 'gamma': 1.3}",79.38,86.21
+RBF C only gamma=1.30,44,2,"{'C': 10, 'gamma': 1.3}",78.44,79.31
+RBF C only gamma=1.30,44,3,"{'C': 50, 'gamma': 1.3}",78.44,75.86
+RBF C only gamma=1.30,44,4,"{'C': 5, 'gamma': 1.3}",78.41,79.31
+RBF C only gamma=1.30,45,0,"{'C': 5, 'gamma': 1.3}",77.61,79.31
+RBF C only gamma=1.30,45,1,"{'C': 5, 'gamma': 1.3}",79.2,86.21
+RBF C only gamma=1.30,45,2,"{'C': 5, 'gamma': 1.3}",78.48,68.97
+RBF C only gamma=1.30,45,3,"{'C': 10, 'gamma': 1.3}",78.51,82.76
+RBF C only gamma=1.30,45,4,"{'C': 5, 'gamma': 1.3}",83.62,75.86
+RBF C only gamma=1.30,46,0,"{'C': 1, 'gamma': 1.3}",79.35,68.97
+RBF C only gamma=1.30,46,1,"{'C': 50, 'gamma': 1.3}",77.5,86.21
+RBF C only gamma=1.30,46,2,"{'C': 50, 'gamma': 1.3}",83.62,62.07
+RBF C only gamma=1.30,46,3,"{'C': 5, 'gamma': 1.3}",80.14,79.31
+RBF C only gamma=1.30,46,4,"{'C': 10, 'gamma': 1.3}",75.72,82.76
+RBF C only gamma=1.30,47,0,"{'C': 10, 'gamma': 1.3}",73.26,86.21
+RBF C only gamma=1.30,47,1,"{'C': 5, 'gamma': 1.3}",80.98,68.97
+RBF C only gamma=1.30,47,2,"{'C': 5, 'gamma': 1.3}",80.11,79.31
+RBF C only gamma=1.30,47,3,"{'C': 2, 'gamma': 1.3}",80.18,79.31
+RBF C only gamma=1.30,47,4,"{'C': 5, 'gamma': 1.3}",78.41,82.76
+RBF C only gamma=1.30,48,0,"{'C': 5, 'gamma': 1.3}",76.81,72.41
+RBF C only gamma=1.30,48,1,"{'C': 50, 'gamma': 1.3}",80.25,79.31
+RBF C only gamma=1.30,48,2,"{'C': 5, 'gamma': 1.3}",74.09,86.21
+RBF C only gamma=1.30,48,3,"{'C': 2, 'gamma': 1.3}",75.83,82.76
+RBF C only gamma=1.30,48,4,"{'C': 5, 'gamma': 1.3}",77.61,75.86
+RBF C only gamma=1.30,49,0,"{'C': 2, 'gamma': 1.3}",72.39,89.66
+RBF C only gamma=1.30,49,1,"{'C': 50, 'gamma': 1.3}",79.24,79.31
+RBF C only gamma=1.30,49,2,"{'C': 5, 'gamma': 1.3}",75.91,89.66
+RBF C only gamma=1.30,49,3,"{'C': 5, 'gamma': 1.3}",77.57,72.41
+RBF C only gamma=1.30,49,4,"{'C': 0.5, 'gamma': 1.3}",78.41,68.97
+RBF C only gamma=1.30,50,0,"{'C': 50, 'gamma': 1.3}",73.3,79.31
+RBF C only gamma=1.30,50,1,"{'C': 2, 'gamma': 1.3}",80.94,75.86
+RBF C only gamma=1.30,50,2,"{'C': 2, 'gamma': 1.3}",78.3,75.86
+RBF C only gamma=1.30,50,3,"{'C': 2, 'gamma': 1.3}",75.83,75.86
+RBF C only gamma=1.30,50,4,"{'C': 5, 'gamma': 1.3}",80.11,82.76
+RBF C only gamma=1.30,51,0,"{'C': 5, 'gamma': 1.3}",82.68,86.21
+RBF C only gamma=1.30,51,1,"{'C': 5, 'gamma': 1.3}",84.53,79.31
+RBF C only gamma=1.30,51,2,"{'C': 5, 'gamma': 1.3}",74.06,65.52
+RBF C only gamma=1.30,51,3,"{'C': 10, 'gamma': 1.3}",83.62,86.21
+RBF C only gamma=1.30,51,4,"{'C': 5, 'gamma': 1.3}",71.49,82.76
+"Polynomial (d,C,gamma)",42,0,"{'degree': 2, 'C': 1, 'gamma': 'scale', 'coef0': 0.0}",76.85,82.76
+"Polynomial (d,C,gamma)",42,1,"{'degree': 2, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",76.81,72.41
+"Polynomial (d,C,gamma)",42,2,"{'degree': 3, 'C': 10, 'gamma': 0.1, 'coef0': 0.0}",77.61,75.86
+"Polynomial (d,C,gamma)",42,3,"{'degree': 3, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",81.88,72.41
+"Polynomial (d,C,gamma)",42,4,"{'degree': 2, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",76.67,75.86
+"Polynomial (d,C,gamma)",43,0,"{'degree': 2, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",75.07,79.31
+"Polynomial (d,C,gamma)",43,1,"{'degree': 2, 'C': 1, 'gamma': 'scale', 'coef0': 0.0}",83.59,65.52
+"Polynomial (d,C,gamma)",43,2,"{'degree': 3, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",79.31,82.76
+"Polynomial (d,C,gamma)",43,3,"{'degree': 3, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",74.13,75.86
+"Polynomial (d,C,gamma)",43,4,"{'degree': 3, 'C': 0.5, 'gamma': 0.1, 'coef0': 0.0}",80.22,79.31
+"Polynomial (d,C,gamma)",44,0,"{'degree': 3, 'C': 10, 'gamma': 0.1, 'coef0': 0.0}",81.85,72.41
+"Polynomial (d,C,gamma)",44,1,"{'degree': 2, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",74.2,82.76
+"Polynomial (d,C,gamma)",44,2,"{'degree': 2, 'C': 2, 'gamma': 'scale', 'coef0': 0.0}",75.87,82.76
+"Polynomial (d,C,gamma)",44,3,"{'degree': 3, 'C': 10, 'gamma': 0.1, 'coef0': 0.0}",81.05,72.41
+"Polynomial (d,C,gamma)",44,4,"{'degree': 3, 'C': 10, 'gamma': 0.1, 'coef0': 0.0}",81.81,72.41
+"Polynomial (d,C,gamma)",45,0,"{'degree': 2, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",79.38,68.97
+"Polynomial (d,C,gamma)",45,1,"{'degree': 2, 'C': 0.5, 'gamma': 0.1, 'coef0': 0.0}",76.63,82.76
+"Polynomial (d,C,gamma)",45,2,"{'degree': 2, 'C': 2, 'gamma': 'scale', 'coef0': 0.0}",73.3,82.76
+"Polynomial (d,C,gamma)",45,3,"{'degree': 3, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",78.44,75.86
+"Polynomial (d,C,gamma)",45,4,"{'degree': 2, 'C': 2, 'gamma': 'scale', 'coef0': 0.0}",77.61,86.21
+"Polynomial (d,C,gamma)",46,0,"{'degree': 2, 'C': 5, 'gamma': 'scale', 'coef0': 0.0}",77.64,75.86
+"Polynomial (d,C,gamma)",46,1,"{'degree': 3, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",80.18,75.86
+"Polynomial (d,C,gamma)",46,2,"{'degree': 2, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",80.18,68.97
+"Polynomial (d,C,gamma)",46,3,"{'degree': 2, 'C': 2, 'gamma': 'scale', 'coef0': 0.0}",79.38,75.86
+"Polynomial (d,C,gamma)",46,4,"{'degree': 2, 'C': 0.5, 'gamma': 0.1, 'coef0': 0.0}",74.09,82.76
+"Polynomial (d,C,gamma)",47,0,"{'degree': 3, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",76.78,79.31
+"Polynomial (d,C,gamma)",47,1,"{'degree': 2, 'C': 10, 'gamma': 'scale', 'coef0': 0.0}",81.85,62.07
+"Polynomial (d,C,gamma)",47,2,"{'degree': 3, 'C': 10, 'gamma': 0.1, 'coef0': 0.0}",78.37,89.66
+"Polynomial (d,C,gamma)",47,3,"{'degree': 2, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",79.31,68.97
+"Polynomial (d,C,gamma)",47,4,"{'degree': 2, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",77.5,72.41
+"Polynomial (d,C,gamma)",48,0,"{'degree': 2, 'C': 10, 'gamma': 'scale', 'coef0': 0.0}",81.05,65.52
+"Polynomial (d,C,gamma)",48,1,"{'degree': 3, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",79.46,72.41
+"Polynomial (d,C,gamma)",48,2,"{'degree': 3, 'C': 1, 'gamma': 'scale', 'coef0': 0.0}",71.59,75.86
+"Polynomial (d,C,gamma)",48,3,"{'degree': 3, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",79.38,82.76
+"Polynomial (d,C,gamma)",48,4,"{'degree': 2, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",79.31,65.52
+"Polynomial (d,C,gamma)",49,0,"{'degree': 3, 'C': 5, 'gamma': 'scale', 'coef0': 0.0}",76.7,89.66
+"Polynomial (d,C,gamma)",49,1,"{'degree': 2, 'C': 10, 'gamma': 'scale', 'coef0': 0.0}",78.41,72.41
+"Polynomial (d,C,gamma)",49,2,"{'degree': 2, 'C': 2, 'gamma': 0.1, 'coef0': 0.0}",75.91,72.41
+"Polynomial (d,C,gamma)",49,3,"{'degree': 2, 'C': 10, 'gamma': 'scale', 'coef0': 0.0}",79.38,68.97
+"Polynomial (d,C,gamma)",49,4,"{'degree': 2, 'C': 5, 'gamma': 0.1, 'coef0': 0.0}",74.17,75.86
+"Polynomial (d,C,gamma)",50,0,"{'degree': 2, 'C': 5, 'gamma': 0.1, 'coef0': 0.0}",74.17,75.86
+"Polynomial (d,C,gamma)",50,1,"{'degree': 2, 'C': 1, 'gamma': 'scale', 'coef0': 0.0}",78.37,75.86
+"Polynomial (d,C,gamma)",50,2,"{'degree': 2, 'C': 1, 'gamma': 'scale', 'coef0': 0.0}",74.17,75.86
+"Polynomial (d,C,gamma)",50,3,"{'degree': 3, 'C': 0.5, 'gamma': 0.1, 'coef0': 0.0}",76.81,79.31
+"Polynomial (d,C,gamma)",50,4,"{'degree': 2, 'C': 0.5, 'gamma': 'scale', 'coef0': 0.0}",81.05,72.41
+"Polynomial (d,C,gamma)",51,0,"{'degree': 2, 'C': 0.5, 'gamma': 0.1, 'coef0': 0.0}",77.64,68.97
+"Polynomial (d,C,gamma)",51,1,"{'degree': 2, 'C': 10, 'gamma': 'scale', 'coef0': 0.0}",73.3,82.76
+"Polynomial (d,C,gamma)",51,2,"{'degree': 2, 'C': 0.5, 'gamma': 0.1, 'coef0': 0.0}",81.92,62.07
+"Polynomial (d,C,gamma)",51,3,"{'degree': 2, 'C': 1, 'gamma': 'scale', 'coef0': 0.0}",79.42,62.07
+"Polynomial (d,C,gamma)",51,4,"{'degree': 2, 'C': 1, 'gamma': 0.1, 'coef0': 0.0}",72.39,89.66
+Linear (C),42,0,{'C': 0.5},78.51,82.76
+Linear (C),42,1,{'C': 0.1},78.51,72.41
+Linear (C),42,2,{'C': 50},74.24,75.86
+Linear (C),42,3,{'C': 0.1},80.11,72.41
+Linear (C),42,4,{'C': 0.1},73.19,75.86
+Linear (C),43,0,{'C': 0.1},76.78,79.31
+Linear (C),43,1,{'C': 0.1},80.22,62.07
+Linear (C),43,2,{'C': 0.5},77.57,75.86
+Linear (C),43,3,{'C': 5},71.59,82.76
+Linear (C),43,4,{'C': 0.5},77.64,79.31
+Linear (C),44,0,{'C': 0.5},76.74,75.86
+Linear (C),44,1,{'C': 0.5},74.2,79.31
+Linear (C),44,2,{'C': 0.1},75.87,75.86
+Linear (C),44,3,{'C': 0.1},76.74,72.41
+Linear (C),44,4,{'C': 0.1},77.5,75.86
+Linear (C),45,0,{'C': 1},79.35,72.41
+Linear (C),45,1,{'C': 0.1},79.24,82.76
+Linear (C),45,2,{'C': 0.5},75.91,79.31
+Linear (C),45,3,{'C': 0.1},77.57,79.31
+Linear (C),45,4,{'C': 0.5},77.57,79.31
+Linear (C),46,0,{'C': 0.1},75.83,75.86
+Linear (C),46,1,{'C': 0.1},79.31,68.97
+Linear (C),46,2,{'C': 0.1},79.28,68.97
+Linear (C),46,3,{'C': 2},80.25,72.41
+Linear (C),46,4,{'C': 2},74.06,82.76
+Linear (C),47,0,{'C': 0.5},76.78,72.41
+Linear (C),47,1,{'C': 0.1},77.61,58.62
+Linear (C),47,2,{'C': 0.1},77.54,75.86
+Linear (C),47,3,{'C': 5},75.0,68.97
+Linear (C),47,4,{'C': 0.5},74.93,79.31
+Linear (C),48,0,{'C': 0.1},80.18,62.07
+Linear (C),48,1,{'C': 50},75.18,79.31
+Linear (C),48,2,{'C': 10},71.45,93.1
+Linear (C),48,3,{'C': 0.1},74.17,89.66
+Linear (C),48,4,{'C': 0.1},80.98,62.07
+Linear (C),49,0,{'C': 0.1},74.17,79.31
+Linear (C),49,1,{'C': 2},72.36,72.41
+Linear (C),49,2,{'C': 1},76.78,75.86
+Linear (C),49,3,{'C': 0.5},76.74,72.41
+Linear (C),49,4,{'C': 5},74.13,75.86
+Linear (C),50,0,{'C': 0.5},74.17,68.97
+Linear (C),50,1,{'C': 5},71.52,82.76
+Linear (C),50,2,{'C': 0.1},73.26,72.41
+Linear (C),50,3,{'C': 0.5},72.54,82.76
+Linear (C),50,4,{'C': 2},79.31,72.41
+Linear (C),51,0,{'C': 0.5},75.0,72.41
+Linear (C),51,1,{'C': 0.5},71.52,89.66
+Linear (C),51,2,{'C': 10},78.44,65.52
+Linear (C),51,3,{'C': 0.5},78.51,65.52
+Linear (C),51,4,{'C': 0.5},70.69,89.66
+RBF C only gamma=4.00,42,0,"{'C': 1, 'gamma': 4.0}",75.11,72.41
+RBF C only gamma=4.00,42,1,"{'C': 1, 'gamma': 4.0}",80.22,68.97
+RBF C only gamma=4.00,42,2,"{'C': 1, 'gamma': 4.0}",68.08,68.97
+RBF C only gamma=4.00,42,3,"{'C': 2, 'gamma': 4.0}",75.87,86.21
+RBF C only gamma=4.00,42,4,"{'C': 2, 'gamma': 4.0}",78.37,86.21
+RBF C only gamma=4.00,43,0,"{'C': 2, 'gamma': 4.0}",77.64,75.86
+RBF C only gamma=4.00,43,1,"{'C': 1, 'gamma': 4.0}",80.11,65.52
+RBF C only gamma=4.00,43,2,"{'C': 2, 'gamma': 4.0}",77.54,72.41
+RBF C only gamma=4.00,43,3,"{'C': 2, 'gamma': 4.0}",73.26,79.31
+RBF C only gamma=4.00,43,4,"{'C': 1, 'gamma': 4.0}",76.56,86.21
+RBF C only gamma=4.00,44,0,"{'C': 2, 'gamma': 4.0}",78.44,86.21
+RBF C only gamma=4.00,44,1,"{'C': 2, 'gamma': 4.0}",77.64,79.31
+RBF C only gamma=4.00,44,2,"{'C': 5, 'gamma': 4.0}",75.87,75.86
+RBF C only gamma=4.00,44,3,"{'C': 1, 'gamma': 4.0}",71.52,79.31
+RBF C only gamma=4.00,44,4,"{'C': 2, 'gamma': 4.0}",77.5,72.41
+RBF C only gamma=4.00,45,0,"{'C': 1, 'gamma': 4.0}",75.8,75.86
+RBF C only gamma=4.00,45,1,"{'C': 2, 'gamma': 4.0}",74.96,82.76
+RBF C only gamma=4.00,45,2,"{'C': 2, 'gamma': 4.0}",75.8,68.97
+RBF C only gamma=4.00,45,3,"{'C': 1, 'gamma': 4.0}",72.43,79.31
+RBF C only gamma=4.00,45,4,"{'C': 1, 'gamma': 4.0}",81.05,86.21
+RBF C only gamma=4.00,46,0,"{'C': 1, 'gamma': 4.0}",73.3,75.86
+RBF C only gamma=4.00,46,1,"{'C': 10, 'gamma': 4.0}",73.19,82.76
+RBF C only gamma=4.00,46,2,"{'C': 5, 'gamma': 4.0}",80.25,62.07
+RBF C only gamma=4.00,46,3,"{'C': 10, 'gamma': 4.0}",75.87,72.41
+RBF C only gamma=4.00,46,4,"{'C': 2, 'gamma': 4.0}",75.83,79.31
+RBF C only gamma=4.00,47,0,"{'C': 5, 'gamma': 4.0}",71.52,86.21
+RBF C only gamma=4.00,47,1,"{'C': 2, 'gamma': 4.0}",74.06,62.07
+RBF C only gamma=4.00,47,2,"{'C': 2, 'gamma': 4.0}",76.7,75.86
+RBF C only gamma=4.00,47,3,"{'C': 1, 'gamma': 4.0}",75.0,75.86
+RBF C only gamma=4.00,47,4,"{'C': 5, 'gamma': 4.0}",70.58,75.86
+RBF C only gamma=4.00,48,0,"{'C': 5, 'gamma': 4.0}",76.78,72.41
+RBF C only gamma=4.00,48,1,"{'C': 2, 'gamma': 4.0}",78.51,75.86
+RBF C only gamma=4.00,48,2,"{'C': 2, 'gamma': 4.0}",66.3,82.76
+RBF C only gamma=4.00,48,3,"{'C': 1, 'gamma': 4.0}",79.35,75.86
+RBF C only gamma=4.00,48,4,"{'C': 1, 'gamma': 4.0}",80.14,72.41
+RBF C only gamma=4.00,49,0,"{'C': 5, 'gamma': 4.0}",71.56,82.76
+RBF C only gamma=4.00,49,1,"{'C': 2, 'gamma': 4.0}",80.11,79.31
+RBF C only gamma=4.00,49,2,"{'C': 0.5, 'gamma': 4.0}",69.78,82.76
+RBF C only gamma=4.00,49,3,"{'C': 2, 'gamma': 4.0}",77.54,68.97
+RBF C only gamma=4.00,49,4,"{'C': 1, 'gamma': 4.0}",78.44,72.41
+RBF C only gamma=4.00,50,0,"{'C': 5, 'gamma': 4.0}",77.54,75.86
+RBF C only gamma=4.00,50,1,"{'C': 2, 'gamma': 4.0}",75.8,86.21
+RBF C only gamma=4.00,50,2,"{'C': 1, 'gamma': 4.0}",77.39,75.86
+RBF C only gamma=4.00,50,3,"{'C': 5, 'gamma': 4.0}",68.99,62.07
+RBF C only gamma=4.00,50,4,"{'C': 1, 'gamma': 4.0}",75.83,79.31
+RBF C only gamma=4.00,51,0,"{'C': 5, 'gamma': 4.0}",80.98,65.52
+RBF C only gamma=4.00,51,1,"{'C': 1, 'gamma': 4.0}",81.99,75.86
+RBF C only gamma=4.00,51,2,"{'C': 2, 'gamma': 4.0}",72.36,72.41
+RBF C only gamma=4.00,51,3,"{'C': 2, 'gamma': 4.0}",81.05,82.76
+RBF C only gamma=4.00,51,4,"{'C': 2, 'gamma': 4.0}",72.36,82.76
+RBF C only gamma=2.00,42,0,"{'C': 2, 'gamma': 2.0}",77.72,75.86
+RBF C only gamma=2.00,42,1,"{'C': 10, 'gamma': 2.0}",79.38,72.41
+RBF C only gamma=2.00,42,2,"{'C': 1, 'gamma': 2.0}",69.82,79.31
+RBF C only gamma=2.00,42,3,"{'C': 10, 'gamma': 2.0}",79.35,82.76
+RBF C only gamma=2.00,42,4,"{'C': 5, 'gamma': 2.0}",78.37,86.21
+RBF C only gamma=2.00,43,0,"{'C': 5, 'gamma': 2.0}",80.22,79.31
+RBF C only gamma=2.00,43,1,"{'C': 1, 'gamma': 2.0}",83.51,72.41
+RBF C only gamma=2.00,43,2,"{'C': 5, 'gamma': 2.0}",79.28,72.41
+RBF C only gamma=2.00,43,3,"{'C': 5, 'gamma': 2.0}",74.13,86.21
+RBF C only gamma=2.00,43,4,"{'C': 1, 'gamma': 2.0}",75.8,86.21
+RBF C only gamma=2.00,44,0,"{'C': 0.5, 'gamma': 2.0}",79.35,72.41
+RBF C only gamma=2.00,44,1,"{'C': 1, 'gamma': 2.0}",78.55,79.31
+RBF C only gamma=2.00,44,2,"{'C': 5, 'gamma': 2.0}",78.44,75.86
+RBF C only gamma=2.00,44,3,"{'C': 2, 'gamma': 2.0}",75.8,75.86
+RBF C only gamma=2.00,44,4,"{'C': 1, 'gamma': 2.0}",77.43,75.86
+RBF C only gamma=2.00,45,0,"{'C': 2, 'gamma': 2.0}",76.7,75.86
+RBF C only gamma=2.00,45,1,"{'C': 2, 'gamma': 2.0}",78.33,82.76
+RBF C only gamma=2.00,45,2,"{'C': 2, 'gamma': 2.0}",78.48,65.52
+RBF C only gamma=2.00,45,3,"{'C': 2, 'gamma': 2.0}",78.48,79.31
+RBF C only gamma=2.00,45,4,"{'C': 2, 'gamma': 2.0}",81.05,79.31
+RBF C only gamma=2.00,46,0,"{'C': 1, 'gamma': 2.0}",78.48,72.41
+RBF C only gamma=2.00,46,1,"{'C': 50, 'gamma': 2.0}",74.02,82.76
+RBF C only gamma=2.00,46,2,"{'C': 50, 'gamma': 2.0}",84.49,65.52
+RBF C only gamma=2.00,46,3,"{'C': 50, 'gamma': 2.0}",78.44,75.86
+RBF C only gamma=2.00,46,4,"{'C': 0.5, 'gamma': 2.0}",76.63,86.21
+RBF C only gamma=2.00,47,0,"{'C': 5, 'gamma': 2.0}",73.26,86.21
+RBF C only gamma=2.00,47,1,"{'C': 1, 'gamma': 2.0}",80.07,62.07
+RBF C only gamma=2.00,47,2,"{'C': 5, 'gamma': 2.0}",80.07,82.76
+RBF C only gamma=2.00,47,3,"{'C': 2, 'gamma': 2.0}",80.22,79.31
+RBF C only gamma=2.00,47,4,"{'C': 10, 'gamma': 2.0}",75.8,79.31
+RBF C only gamma=2.00,48,0,"{'C': 10, 'gamma': 2.0}",75.94,75.86
+RBF C only gamma=2.00,48,1,"{'C': 2, 'gamma': 2.0}",79.35,75.86
+RBF C only gamma=2.00,48,2,"{'C': 10, 'gamma': 2.0}",74.09,86.21
+RBF C only gamma=2.00,48,3,"{'C': 2, 'gamma': 2.0}",76.74,82.76
+RBF C only gamma=2.00,48,4,"{'C': 50, 'gamma': 2.0}",77.61,62.07
+RBF C only gamma=2.00,49,0,"{'C': 10, 'gamma': 2.0}",72.46,86.21
+RBF C only gamma=2.00,49,1,"{'C': 50, 'gamma': 2.0}",78.41,82.76
+RBF C only gamma=2.00,49,2,"{'C': 2, 'gamma': 2.0}",73.3,86.21
+RBF C only gamma=2.00,49,3,"{'C': 10, 'gamma': 2.0}",75.8,72.41
+RBF C only gamma=2.00,49,4,"{'C': 0.5, 'gamma': 2.0}",78.41,68.97
+RBF C only gamma=2.00,50,0,"{'C': 2, 'gamma': 2.0}",75.8,75.86
+RBF C only gamma=2.00,50,1,"{'C': 1, 'gamma': 2.0}",79.2,79.31
+RBF C only gamma=2.00,50,2,"{'C': 5, 'gamma': 2.0}",78.3,72.41
+RBF C only gamma=2.00,50,3,"{'C': 1, 'gamma': 2.0}",74.09,75.86
+RBF C only gamma=2.00,50,4,"{'C': 5, 'gamma': 2.0}",79.28,82.76
+RBF C only gamma=2.00,51,0,"{'C': 50, 'gamma': 2.0}",82.72,79.31
+RBF C only gamma=2.00,51,1,"{'C': 2, 'gamma': 2.0}",81.99,79.31
+RBF C only gamma=2.00,51,2,"{'C': 0.5, 'gamma': 2.0}",74.13,65.52
+RBF C only gamma=2.00,51,3,"{'C': 5, 'gamma': 2.0}",81.88,82.76
+RBF C only gamma=2.00,51,4,"{'C': 5, 'gamma': 2.0}",73.22,86.21
+Ring ZZ 2 reps (C only),42,0,{'C': 0.5},74.13,72.41
+Ring ZZ 2 reps (C only),42,1,{'C': 5.0},74.28,72.41
+Ring ZZ 2 reps (C only),42,2,{'C': 1.0},67.25,72.41
+Ring ZZ 2 reps (C only),42,3,{'C': 1.0},75.87,86.21
+Ring ZZ 2 reps (C only),42,4,{'C': 5.0},75.07,75.86
+Ring ZZ 2 reps (C only),43,0,{'C': 1.0},75.04,75.86
+Ring ZZ 2 reps (C only),43,1,{'C': 1.0},77.46,68.97
+Ring ZZ 2 reps (C only),43,2,{'C': 5.0},77.5,62.07
+Ring ZZ 2 reps (C only),43,3,{'C': 2.0},73.19,82.76
+Ring ZZ 2 reps (C only),43,4,{'C': 0.5},73.26,86.21
+Ring ZZ 2 reps (C only),44,0,{'C': 1.0},81.88,86.21
+Ring ZZ 2 reps (C only),44,1,{'C': 1.0},72.5,86.21
+Ring ZZ 2 reps (C only),44,2,{'C': 1.0},78.44,75.86
+Ring ZZ 2 reps (C only),44,3,{'C': 0.5},74.96,72.41
+Ring ZZ 2 reps (C only),44,4,{'C': 10.0},76.7,68.97
+Ring ZZ 2 reps (C only),45,0,{'C': 2.0},75.91,65.52
+Ring ZZ 2 reps (C only),45,1,{'C': 2.0},77.46,82.76
+Ring ZZ 2 reps (C only),45,2,{'C': 10.0},74.17,82.76
+Ring ZZ 2 reps (C only),45,3,{'C': 5.0},71.59,86.21
+Ring ZZ 2 reps (C only),45,4,{'C': 2.0},74.09,75.86
+Ring ZZ 2 reps (C only),46,0,{'C': 5.0},77.61,72.41
+Ring ZZ 2 reps (C only),46,1,{'C': 2.0},73.3,82.76
+Ring ZZ 2 reps (C only),46,2,{'C': 1.0},78.44,65.52
+Ring ZZ 2 reps (C only),46,3,{'C': 1.0},75.83,93.1
+Ring ZZ 2 reps (C only),46,4,{'C': 1.0},74.96,82.76
+Ring ZZ 2 reps (C only),47,0,{'C': 0.5},74.96,72.41
+Ring ZZ 2 reps (C only),47,1,{'C': 1.0},83.73,65.52
+Ring ZZ 2 reps (C only),47,2,{'C': 1.0},76.78,72.41
+Ring ZZ 2 reps (C only),47,3,{'C': 2.0},74.24,79.31
+Ring ZZ 2 reps (C only),47,4,{'C': 2.0},70.65,75.86
+Ring ZZ 2 reps (C only),48,0,{'C': 2.0},75.87,86.21
+Ring ZZ 2 reps (C only),48,1,{'C': 1.0},77.5,72.41
+Ring ZZ 2 reps (C only),48,2,{'C': 10.0},66.3,89.66
+Ring ZZ 2 reps (C only),48,3,{'C': 5.0},76.81,89.66
+Ring ZZ 2 reps (C only),48,4,{'C': 10.0},78.37,79.31
+Ring ZZ 2 reps (C only),49,0,{'C': 2.0},70.72,82.76
+Ring ZZ 2 reps (C only),49,1,{'C': 2.0},73.19,72.41
+Ring ZZ 2 reps (C only),49,2,{'C': 2.0},70.72,93.1
+Ring ZZ 2 reps (C only),49,3,{'C': 2.0},75.87,82.76
+Ring ZZ 2 reps (C only),49,4,{'C': 2.0},76.74,79.31
+Ring ZZ 2 reps (C only),50,0,{'C': 2.0},75.8,68.97
+Ring ZZ 2 reps (C only),50,1,{'C': 2.0},74.02,72.41
+Ring ZZ 2 reps (C only),50,2,{'C': 2.0},71.45,72.41
+Ring ZZ 2 reps (C only),50,3,{'C': 0.5},72.36,82.76
+Ring ZZ 2 reps (C only),50,4,{'C': 10.0},76.7,82.76
+Ring ZZ 2 reps (C only),51,0,{'C': 1.0},77.54,79.31
+Ring ZZ 2 reps (C only),51,1,{'C': 2.0},74.2,75.86
+Ring ZZ 2 reps (C only),51,2,{'C': 1.0},80.98,65.52
+Ring ZZ 2 reps (C only),51,3,{'C': 0.5},74.17,79.31
+Ring ZZ 2 reps (C only),51,4,{'C': 2.0},67.17,68.97
+"Quantum (alpha,C)",42,0,"{'alpha': 1.0, 'C': 5.0}",79.35,72.41
+"Quantum (alpha,C)",42,1,"{'alpha': 1.0, 'C': 5.0}",81.92,65.52
+"Quantum (alpha,C)",42,2,"{'alpha': 0.25, 'C': 2.0}",75.11,79.31
+"Quantum (alpha,C)",42,3,"{'alpha': 1.0, 'C': 1.0}",83.59,68.97
+"Quantum (alpha,C)",42,4,"{'alpha': 1.0, 'C': 10.0}",79.24,75.86
+"Quantum (alpha,C)",43,0,"{'alpha': 0.25, 'C': 5.0}",75.91,79.31
+"Quantum (alpha,C)",43,1,"{'alpha': 1.25, 'C': 0.5}",84.42,65.52
+"Quantum (alpha,C)",43,2,"{'alpha': 1.25, 'C': 10.0}",78.44,72.41
+"Quantum (alpha,C)",43,3,"{'alpha': 0.75, 'C': 1.0}",76.7,86.21
+"Quantum (alpha,C)",43,4,"{'alpha': 0.5, 'C': 2.0}",78.48,86.21
+"Quantum (alpha,C)",44,0,"{'alpha': 1.0, 'C': 0.5}",81.09,79.31
+"Quantum (alpha,C)",44,1,"{'alpha': 0.75, 'C': 0.5}",75.94,79.31
+"Quantum (alpha,C)",44,2,"{'alpha': 1.0, 'C': 10.0}",80.98,82.76
+"Quantum (alpha,C)",44,3,"{'alpha': 0.75, 'C': 2.0}",77.61,68.97
+"Quantum (alpha,C)",44,4,"{'alpha': 0.25, 'C': 2.0}",78.33,68.97
+"Quantum (alpha,C)",45,0,"{'alpha': 0.4, 'C': 10.0}",77.64,65.52
+"Quantum (alpha,C)",45,1,"{'alpha': 1.25, 'C': 10.0}",80.14,79.31
+"Quantum (alpha,C)",45,2,"{'alpha': 0.25, 'C': 10.0}",75.91,79.31
+"Quantum (alpha,C)",45,3,"{'alpha': 0.25, 'C': 1.0}",78.41,75.86
+"Quantum (alpha,C)",45,4,"{'alpha': 1.0, 'C': 10.0}",81.01,75.86
+"Quantum (alpha,C)",46,0,"{'alpha': 0.25, 'C': 5.0}",81.05,68.97
+"Quantum (alpha,C)",46,1,"{'alpha': 0.25, 'C': 5.0}",80.14,72.41
+"Quantum (alpha,C)",46,2,"{'alpha': 1.0, 'C': 10.0}",84.46,58.62
+"Quantum (alpha,C)",46,3,"{'alpha': 0.25, 'C': 10.0}",77.68,72.41
+"Quantum (alpha,C)",46,4,"{'alpha': 1.25, 'C': 5.0}",76.67,79.31
+"Quantum (alpha,C)",47,0,"{'alpha': 0.25, 'C': 5.0}",75.04,72.41
+"Quantum (alpha,C)",47,1,"{'alpha': 0.75, 'C': 5.0}",82.72,65.52
+"Quantum (alpha,C)",47,2,"{'alpha': 1.0, 'C': 2.0}",79.28,75.86
+"Quantum (alpha,C)",47,3,"{'alpha': 1.0, 'C': 2.0}",78.48,79.31
+"Quantum (alpha,C)",47,4,"{'alpha': 0.25, 'C': 5.0}",75.8,82.76
+"Quantum (alpha,C)",48,0,"{'alpha': 0.25, 'C': 1.0}",81.05,62.07
+"Quantum (alpha,C)",48,1,"{'alpha': 1.0, 'C': 5.0}",82.79,72.41
+"Quantum (alpha,C)",48,2,"{'alpha': 0.25, 'C': 10.0}",72.28,93.1
+"Quantum (alpha,C)",48,3,"{'alpha': 1.25, 'C': 2.0}",79.31,79.31
+"Quantum (alpha,C)",48,4,"{'alpha': 0.5, 'C': 2.0}",81.01,65.52
+"Quantum (alpha,C)",49,0,"{'alpha': 0.5, 'C': 5.0}",75.0,82.76
+"Quantum (alpha,C)",49,1,"{'alpha': 1.0, 'C': 2.0}",75.83,82.76
+"Quantum (alpha,C)",49,2,"{'alpha': 0.4, 'C': 10.0}",76.78,72.41
+"Quantum (alpha,C)",49,3,"{'alpha': 1.0, 'C': 10.0}",81.96,75.86
+"Quantum (alpha,C)",49,4,"{'alpha': 1.0, 'C': 10.0}",76.85,75.86
+"Quantum (alpha,C)",50,0,"{'alpha': 0.25, 'C': 10.0}",72.43,68.97
+"Quantum (alpha,C)",50,1,"{'alpha': 0.75, 'C': 2.0}",78.37,79.31
+"Quantum (alpha,C)",50,2,"{'alpha': 1.0, 'C': 10.0}",77.5,65.52
+"Quantum (alpha,C)",50,3,"{'alpha': 1.0, 'C': 2.0}",75.0,62.07
+"Quantum (alpha,C)",50,4,"{'alpha': 0.4, 'C': 10.0}",81.05,72.41
+"Quantum (alpha,C)",51,0,"{'alpha': 1.0, 'C': 5.0}",82.75,68.97
+"Quantum (alpha,C)",51,1,"{'alpha': 1.0, 'C': 10.0}",81.92,72.41
+"Quantum (alpha,C)",51,2,"{'alpha': 0.25, 'C': 5.0}",80.14,62.07
+"Quantum (alpha,C)",51,3,"{'alpha': 1.0, 'C': 1.0}",81.09,75.86
+"Quantum (alpha,C)",51,4,"{'alpha': 1.25, 'C': 5.0}",74.89,79.31

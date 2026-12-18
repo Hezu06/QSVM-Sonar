@@ -1,0 +1,5 @@
+Feature map,Best gamma,CKA at best gamma,Off-diagonal correlation at best,RMSE at best,CKA at gamma_scale,gamma_scale,Condition number (map),Condition number (RBF at best),Conditioning ratio (map / RBF)
+Full (RY + ZZ),1.309,0.8924,0.872,0.0766,0.7726,0.3897,83230.0,18650.0,4.5
+RY only,0.248,0.9985,0.999,0.028,0.9841,0.3897,112400000.0,24000000.0,4.7
+Entangling only,1.222,0.7686,0.7381,0.1364,0.6678,0.3897,8251000.0,24440.0,337.6
+"Ring ZZ, 2 reps",4.559,0.9114,0.7705,0.048,0.5194,0.3897,892.9,325.4,2.7

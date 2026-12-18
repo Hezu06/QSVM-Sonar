@@ -1,0 +1,6 @@
+Model,Mean CV Accuracy (%),Std CV Accuracy (%),Fold Accuracies
+Linear SVM,75.86,4.36,"[82.76, 72.41, 72.41, 72.41, 79.31]"
+Polynomial SVM (d=3),73.79,5.16,"[82.76, 68.97, 68.97, 75.86, 72.41]"
+Gaussian RBF SVM,72.41,5.34,"[62.07, 72.41, 75.86, 75.86, 75.86]"
+Quantum Kernel SVM,70.34,3.52,"[65.52, 68.97, 72.41, 68.97, 75.86]"
+Quantum Kernel SVM (C=2.0),74.48,7.74,"[65.52, 65.52, 82.76, 82.76, 75.86]"

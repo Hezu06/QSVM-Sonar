@@ -1,0 +1,7 @@
+Comparison,g at lambda=1e-3
+RBF1.3 || RBF1.0,1.51
+RBF1.0 || RBF1.3,1.24
+RBF1.3 || RBF2.0,1.41
+RBF2.0 || RBF1.3,1.84
+RBF1.3 || Laplacian0.02,2.99
+Laplacian0.02 || RBF1.3,9.0

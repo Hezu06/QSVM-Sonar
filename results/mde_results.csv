@@ -1,0 +1,8 @@
+Comparison,Protocol,N_folds,df,Mean diff,SE_A,MDE_A_80,SE_B,MDE_B_80,SE_C,MDE_C_80,Note
+Quantum vs matched RBF,P2 clean nested,50,49,-2.2069,3.8097,10.89,1.2707,3.56,1.764,4.942,"MDE at two-sided alpha=0.05, power 80%; post-hoc sensitivity, no equivalence margin."
+Quantum vs RBF tuned,P2 clean nested,50,49,1.5862,4.0181,11.486,1.2586,3.526,0.9165,2.568,"MDE at two-sided alpha=0.05, power 80%; post-hoc sensitivity, no equivalence margin."
+Quantum vs Polynomial,P2 clean nested,50,49,1.1034,4.5995,13.148,2.2925,6.423,2.6252,7.355,"MDE at two-sided alpha=0.05, power 80%; post-hoc sensitivity, no equivalence margin."
+Quantum vs Linear,P2 clean nested,50,49,1.1034,4.5277,12.943,2.8281,7.923,3.2325,9.056,"MDE at two-sided alpha=0.05, power 80%; post-hoc sensitivity, no equivalence margin."
+Block RBF matched vs BTQK,P2 60-D/BTQK,50,49,2.2069,2.7749,7.932,1.1239,3.149,0.9056,2.537,"MDE at two-sided alpha=0.05, power 80%; post-hoc sensitivity, no equivalence margin."
+Blocked K=5: Quantum vs matched RBF,Blocked K=5 (5 offsets),25,24,4.4768,7.2185,21.083,2.3717,6.645,3.4199,9.581,"Blocked K=5 A: 25 fold diffs, df=24. Post-hoc sensitivity, no equivalence margin."
+Blocked K=5: Quantum vs Linear,Blocked K=5 (5 offsets),25,24,-14.9199,5.1392,15.01,3.2928,9.225,3.7337,10.46,"Blocked K=5 A: 25 fold diffs, df=24. Post-hoc sensitivity, no equivalence margin."

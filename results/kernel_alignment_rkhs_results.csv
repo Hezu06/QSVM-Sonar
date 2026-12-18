@@ -1,0 +1,7 @@
+Kernel,CKA,Regularized RKHS Proxy r_lambda (lambda=1e-3),Gram Rank,Effective Rank (participation ratio),Nullspace Floor sqrt(N(1-rank/N)/lambda)
+Linear,0.1361,316.31,6,1.22,372.83
+Polynomial (d=3),0.1375,248.21,56,1.71,298.33
+Gaussian RBF,0.1442,79.66,145,6.62,0.0
+Quantum Kernel,0.1572,31.15,145,26.54,0.0
+Identity (no information),0.0833,12.04,145,145.0,0.0
+Random Wishart (n=20 features),0.019,362.01,20,17.47,353.55

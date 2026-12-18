@@ -1,0 +1,5 @@
+Feature map,Matched gamma,g(map || RBF),g(RBF || map),lambda
+Full (RY + ZZ),1.309,2.46,3.62,1e-03
+RY only,0.248,1.17,4.68,1e-03
+Entangling only,1.222,3.05,27.14,1e-03
+"Ring ZZ, 2 reps",4.559,1.74,2.7,1e-03

@@ -1,0 +1,4 @@
+Model,Features,Accuracy (%),Balanced Accuracy (%),ROC-AUC,Correct (k/n),True Rock,Rock Predicted Mine,Mine Predicted Rock,True Mine,Note
+"1-NN (k=1, Euclidean)",6-PC angle-scaled (cùng input với SVM),85.71,85.5,,54/63,24,5,4,30,so sánh chính: cùng không gian 6 chiều với bảng trên
+"1-NN (k=1, Euclidean)",6-PC PCA scores (trước MinMax góc),87.3,86.97,,55/63,24,5,3,31,kiểm tra độ nhạy với scale từng trục; không dùng để chọn gì
+Majority class (train prior),—,53.97,50.0,,34/63,0,29,0,34,"lớp đa số train = mine (+1); mốc tham chiếu, không phải kNN"

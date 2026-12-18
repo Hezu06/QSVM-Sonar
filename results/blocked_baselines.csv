@@ -1,0 +1,7 @@
+Fold,N train,M train,R train,N validation,M validation,R validation,Minority count (validation),Minority fraction (validation),Near one-class (<20% minority),One-class fold,Majority class,Majority baseline (%),1-NN 6-PC angle (%),1-NN raw standardised 60-D (%)
+0,115,61,54,30,16,14,14,0.4667,no,no,M,53.33,50.0,70.0
+1,115,61,54,30,16,14,14,0.4667,no,no,M,53.33,33.33,53.33
+2,116,62,54,29,15,14,14,0.4828,no,no,M,51.72,55.17,51.72
+3,117,62,55,28,15,13,13,0.4643,no,no,M,53.57,67.86,92.86
+4,117,62,55,28,15,13,13,0.4643,no,no,M,53.57,46.43,32.14
+Mean over folds,,,,145,77,68,,,no (all folds),no (all folds),,53.1,50.56,60.01

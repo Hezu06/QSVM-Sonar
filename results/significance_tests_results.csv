@@ -1,0 +1,15 @@
+Comparison,Test,Statistic,p-value,Observed difference (pp),Difference 95% CI (bootstrap),Nadeau-Bengio t,Nadeau-Bengio p,Fold basis,Note,"p (Holm, 6 tests)"
+Quantum Kernel SVM vs Gaussian RBF SVM,McNemar (holdout),7 vs 4,0.5488,4.76,"[-4.76, 14.29]",,,holdout (63 mẫu),,1.0
+Quantum Kernel SVM vs Polynomial SVM (d=3),McNemar (holdout),4 vs 5,1.0,-1.59,"[-11.11, 7.94]",,,holdout (63 mẫu),,1.0
+Quantum Kernel SVM vs Linear SVM,McNemar (holdout),9 vs 2,0.0654,11.11,"[1.59, 20.63]",,,holdout (63 mẫu),,0.327
+Quantum Kernel SVM (C=2.0) vs Gaussian RBF SVM,McNemar (holdout),9 vs 5,0.424,,,,,holdout (63 mẫu),biến thể khảo sát C=2.0,
+Quantum Kernel SVM (C=2.0) vs Polynomial SVM (d=3),McNemar (holdout),6 vs 6,1.0,,,,,holdout (63 mẫu),biến thể khảo sát C=2.0,
+Quantum Kernel SVM (C=2.0) vs Linear SVM,McNemar (holdout),12 vs 4,0.0768,,,,,holdout (63 mẫu),biến thể khảo sát C=2.0,
+Quantum Kernel SVM vs Gaussian RBF SVM,Paired t (nested folds),t=0.589,0.5874,1.38,,0.393,0.7145,nested,hyperparameter chọn trong từng outer fold,
+Quantum Kernel SVM vs Polynomial SVM (d=3),Paired t (nested folds),t=-2.744,0.0517,-4.83,,-1.829,0.1414,nested,hyperparameter chọn trong từng outer fold,
+Quantum Kernel SVM vs Linear SVM,Paired t (nested folds),t=-0.407,0.7048,-1.38,,-0.271,0.7995,nested,hyperparameter chọn trong từng outer fold,
+Polynomial vs RBF,Paired t (nested folds),t=9.011,0.0008,6.2,,6.007,0.0039,nested,hyperparameter chọn trong từng outer fold,0.0234
+Quantum Kernel SVM vs Gaussian RBF SVM,Paired t (flat folds),t=-1.176,0.3049,-2.07,,-0.784,0.477,flat,cả bốn mô hình ở cấu hình mặc định C=1.0 (benchmark_cv_results.csv),1.0
+Quantum Kernel SVM vs Polynomial SVM (d=3),Paired t (flat folds),t=-0.877,0.4299,-3.45,,-0.585,0.5901,flat,cả bốn mô hình ở cấu hình mặc định C=1.0 (benchmark_cv_results.csv),1.0
+Quantum Kernel SVM vs Linear SVM,Paired t (flat folds),t=-1.834,0.1406,-5.51,,-1.223,0.2885,flat,cả bốn mô hình ở cấu hình mặc định C=1.0 (benchmark_cv_results.csv),
+Polynomial vs RBF,Paired t (flat folds),t=0.279,0.7939,1.38,,0.186,0.8614,flat,"cấu hình đã tune, không nested",

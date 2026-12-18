@@ -1,0 +1,2 @@
+Kernel,Rank,CKA observed,CKA null (closed form),CKA excess,r_lambda,r_lambda null mean,r_lambda / null,r_lambda null permutations
+"Gaussian RBF (gamma=1.30, matched)",145,0.1321,0.0446,0.0875,21.29,45.85,0.464,2000

@@ -1,0 +1,2 @@
+Model,Nested CV Mean (%),Nested CV Std (%),Folds,Selected
+BTQK (C selected inside each fold),77.93,5.16,"[68.97, 75.86, 82.76, 79.31, 82.76]",C=2.0 | C=2.0 | C=2.0 | C=2.0 | C=2.0

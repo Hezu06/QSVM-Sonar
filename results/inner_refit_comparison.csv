@@ -1,0 +1,5 @@
+Model,Existing nested mean (%),Refit-inner mean (%),Delta (pp)
+Quantum (C only),76.76,76.69,-0.07
+"RBF tuned (C,gamma)",73.93,75.1,1.17
+"Polynomial (d,C,gamma)",75.52,75.59,0.07
+Linear (C),75.65,75.59,-0.06

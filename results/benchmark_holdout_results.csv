@@ -1,0 +1,6 @@
+Model,Accuracy (%),Macro-F1 (%),Macro-Precision (%),Macro-Recall (%),Correct (k/n),Wilson 95% CI,Support Vectors,True Rock,Rock Predicted Mine,Mine Predicted Rock,True Mine
+Linear SVM,71.43,71.36,71.37,71.5,45/63,59.3–81.1,86/145,21,8,10,24
+Polynomial SVM (d=3),84.13,84.03,84.03,84.03,53/63,73.2–91.1,69/145,24,5,5,29
+Gaussian RBF SVM,77.78,77.31,78.16,77.13,49/63,66.1–86.3,97/145,20,9,5,29
+Quantum Kernel SVM,82.54,82.47,82.42,82.56,52/63,71.4–90.0,107/145,24,5,6,28
+Quantum Kernel SVM (C=2.0),84.13,84.09,84.07,84.28,53/63,73.2–91.1,104/145,25,4,6,28

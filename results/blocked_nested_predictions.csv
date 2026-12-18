@@ -1,0 +1,1596 @@
+Fold,Model,Protocol,Validation position,Original row index,True label,Predicted label,Correct
+0,Majority class,Baseline,1,107,M,M,True
+0,Majority class,Baseline,16,116,M,M,True
+0,Majority class,Baseline,19,0,R,M,False
+0,Majority class,Baseline,21,6,R,M,False
+0,Majority class,Baseline,27,98,M,M,True
+0,Majority class,Baseline,29,13,R,M,False
+0,Majority class,Baseline,33,109,M,M,True
+0,Majority class,Baseline,36,11,R,M,False
+0,Majority class,Baseline,40,115,M,M,True
+0,Majority class,Baseline,42,120,M,M,True
+0,Majority class,Baseline,50,118,M,M,True
+0,Majority class,Baseline,51,9,R,M,False
+0,Majority class,Baseline,63,3,R,M,False
+0,Majority class,Baseline,66,114,M,M,True
+0,Majority class,Baseline,69,121,M,M,True
+0,Majority class,Baseline,81,5,R,M,False
+0,Majority class,Baseline,85,12,R,M,False
+0,Majority class,Baseline,94,8,R,M,False
+0,Majority class,Baseline,98,117,M,M,True
+0,Majority class,Baseline,102,10,R,M,False
+0,Majority class,Baseline,105,100,M,M,True
+0,Majority class,Baseline,113,4,R,M,False
+0,Majority class,Baseline,116,7,R,M,False
+0,Majority class,Baseline,117,113,M,M,True
+0,Majority class,Baseline,128,16,R,M,False
+0,Majority class,Baseline,134,122,M,M,True
+0,Majority class,Baseline,135,106,M,M,True
+0,Majority class,Baseline,136,102,M,M,True
+0,Majority class,Baseline,140,112,M,M,True
+0,Majority class,Baseline,141,15,R,M,False
+0,1-NN (6-PC angle),Baseline,1,107,M,R,False
+0,1-NN (6-PC angle),Baseline,16,116,M,M,True
+0,1-NN (6-PC angle),Baseline,19,0,R,M,False
+0,1-NN (6-PC angle),Baseline,21,6,R,R,True
+0,1-NN (6-PC angle),Baseline,27,98,M,M,True
+0,1-NN (6-PC angle),Baseline,29,13,R,R,True
+0,1-NN (6-PC angle),Baseline,33,109,M,R,False
+0,1-NN (6-PC angle),Baseline,36,11,R,R,True
+0,1-NN (6-PC angle),Baseline,40,115,M,R,False
+0,1-NN (6-PC angle),Baseline,42,120,M,R,False
+0,1-NN (6-PC angle),Baseline,50,118,M,R,False
+0,1-NN (6-PC angle),Baseline,51,9,R,R,True
+0,1-NN (6-PC angle),Baseline,63,3,R,M,False
+0,1-NN (6-PC angle),Baseline,66,114,M,M,True
+0,1-NN (6-PC angle),Baseline,69,121,M,R,False
+0,1-NN (6-PC angle),Baseline,81,5,R,R,True
+0,1-NN (6-PC angle),Baseline,85,12,R,M,False
+0,1-NN (6-PC angle),Baseline,94,8,R,M,False
+0,1-NN (6-PC angle),Baseline,98,117,M,R,False
+0,1-NN (6-PC angle),Baseline,102,10,R,R,True
+0,1-NN (6-PC angle),Baseline,105,100,M,R,False
+0,1-NN (6-PC angle),Baseline,113,4,R,M,False
+0,1-NN (6-PC angle),Baseline,116,7,R,R,True
+0,1-NN (6-PC angle),Baseline,117,113,M,M,True
+0,1-NN (6-PC angle),Baseline,128,16,R,R,True
+0,1-NN (6-PC angle),Baseline,134,122,M,M,True
+0,1-NN (6-PC angle),Baseline,135,106,M,R,False
+0,1-NN (6-PC angle),Baseline,136,102,M,R,False
+0,1-NN (6-PC angle),Baseline,140,112,M,M,True
+0,1-NN (6-PC angle),Baseline,141,15,R,R,True
+0,1-NN (raw standardised 60-D),Baseline,1,107,M,R,False
+0,1-NN (raw standardised 60-D),Baseline,16,116,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,19,0,R,R,True
+0,1-NN (raw standardised 60-D),Baseline,21,6,R,R,True
+0,1-NN (raw standardised 60-D),Baseline,27,98,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,29,13,R,R,True
+0,1-NN (raw standardised 60-D),Baseline,33,109,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,36,11,R,R,True
+0,1-NN (raw standardised 60-D),Baseline,40,115,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,42,120,M,R,False
+0,1-NN (raw standardised 60-D),Baseline,50,118,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,51,9,R,R,True
+0,1-NN (raw standardised 60-D),Baseline,63,3,R,M,False
+0,1-NN (raw standardised 60-D),Baseline,66,114,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,69,121,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,81,5,R,R,True
+0,1-NN (raw standardised 60-D),Baseline,85,12,R,M,False
+0,1-NN (raw standardised 60-D),Baseline,94,8,R,M,False
+0,1-NN (raw standardised 60-D),Baseline,98,117,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,102,10,R,R,True
+0,1-NN (raw standardised 60-D),Baseline,105,100,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,113,4,R,M,False
+0,1-NN (raw standardised 60-D),Baseline,116,7,R,M,False
+0,1-NN (raw standardised 60-D),Baseline,117,113,M,R,False
+0,1-NN (raw standardised 60-D),Baseline,128,16,R,M,False
+0,1-NN (raw standardised 60-D),Baseline,134,122,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,135,106,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,136,102,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,140,112,M,M,True
+0,1-NN (raw standardised 60-D),Baseline,141,15,R,R,True
+1,Majority class,Baseline,0,27,R,M,False
+1,Majority class,Baseline,2,135,M,M,True
+1,Majority class,Baseline,4,141,M,M,True
+1,Majority class,Baseline,8,142,M,M,True
+1,Majority class,Baseline,9,33,R,M,False
+1,Majority class,Baseline,12,132,M,M,True
+1,Majority class,Baseline,24,147,M,M,True
+1,Majority class,Baseline,30,125,M,M,True
+1,Majority class,Baseline,37,136,M,M,True
+1,Majority class,Baseline,39,146,M,M,True
+1,Majority class,Baseline,41,18,R,M,False
+1,Majority class,Baseline,44,25,R,M,False
+1,Majority class,Baseline,55,19,R,M,False
+1,Majority class,Baseline,67,22,R,M,False
+1,Majority class,Baseline,71,139,M,M,True
+1,Majority class,Baseline,74,26,R,M,False
+1,Majority class,Baseline,75,134,M,M,True
+1,Majority class,Baseline,76,138,M,M,True
+1,Majority class,Baseline,77,126,M,M,True
+1,Majority class,Baseline,78,34,R,M,False
+1,Majority class,Baseline,93,28,R,M,False
+1,Majority class,Baseline,95,148,M,M,True
+1,Majority class,Baseline,97,128,M,M,True
+1,Majority class,Baseline,103,30,R,M,False
+1,Majority class,Baseline,120,24,R,M,False
+1,Majority class,Baseline,123,127,M,M,True
+1,Majority class,Baseline,124,31,R,M,False
+1,Majority class,Baseline,127,145,M,M,True
+1,Majority class,Baseline,130,17,R,M,False
+1,Majority class,Baseline,142,35,R,M,False
+1,1-NN (6-PC angle),Baseline,0,27,R,M,False
+1,1-NN (6-PC angle),Baseline,2,135,M,R,False
+1,1-NN (6-PC angle),Baseline,4,141,M,R,False
+1,1-NN (6-PC angle),Baseline,8,142,M,R,False
+1,1-NN (6-PC angle),Baseline,9,33,R,M,False
+1,1-NN (6-PC angle),Baseline,12,132,M,R,False
+1,1-NN (6-PC angle),Baseline,24,147,M,R,False
+1,1-NN (6-PC angle),Baseline,30,125,M,M,True
+1,1-NN (6-PC angle),Baseline,37,136,M,R,False
+1,1-NN (6-PC angle),Baseline,39,146,M,R,False
+1,1-NN (6-PC angle),Baseline,41,18,R,R,True
+1,1-NN (6-PC angle),Baseline,44,25,R,R,True
+1,1-NN (6-PC angle),Baseline,55,19,R,M,False
+1,1-NN (6-PC angle),Baseline,67,22,R,R,True
+1,1-NN (6-PC angle),Baseline,71,139,M,R,False
+1,1-NN (6-PC angle),Baseline,74,26,R,M,False
+1,1-NN (6-PC angle),Baseline,75,134,M,R,False
+1,1-NN (6-PC angle),Baseline,76,138,M,R,False
+1,1-NN (6-PC angle),Baseline,77,126,M,R,False
+1,1-NN (6-PC angle),Baseline,78,34,R,M,False
+1,1-NN (6-PC angle),Baseline,93,28,R,M,False
+1,1-NN (6-PC angle),Baseline,95,148,M,R,False
+1,1-NN (6-PC angle),Baseline,97,128,M,M,True
+1,1-NN (6-PC angle),Baseline,103,30,R,R,True
+1,1-NN (6-PC angle),Baseline,120,24,R,R,True
+1,1-NN (6-PC angle),Baseline,123,127,M,M,True
+1,1-NN (6-PC angle),Baseline,124,31,R,R,True
+1,1-NN (6-PC angle),Baseline,127,145,M,R,False
+1,1-NN (6-PC angle),Baseline,130,17,R,M,False
+1,1-NN (6-PC angle),Baseline,142,35,R,R,True
+1,1-NN (raw standardised 60-D),Baseline,0,27,R,M,False
+1,1-NN (raw standardised 60-D),Baseline,2,135,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,4,141,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,8,142,M,R,False
+1,1-NN (raw standardised 60-D),Baseline,9,33,R,M,False
+1,1-NN (raw standardised 60-D),Baseline,12,132,M,R,False
+1,1-NN (raw standardised 60-D),Baseline,24,147,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,30,125,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,37,136,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,39,146,M,R,False
+1,1-NN (raw standardised 60-D),Baseline,41,18,R,R,True
+1,1-NN (raw standardised 60-D),Baseline,44,25,R,R,True
+1,1-NN (raw standardised 60-D),Baseline,55,19,R,M,False
+1,1-NN (raw standardised 60-D),Baseline,67,22,R,R,True
+1,1-NN (raw standardised 60-D),Baseline,71,139,M,R,False
+1,1-NN (raw standardised 60-D),Baseline,74,26,R,R,True
+1,1-NN (raw standardised 60-D),Baseline,75,134,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,76,138,M,R,False
+1,1-NN (raw standardised 60-D),Baseline,77,126,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,78,34,R,M,False
+1,1-NN (raw standardised 60-D),Baseline,93,28,R,M,False
+1,1-NN (raw standardised 60-D),Baseline,95,148,M,R,False
+1,1-NN (raw standardised 60-D),Baseline,97,128,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,103,30,R,R,True
+1,1-NN (raw standardised 60-D),Baseline,120,24,R,R,True
+1,1-NN (raw standardised 60-D),Baseline,123,127,M,M,True
+1,1-NN (raw standardised 60-D),Baseline,124,31,R,R,True
+1,1-NN (raw standardised 60-D),Baseline,127,145,M,R,False
+1,1-NN (raw standardised 60-D),Baseline,130,17,R,M,False
+1,1-NN (raw standardised 60-D),Baseline,142,35,R,M,False
+2,Majority class,Baseline,5,47,R,M,False
+2,Majority class,Baseline,10,149,M,M,True
+2,Majority class,Baseline,11,44,R,M,False
+2,Majority class,Baseline,14,163,M,M,True
+2,Majority class,Baseline,17,38,R,M,False
+2,Majority class,Baseline,18,162,M,M,True
+2,Majority class,Baseline,22,54,R,M,False
+2,Majority class,Baseline,23,154,M,M,True
+2,Majority class,Baseline,46,152,M,M,True
+2,Majority class,Baseline,54,50,R,M,False
+2,Majority class,Baseline,56,36,R,M,False
+2,Majority class,Baseline,57,151,M,M,True
+2,Majority class,Baseline,60,43,R,M,False
+2,Majority class,Baseline,65,165,M,M,True
+2,Majority class,Baseline,70,42,R,M,False
+2,Majority class,Baseline,73,49,R,M,False
+2,Majority class,Baseline,82,160,M,M,True
+2,Majority class,Baseline,83,46,R,M,False
+2,Majority class,Baseline,86,39,R,M,False
+2,Majority class,Baseline,88,159,M,M,True
+2,Majority class,Baseline,89,45,R,M,False
+2,Majority class,Baseline,91,156,M,M,True
+2,Majority class,Baseline,107,53,R,M,False
+2,Majority class,Baseline,108,153,M,M,True
+2,Majority class,Baseline,109,40,R,M,False
+2,Majority class,Baseline,112,155,M,M,True
+2,Majority class,Baseline,115,164,M,M,True
+2,Majority class,Baseline,121,157,M,M,True
+2,Majority class,Baseline,139,150,M,M,True
+2,1-NN (6-PC angle),Baseline,5,47,R,M,False
+2,1-NN (6-PC angle),Baseline,10,149,M,R,False
+2,1-NN (6-PC angle),Baseline,11,44,R,R,True
+2,1-NN (6-PC angle),Baseline,14,163,M,R,False
+2,1-NN (6-PC angle),Baseline,17,38,R,R,True
+2,1-NN (6-PC angle),Baseline,18,162,M,M,True
+2,1-NN (6-PC angle),Baseline,22,54,R,R,True
+2,1-NN (6-PC angle),Baseline,23,154,M,R,False
+2,1-NN (6-PC angle),Baseline,46,152,M,R,False
+2,1-NN (6-PC angle),Baseline,54,50,R,R,True
+2,1-NN (6-PC angle),Baseline,56,36,R,R,True
+2,1-NN (6-PC angle),Baseline,57,151,M,R,False
+2,1-NN (6-PC angle),Baseline,60,43,R,R,True
+2,1-NN (6-PC angle),Baseline,65,165,M,M,True
+2,1-NN (6-PC angle),Baseline,70,42,R,R,True
+2,1-NN (6-PC angle),Baseline,73,49,R,M,False
+2,1-NN (6-PC angle),Baseline,82,160,M,M,True
+2,1-NN (6-PC angle),Baseline,83,46,R,M,False
+2,1-NN (6-PC angle),Baseline,86,39,R,R,True
+2,1-NN (6-PC angle),Baseline,88,159,M,R,False
+2,1-NN (6-PC angle),Baseline,89,45,R,R,True
+2,1-NN (6-PC angle),Baseline,91,156,M,M,True
+2,1-NN (6-PC angle),Baseline,107,53,R,R,True
+2,1-NN (6-PC angle),Baseline,108,153,M,R,False
+2,1-NN (6-PC angle),Baseline,109,40,R,R,True
+2,1-NN (6-PC angle),Baseline,112,155,M,R,False
+2,1-NN (6-PC angle),Baseline,115,164,M,R,False
+2,1-NN (6-PC angle),Baseline,121,157,M,M,True
+2,1-NN (6-PC angle),Baseline,139,150,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,5,47,R,M,False
+2,1-NN (raw standardised 60-D),Baseline,10,149,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,11,44,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,14,163,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,17,38,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,18,162,M,M,True
+2,1-NN (raw standardised 60-D),Baseline,22,54,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,23,154,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,46,152,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,54,50,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,56,36,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,57,151,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,60,43,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,65,165,M,M,True
+2,1-NN (raw standardised 60-D),Baseline,70,42,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,73,49,R,M,False
+2,1-NN (raw standardised 60-D),Baseline,82,160,M,M,True
+2,1-NN (raw standardised 60-D),Baseline,83,46,R,M,False
+2,1-NN (raw standardised 60-D),Baseline,86,39,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,88,159,M,M,True
+2,1-NN (raw standardised 60-D),Baseline,89,45,R,M,False
+2,1-NN (raw standardised 60-D),Baseline,91,156,M,M,True
+2,1-NN (raw standardised 60-D),Baseline,107,53,R,R,True
+2,1-NN (raw standardised 60-D),Baseline,108,153,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,109,40,R,M,False
+2,1-NN (raw standardised 60-D),Baseline,112,155,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,115,164,M,R,False
+2,1-NN (raw standardised 60-D),Baseline,121,157,M,M,True
+2,1-NN (raw standardised 60-D),Baseline,139,150,M,R,False
+3,Majority class,Baseline,3,55,R,M,False
+3,Majority class,Baseline,6,187,M,M,True
+3,Majority class,Baseline,7,176,M,M,True
+3,Majority class,Baseline,15,183,M,M,True
+3,Majority class,Baseline,20,179,M,M,True
+3,Majority class,Baseline,28,186,M,M,True
+3,Majority class,Baseline,31,72,R,M,False
+3,Majority class,Baseline,47,66,R,M,False
+3,Majority class,Baseline,53,170,M,M,True
+3,Majority class,Baseline,58,65,R,M,False
+3,Majority class,Baseline,62,70,R,M,False
+3,Majority class,Baseline,68,67,R,M,False
+3,Majority class,Baseline,72,167,M,M,True
+3,Majority class,Baseline,90,178,M,M,True
+3,Majority class,Baseline,92,172,M,M,True
+3,Majority class,Baseline,96,73,R,M,False
+3,Majority class,Baseline,99,181,M,M,True
+3,Majority class,Baseline,104,69,R,M,False
+3,Majority class,Baseline,110,56,R,M,False
+3,Majority class,Baseline,111,180,M,M,True
+3,Majority class,Baseline,114,64,R,M,False
+3,Majority class,Baseline,119,68,R,M,False
+3,Majority class,Baseline,125,62,R,M,False
+3,Majority class,Baseline,126,166,M,M,True
+3,Majority class,Baseline,129,173,M,M,True
+3,Majority class,Baseline,131,185,M,M,True
+3,Majority class,Baseline,138,171,M,M,True
+3,Majority class,Baseline,144,61,R,M,False
+3,1-NN (6-PC angle),Baseline,3,55,R,R,True
+3,1-NN (6-PC angle),Baseline,6,187,M,M,True
+3,1-NN (6-PC angle),Baseline,7,176,M,M,True
+3,1-NN (6-PC angle),Baseline,15,183,M,R,False
+3,1-NN (6-PC angle),Baseline,20,179,M,R,False
+3,1-NN (6-PC angle),Baseline,28,186,M,M,True
+3,1-NN (6-PC angle),Baseline,31,72,R,R,True
+3,1-NN (6-PC angle),Baseline,47,66,R,R,True
+3,1-NN (6-PC angle),Baseline,53,170,M,R,False
+3,1-NN (6-PC angle),Baseline,58,65,R,R,True
+3,1-NN (6-PC angle),Baseline,62,70,R,R,True
+3,1-NN (6-PC angle),Baseline,68,67,R,R,True
+3,1-NN (6-PC angle),Baseline,72,167,M,M,True
+3,1-NN (6-PC angle),Baseline,90,178,M,M,True
+3,1-NN (6-PC angle),Baseline,92,172,M,R,False
+3,1-NN (6-PC angle),Baseline,96,73,R,R,True
+3,1-NN (6-PC angle),Baseline,99,181,M,R,False
+3,1-NN (6-PC angle),Baseline,104,69,R,R,True
+3,1-NN (6-PC angle),Baseline,110,56,R,M,False
+3,1-NN (6-PC angle),Baseline,111,180,M,M,True
+3,1-NN (6-PC angle),Baseline,114,64,R,R,True
+3,1-NN (6-PC angle),Baseline,119,68,R,R,True
+3,1-NN (6-PC angle),Baseline,125,62,R,R,True
+3,1-NN (6-PC angle),Baseline,126,166,M,R,False
+3,1-NN (6-PC angle),Baseline,129,173,M,R,False
+3,1-NN (6-PC angle),Baseline,131,185,M,M,True
+3,1-NN (6-PC angle),Baseline,138,171,M,R,False
+3,1-NN (6-PC angle),Baseline,144,61,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,3,55,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,6,187,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,7,176,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,15,183,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,20,179,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,28,186,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,31,72,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,47,66,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,53,170,M,R,False
+3,1-NN (raw standardised 60-D),Baseline,58,65,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,62,70,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,68,67,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,72,167,M,R,False
+3,1-NN (raw standardised 60-D),Baseline,90,178,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,92,172,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,96,73,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,99,181,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,104,69,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,110,56,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,111,180,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,114,64,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,119,68,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,125,62,R,R,True
+3,1-NN (raw standardised 60-D),Baseline,126,166,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,129,173,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,131,185,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,138,171,M,M,True
+3,1-NN (raw standardised 60-D),Baseline,144,61,R,R,True
+4,Majority class,Baseline,13,193,M,M,True
+4,Majority class,Baseline,25,195,M,M,True
+4,Majority class,Baseline,26,200,M,M,True
+4,Majority class,Baseline,32,206,M,M,True
+4,Majority class,Baseline,34,196,M,M,True
+4,Majority class,Baseline,35,83,R,M,False
+4,Majority class,Baseline,38,207,M,M,True
+4,Majority class,Baseline,43,81,R,M,False
+4,Majority class,Baseline,45,80,R,M,False
+4,Majority class,Baseline,48,192,M,M,True
+4,Majority class,Baseline,49,87,R,M,False
+4,Majority class,Baseline,52,197,M,M,True
+4,Majority class,Baseline,59,79,R,M,False
+4,Majority class,Baseline,61,76,R,M,False
+4,Majority class,Baseline,64,85,R,M,False
+4,Majority class,Baseline,79,96,R,M,False
+4,Majority class,Baseline,80,189,M,M,True
+4,Majority class,Baseline,84,201,M,M,True
+4,Majority class,Baseline,87,188,M,M,True
+4,Majority class,Baseline,100,89,R,M,False
+4,Majority class,Baseline,101,191,M,M,True
+4,Majority class,Baseline,106,75,R,M,False
+4,Majority class,Baseline,118,95,R,M,False
+4,Majority class,Baseline,122,78,R,M,False
+4,Majority class,Baseline,132,198,M,M,True
+4,Majority class,Baseline,133,93,R,M,False
+4,Majority class,Baseline,137,194,M,M,True
+4,Majority class,Baseline,143,190,M,M,True
+4,1-NN (6-PC angle),Baseline,13,193,M,R,False
+4,1-NN (6-PC angle),Baseline,25,195,M,R,False
+4,1-NN (6-PC angle),Baseline,26,200,M,M,True
+4,1-NN (6-PC angle),Baseline,32,206,M,M,True
+4,1-NN (6-PC angle),Baseline,34,196,M,M,True
+4,1-NN (6-PC angle),Baseline,35,83,R,M,False
+4,1-NN (6-PC angle),Baseline,38,207,M,R,False
+4,1-NN (6-PC angle),Baseline,43,81,R,M,False
+4,1-NN (6-PC angle),Baseline,45,80,R,R,True
+4,1-NN (6-PC angle),Baseline,48,192,M,R,False
+4,1-NN (6-PC angle),Baseline,49,87,R,M,False
+4,1-NN (6-PC angle),Baseline,52,197,M,R,False
+4,1-NN (6-PC angle),Baseline,59,79,R,R,True
+4,1-NN (6-PC angle),Baseline,61,76,R,M,False
+4,1-NN (6-PC angle),Baseline,64,85,R,R,True
+4,1-NN (6-PC angle),Baseline,79,96,R,R,True
+4,1-NN (6-PC angle),Baseline,80,189,M,M,True
+4,1-NN (6-PC angle),Baseline,84,201,M,R,False
+4,1-NN (6-PC angle),Baseline,87,188,M,M,True
+4,1-NN (6-PC angle),Baseline,100,89,R,R,True
+4,1-NN (6-PC angle),Baseline,101,191,M,M,True
+4,1-NN (6-PC angle),Baseline,106,75,R,M,False
+4,1-NN (6-PC angle),Baseline,118,95,R,R,True
+4,1-NN (6-PC angle),Baseline,122,78,R,M,False
+4,1-NN (6-PC angle),Baseline,132,198,M,R,False
+4,1-NN (6-PC angle),Baseline,133,93,R,M,False
+4,1-NN (6-PC angle),Baseline,137,194,M,R,False
+4,1-NN (6-PC angle),Baseline,143,190,M,M,True
+4,1-NN (raw standardised 60-D),Baseline,13,193,M,M,True
+4,1-NN (raw standardised 60-D),Baseline,25,195,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,26,200,M,M,True
+4,1-NN (raw standardised 60-D),Baseline,32,206,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,34,196,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,35,83,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,38,207,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,43,81,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,45,80,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,48,192,M,M,True
+4,1-NN (raw standardised 60-D),Baseline,49,87,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,52,197,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,59,79,R,R,True
+4,1-NN (raw standardised 60-D),Baseline,61,76,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,64,85,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,79,96,R,R,True
+4,1-NN (raw standardised 60-D),Baseline,80,189,M,M,True
+4,1-NN (raw standardised 60-D),Baseline,84,201,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,87,188,M,M,True
+4,1-NN (raw standardised 60-D),Baseline,100,89,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,101,191,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,106,75,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,118,95,R,R,True
+4,1-NN (raw standardised 60-D),Baseline,122,78,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,132,198,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,133,93,R,M,False
+4,1-NN (raw standardised 60-D),Baseline,137,194,M,R,False
+4,1-NN (raw standardised 60-D),Baseline,143,190,M,M,True
+0,Quantum (C only),Nested (inner-tuned),1,107,M,R,False
+0,Quantum (C only),Nested (inner-tuned),16,116,M,M,True
+0,Quantum (C only),Nested (inner-tuned),19,0,R,R,True
+0,Quantum (C only),Nested (inner-tuned),21,6,R,R,True
+0,Quantum (C only),Nested (inner-tuned),27,98,M,M,True
+0,Quantum (C only),Nested (inner-tuned),29,13,R,R,True
+0,Quantum (C only),Nested (inner-tuned),33,109,M,R,False
+0,Quantum (C only),Nested (inner-tuned),36,11,R,R,True
+0,Quantum (C only),Nested (inner-tuned),40,115,M,R,False
+0,Quantum (C only),Nested (inner-tuned),42,120,M,R,False
+0,Quantum (C only),Nested (inner-tuned),50,118,M,M,True
+0,Quantum (C only),Nested (inner-tuned),51,9,R,R,True
+0,Quantum (C only),Nested (inner-tuned),63,3,R,M,False
+0,Quantum (C only),Nested (inner-tuned),66,114,M,R,False
+0,Quantum (C only),Nested (inner-tuned),69,121,M,R,False
+0,Quantum (C only),Nested (inner-tuned),81,5,R,M,False
+0,Quantum (C only),Nested (inner-tuned),85,12,R,M,False
+0,Quantum (C only),Nested (inner-tuned),94,8,R,R,True
+0,Quantum (C only),Nested (inner-tuned),98,117,M,R,False
+0,Quantum (C only),Nested (inner-tuned),102,10,R,R,True
+0,Quantum (C only),Nested (inner-tuned),105,100,M,M,True
+0,Quantum (C only),Nested (inner-tuned),113,4,R,M,False
+0,Quantum (C only),Nested (inner-tuned),116,7,R,M,False
+0,Quantum (C only),Nested (inner-tuned),117,113,M,R,False
+0,Quantum (C only),Nested (inner-tuned),128,16,R,R,True
+0,Quantum (C only),Nested (inner-tuned),134,122,M,M,True
+0,Quantum (C only),Nested (inner-tuned),135,106,M,R,False
+0,Quantum (C only),Nested (inner-tuned),136,102,M,M,True
+0,Quantum (C only),Nested (inner-tuned),140,112,M,R,False
+0,Quantum (C only),Nested (inner-tuned),141,15,R,R,True
+1,Quantum (C only),Nested (inner-tuned),0,27,R,M,False
+1,Quantum (C only),Nested (inner-tuned),2,135,M,M,True
+1,Quantum (C only),Nested (inner-tuned),4,141,M,R,False
+1,Quantum (C only),Nested (inner-tuned),8,142,M,R,False
+1,Quantum (C only),Nested (inner-tuned),9,33,R,M,False
+1,Quantum (C only),Nested (inner-tuned),12,132,M,R,False
+1,Quantum (C only),Nested (inner-tuned),24,147,M,R,False
+1,Quantum (C only),Nested (inner-tuned),30,125,M,M,True
+1,Quantum (C only),Nested (inner-tuned),37,136,M,M,True
+1,Quantum (C only),Nested (inner-tuned),39,146,M,M,True
+1,Quantum (C only),Nested (inner-tuned),41,18,R,R,True
+1,Quantum (C only),Nested (inner-tuned),44,25,R,R,True
+1,Quantum (C only),Nested (inner-tuned),55,19,R,M,False
+1,Quantum (C only),Nested (inner-tuned),67,22,R,M,False
+1,Quantum (C only),Nested (inner-tuned),71,139,M,R,False
+1,Quantum (C only),Nested (inner-tuned),74,26,R,R,True
+1,Quantum (C only),Nested (inner-tuned),75,134,M,M,True
+1,Quantum (C only),Nested (inner-tuned),76,138,M,R,False
+1,Quantum (C only),Nested (inner-tuned),77,126,M,M,True
+1,Quantum (C only),Nested (inner-tuned),78,34,R,M,False
+1,Quantum (C only),Nested (inner-tuned),93,28,R,M,False
+1,Quantum (C only),Nested (inner-tuned),95,148,M,R,False
+1,Quantum (C only),Nested (inner-tuned),97,128,M,M,True
+1,Quantum (C only),Nested (inner-tuned),103,30,R,R,True
+1,Quantum (C only),Nested (inner-tuned),120,24,R,R,True
+1,Quantum (C only),Nested (inner-tuned),123,127,M,M,True
+1,Quantum (C only),Nested (inner-tuned),124,31,R,R,True
+1,Quantum (C only),Nested (inner-tuned),127,145,M,R,False
+1,Quantum (C only),Nested (inner-tuned),130,17,R,M,False
+1,Quantum (C only),Nested (inner-tuned),142,35,R,R,True
+2,Quantum (C only),Nested (inner-tuned),5,47,R,M,False
+2,Quantum (C only),Nested (inner-tuned),10,149,M,R,False
+2,Quantum (C only),Nested (inner-tuned),11,44,R,R,True
+2,Quantum (C only),Nested (inner-tuned),14,163,M,R,False
+2,Quantum (C only),Nested (inner-tuned),17,38,R,R,True
+2,Quantum (C only),Nested (inner-tuned),18,162,M,R,False
+2,Quantum (C only),Nested (inner-tuned),22,54,R,R,True
+2,Quantum (C only),Nested (inner-tuned),23,154,M,R,False
+2,Quantum (C only),Nested (inner-tuned),46,152,M,R,False
+2,Quantum (C only),Nested (inner-tuned),54,50,R,R,True
+2,Quantum (C only),Nested (inner-tuned),56,36,R,R,True
+2,Quantum (C only),Nested (inner-tuned),57,151,M,R,False
+2,Quantum (C only),Nested (inner-tuned),60,43,R,R,True
+2,Quantum (C only),Nested (inner-tuned),65,165,M,R,False
+2,Quantum (C only),Nested (inner-tuned),70,42,R,R,True
+2,Quantum (C only),Nested (inner-tuned),73,49,R,M,False
+2,Quantum (C only),Nested (inner-tuned),82,160,M,M,True
+2,Quantum (C only),Nested (inner-tuned),83,46,R,M,False
+2,Quantum (C only),Nested (inner-tuned),86,39,R,R,True
+2,Quantum (C only),Nested (inner-tuned),88,159,M,M,True
+2,Quantum (C only),Nested (inner-tuned),89,45,R,R,True
+2,Quantum (C only),Nested (inner-tuned),91,156,M,M,True
+2,Quantum (C only),Nested (inner-tuned),107,53,R,R,True
+2,Quantum (C only),Nested (inner-tuned),108,153,M,R,False
+2,Quantum (C only),Nested (inner-tuned),109,40,R,R,True
+2,Quantum (C only),Nested (inner-tuned),112,155,M,R,False
+2,Quantum (C only),Nested (inner-tuned),115,164,M,R,False
+2,Quantum (C only),Nested (inner-tuned),121,157,M,M,True
+2,Quantum (C only),Nested (inner-tuned),139,150,M,R,False
+3,Quantum (C only),Nested (inner-tuned),3,55,R,R,True
+3,Quantum (C only),Nested (inner-tuned),6,187,M,M,True
+3,Quantum (C only),Nested (inner-tuned),7,176,M,M,True
+3,Quantum (C only),Nested (inner-tuned),15,183,M,R,False
+3,Quantum (C only),Nested (inner-tuned),20,179,M,R,False
+3,Quantum (C only),Nested (inner-tuned),28,186,M,M,True
+3,Quantum (C only),Nested (inner-tuned),31,72,R,R,True
+3,Quantum (C only),Nested (inner-tuned),47,66,R,R,True
+3,Quantum (C only),Nested (inner-tuned),53,170,M,R,False
+3,Quantum (C only),Nested (inner-tuned),58,65,R,R,True
+3,Quantum (C only),Nested (inner-tuned),62,70,R,R,True
+3,Quantum (C only),Nested (inner-tuned),68,67,R,R,True
+3,Quantum (C only),Nested (inner-tuned),72,167,M,R,False
+3,Quantum (C only),Nested (inner-tuned),90,178,M,R,False
+3,Quantum (C only),Nested (inner-tuned),92,172,M,R,False
+3,Quantum (C only),Nested (inner-tuned),96,73,R,R,True
+3,Quantum (C only),Nested (inner-tuned),99,181,M,M,True
+3,Quantum (C only),Nested (inner-tuned),104,69,R,R,True
+3,Quantum (C only),Nested (inner-tuned),110,56,R,R,True
+3,Quantum (C only),Nested (inner-tuned),111,180,M,R,False
+3,Quantum (C only),Nested (inner-tuned),114,64,R,R,True
+3,Quantum (C only),Nested (inner-tuned),119,68,R,R,True
+3,Quantum (C only),Nested (inner-tuned),125,62,R,R,True
+3,Quantum (C only),Nested (inner-tuned),126,166,M,M,True
+3,Quantum (C only),Nested (inner-tuned),129,173,M,R,False
+3,Quantum (C only),Nested (inner-tuned),131,185,M,R,False
+3,Quantum (C only),Nested (inner-tuned),138,171,M,R,False
+3,Quantum (C only),Nested (inner-tuned),144,61,R,R,True
+4,Quantum (C only),Nested (inner-tuned),13,193,M,R,False
+4,Quantum (C only),Nested (inner-tuned),25,195,M,M,True
+4,Quantum (C only),Nested (inner-tuned),26,200,M,M,True
+4,Quantum (C only),Nested (inner-tuned),32,206,M,M,True
+4,Quantum (C only),Nested (inner-tuned),34,196,M,M,True
+4,Quantum (C only),Nested (inner-tuned),35,83,R,M,False
+4,Quantum (C only),Nested (inner-tuned),38,207,M,R,False
+4,Quantum (C only),Nested (inner-tuned),43,81,R,M,False
+4,Quantum (C only),Nested (inner-tuned),45,80,R,M,False
+4,Quantum (C only),Nested (inner-tuned),48,192,M,M,True
+4,Quantum (C only),Nested (inner-tuned),49,87,R,M,False
+4,Quantum (C only),Nested (inner-tuned),52,197,M,M,True
+4,Quantum (C only),Nested (inner-tuned),59,79,R,R,True
+4,Quantum (C only),Nested (inner-tuned),61,76,R,R,True
+4,Quantum (C only),Nested (inner-tuned),64,85,R,M,False
+4,Quantum (C only),Nested (inner-tuned),79,96,R,R,True
+4,Quantum (C only),Nested (inner-tuned),80,189,M,M,True
+4,Quantum (C only),Nested (inner-tuned),84,201,M,M,True
+4,Quantum (C only),Nested (inner-tuned),87,188,M,M,True
+4,Quantum (C only),Nested (inner-tuned),100,89,R,M,False
+4,Quantum (C only),Nested (inner-tuned),101,191,M,M,True
+4,Quantum (C only),Nested (inner-tuned),106,75,R,R,True
+4,Quantum (C only),Nested (inner-tuned),118,95,R,R,True
+4,Quantum (C only),Nested (inner-tuned),122,78,R,M,False
+4,Quantum (C only),Nested (inner-tuned),132,198,M,M,True
+4,Quantum (C only),Nested (inner-tuned),133,93,R,M,False
+4,Quantum (C only),Nested (inner-tuned),137,194,M,M,True
+4,Quantum (C only),Nested (inner-tuned),143,190,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),1,107,M,R,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),16,116,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),19,0,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),21,6,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),27,98,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),29,13,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),33,109,M,R,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),36,11,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),40,115,M,R,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),42,120,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),50,118,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),51,9,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),63,3,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),66,114,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),69,121,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),81,5,R,M,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),85,12,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),94,8,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),98,117,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),102,10,R,R,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),105,100,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),113,4,R,M,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),116,7,R,M,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),117,113,M,R,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),128,16,R,M,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),134,122,M,M,True
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),135,106,M,R,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),136,102,M,R,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),140,112,M,R,False
+0,"RBF tuned (C,gamma)",Nested (inner-tuned),141,15,R,R,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),0,27,R,M,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),2,135,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),4,141,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),8,142,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),9,33,R,M,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),12,132,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),24,147,M,M,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),30,125,M,M,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),37,136,M,M,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),39,146,M,M,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),41,18,R,R,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),44,25,R,R,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),55,19,R,M,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),67,22,R,R,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),71,139,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),74,26,R,R,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),75,134,M,M,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),76,138,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),77,126,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),78,34,R,M,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),93,28,R,M,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),95,148,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),97,128,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),103,30,R,R,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),120,24,R,R,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),123,127,M,M,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),124,31,R,R,True
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),127,145,M,R,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),130,17,R,M,False
+1,"RBF tuned (C,gamma)",Nested (inner-tuned),142,35,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),5,47,R,M,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),10,149,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),11,44,R,M,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),14,163,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),17,38,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),18,162,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),22,54,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),23,154,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),46,152,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),54,50,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),56,36,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),57,151,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),60,43,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),65,165,M,M,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),70,42,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),73,49,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),82,160,M,M,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),83,46,R,M,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),86,39,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),88,159,M,M,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),89,45,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),91,156,M,M,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),107,53,R,R,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),108,153,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),109,40,R,M,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),112,155,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),115,164,M,R,False
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),121,157,M,M,True
+2,"RBF tuned (C,gamma)",Nested (inner-tuned),139,150,M,R,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),3,55,R,M,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),6,187,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),7,176,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),15,183,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),20,179,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),28,186,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),31,72,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),47,66,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),53,170,M,R,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),58,65,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),62,70,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),68,67,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),72,167,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),90,178,M,R,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),92,172,M,R,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),96,73,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),99,181,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),104,69,R,M,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),110,56,R,M,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),111,180,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),114,64,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),119,68,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),125,62,R,R,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),126,166,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),129,173,M,R,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),131,185,M,M,True
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),138,171,M,R,False
+3,"RBF tuned (C,gamma)",Nested (inner-tuned),144,61,R,R,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),13,193,M,R,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),25,195,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),26,200,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),32,206,M,R,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),34,196,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),35,83,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),38,207,M,R,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),43,81,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),45,80,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),48,192,M,R,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),49,87,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),52,197,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),59,79,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),61,76,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),64,85,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),79,96,R,R,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),80,189,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),84,201,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),87,188,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),100,89,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),101,191,M,R,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),106,75,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),118,95,R,R,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),122,78,R,M,False
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),132,198,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),133,93,R,R,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),137,194,M,M,True
+4,"RBF tuned (C,gamma)",Nested (inner-tuned),143,190,M,M,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),1,107,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),16,116,M,M,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),19,0,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),21,6,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),27,98,M,M,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),29,13,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),33,109,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),36,11,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),40,115,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),42,120,M,M,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),50,118,M,M,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),51,9,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),63,3,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),66,114,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),69,121,M,M,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),81,5,R,M,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),85,12,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),94,8,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),98,117,M,M,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),102,10,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),105,100,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),113,4,R,M,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),116,7,R,M,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),117,113,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),128,16,R,R,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),134,122,M,M,True
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),135,106,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),136,102,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),140,112,M,R,False
+0,"Polynomial (d,C,gamma)",Nested (inner-tuned),141,15,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),0,27,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),2,135,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),4,141,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),8,142,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),9,33,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),12,132,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),24,147,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),30,125,M,M,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),37,136,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),39,146,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),41,18,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),44,25,R,M,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),55,19,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),67,22,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),71,139,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),74,26,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),75,134,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),76,138,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),77,126,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),78,34,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),93,28,R,M,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),95,148,M,M,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),97,128,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),103,30,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),120,24,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),123,127,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),124,31,R,R,True
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),127,145,M,R,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),130,17,R,M,False
+1,"Polynomial (d,C,gamma)",Nested (inner-tuned),142,35,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),5,47,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),10,149,M,R,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),11,44,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),14,163,M,R,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),17,38,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),18,162,M,M,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),22,54,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),23,154,M,R,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),46,152,M,R,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),54,50,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),56,36,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),57,151,M,R,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),60,43,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),65,165,M,R,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),70,42,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),73,49,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),82,160,M,M,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),83,46,R,M,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),86,39,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),88,159,M,M,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),89,45,R,M,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),91,156,M,M,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),107,53,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),108,153,M,R,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),109,40,R,R,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),112,155,M,R,False
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),115,164,M,M,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),121,157,M,M,True
+2,"Polynomial (d,C,gamma)",Nested (inner-tuned),139,150,M,R,False
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),3,55,R,M,False
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),6,187,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),7,176,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),15,183,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),20,179,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),28,186,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),31,72,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),47,66,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),53,170,M,R,False
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),58,65,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),62,70,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),68,67,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),72,167,M,R,False
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),90,178,M,R,False
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),92,172,M,R,False
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),96,73,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),99,181,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),104,69,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),110,56,R,M,False
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),111,180,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),114,64,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),119,68,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),125,62,R,R,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),126,166,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),129,173,M,R,False
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),131,185,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),138,171,M,M,True
+3,"Polynomial (d,C,gamma)",Nested (inner-tuned),144,61,R,R,True
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),13,193,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),25,195,M,M,True
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),26,200,M,M,True
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),32,206,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),34,196,M,M,True
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),35,83,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),38,207,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),43,81,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),45,80,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),48,192,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),49,87,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),52,197,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),59,79,R,R,True
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),61,76,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),64,85,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),79,96,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),80,189,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),84,201,M,M,True
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),87,188,M,M,True
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),100,89,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),101,191,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),106,75,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),118,95,R,R,True
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),122,78,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),132,198,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),133,93,R,M,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),137,194,M,R,False
+4,"Polynomial (d,C,gamma)",Nested (inner-tuned),143,190,M,R,False
+0,Linear (C),Nested (inner-tuned),1,107,M,R,False
+0,Linear (C),Nested (inner-tuned),16,116,M,M,True
+0,Linear (C),Nested (inner-tuned),19,0,R,R,True
+0,Linear (C),Nested (inner-tuned),21,6,R,R,True
+0,Linear (C),Nested (inner-tuned),27,98,M,M,True
+0,Linear (C),Nested (inner-tuned),29,13,R,R,True
+0,Linear (C),Nested (inner-tuned),33,109,M,R,False
+0,Linear (C),Nested (inner-tuned),36,11,R,R,True
+0,Linear (C),Nested (inner-tuned),40,115,M,R,False
+0,Linear (C),Nested (inner-tuned),42,120,M,M,True
+0,Linear (C),Nested (inner-tuned),50,118,M,M,True
+0,Linear (C),Nested (inner-tuned),51,9,R,R,True
+0,Linear (C),Nested (inner-tuned),63,3,R,R,True
+0,Linear (C),Nested (inner-tuned),66,114,M,M,True
+0,Linear (C),Nested (inner-tuned),69,121,M,M,True
+0,Linear (C),Nested (inner-tuned),81,5,R,M,False
+0,Linear (C),Nested (inner-tuned),85,12,R,R,True
+0,Linear (C),Nested (inner-tuned),94,8,R,R,True
+0,Linear (C),Nested (inner-tuned),98,117,M,M,True
+0,Linear (C),Nested (inner-tuned),102,10,R,R,True
+0,Linear (C),Nested (inner-tuned),105,100,M,M,True
+0,Linear (C),Nested (inner-tuned),113,4,R,M,False
+0,Linear (C),Nested (inner-tuned),116,7,R,M,False
+0,Linear (C),Nested (inner-tuned),117,113,M,R,False
+0,Linear (C),Nested (inner-tuned),128,16,R,M,False
+0,Linear (C),Nested (inner-tuned),134,122,M,M,True
+0,Linear (C),Nested (inner-tuned),135,106,M,R,False
+0,Linear (C),Nested (inner-tuned),136,102,M,R,False
+0,Linear (C),Nested (inner-tuned),140,112,M,R,False
+0,Linear (C),Nested (inner-tuned),141,15,R,R,True
+1,Linear (C),Nested (inner-tuned),0,27,R,M,False
+1,Linear (C),Nested (inner-tuned),2,135,M,M,True
+1,Linear (C),Nested (inner-tuned),4,141,M,M,True
+1,Linear (C),Nested (inner-tuned),8,142,M,M,True
+1,Linear (C),Nested (inner-tuned),9,33,R,M,False
+1,Linear (C),Nested (inner-tuned),12,132,M,M,True
+1,Linear (C),Nested (inner-tuned),24,147,M,M,True
+1,Linear (C),Nested (inner-tuned),30,125,M,M,True
+1,Linear (C),Nested (inner-tuned),37,136,M,M,True
+1,Linear (C),Nested (inner-tuned),39,146,M,M,True
+1,Linear (C),Nested (inner-tuned),41,18,R,R,True
+1,Linear (C),Nested (inner-tuned),44,25,R,R,True
+1,Linear (C),Nested (inner-tuned),55,19,R,M,False
+1,Linear (C),Nested (inner-tuned),67,22,R,M,False
+1,Linear (C),Nested (inner-tuned),71,139,M,M,True
+1,Linear (C),Nested (inner-tuned),74,26,R,M,False
+1,Linear (C),Nested (inner-tuned),75,134,M,M,True
+1,Linear (C),Nested (inner-tuned),76,138,M,M,True
+1,Linear (C),Nested (inner-tuned),77,126,M,M,True
+1,Linear (C),Nested (inner-tuned),78,34,R,R,True
+1,Linear (C),Nested (inner-tuned),93,28,R,M,False
+1,Linear (C),Nested (inner-tuned),95,148,M,M,True
+1,Linear (C),Nested (inner-tuned),97,128,M,M,True
+1,Linear (C),Nested (inner-tuned),103,30,R,M,False
+1,Linear (C),Nested (inner-tuned),120,24,R,R,True
+1,Linear (C),Nested (inner-tuned),123,127,M,M,True
+1,Linear (C),Nested (inner-tuned),124,31,R,R,True
+1,Linear (C),Nested (inner-tuned),127,145,M,M,True
+1,Linear (C),Nested (inner-tuned),130,17,R,M,False
+1,Linear (C),Nested (inner-tuned),142,35,R,M,False
+2,Linear (C),Nested (inner-tuned),5,47,R,R,True
+2,Linear (C),Nested (inner-tuned),10,149,M,R,False
+2,Linear (C),Nested (inner-tuned),11,44,R,M,False
+2,Linear (C),Nested (inner-tuned),14,163,M,R,False
+2,Linear (C),Nested (inner-tuned),17,38,R,R,True
+2,Linear (C),Nested (inner-tuned),18,162,M,M,True
+2,Linear (C),Nested (inner-tuned),22,54,R,R,True
+2,Linear (C),Nested (inner-tuned),23,154,M,R,False
+2,Linear (C),Nested (inner-tuned),46,152,M,R,False
+2,Linear (C),Nested (inner-tuned),54,50,R,R,True
+2,Linear (C),Nested (inner-tuned),56,36,R,R,True
+2,Linear (C),Nested (inner-tuned),57,151,M,R,False
+2,Linear (C),Nested (inner-tuned),60,43,R,R,True
+2,Linear (C),Nested (inner-tuned),65,165,M,R,False
+2,Linear (C),Nested (inner-tuned),70,42,R,R,True
+2,Linear (C),Nested (inner-tuned),73,49,R,M,False
+2,Linear (C),Nested (inner-tuned),82,160,M,M,True
+2,Linear (C),Nested (inner-tuned),83,46,R,R,True
+2,Linear (C),Nested (inner-tuned),86,39,R,R,True
+2,Linear (C),Nested (inner-tuned),88,159,M,M,True
+2,Linear (C),Nested (inner-tuned),89,45,R,R,True
+2,Linear (C),Nested (inner-tuned),91,156,M,M,True
+2,Linear (C),Nested (inner-tuned),107,53,R,R,True
+2,Linear (C),Nested (inner-tuned),108,153,M,R,False
+2,Linear (C),Nested (inner-tuned),109,40,R,R,True
+2,Linear (C),Nested (inner-tuned),112,155,M,R,False
+2,Linear (C),Nested (inner-tuned),115,164,M,M,True
+2,Linear (C),Nested (inner-tuned),121,157,M,M,True
+2,Linear (C),Nested (inner-tuned),139,150,M,R,False
+3,Linear (C),Nested (inner-tuned),3,55,R,M,False
+3,Linear (C),Nested (inner-tuned),6,187,M,M,True
+3,Linear (C),Nested (inner-tuned),7,176,M,M,True
+3,Linear (C),Nested (inner-tuned),15,183,M,M,True
+3,Linear (C),Nested (inner-tuned),20,179,M,M,True
+3,Linear (C),Nested (inner-tuned),28,186,M,M,True
+3,Linear (C),Nested (inner-tuned),31,72,R,R,True
+3,Linear (C),Nested (inner-tuned),47,66,R,R,True
+3,Linear (C),Nested (inner-tuned),53,170,M,R,False
+3,Linear (C),Nested (inner-tuned),58,65,R,R,True
+3,Linear (C),Nested (inner-tuned),62,70,R,R,True
+3,Linear (C),Nested (inner-tuned),68,67,R,R,True
+3,Linear (C),Nested (inner-tuned),72,167,M,R,False
+3,Linear (C),Nested (inner-tuned),90,178,M,R,False
+3,Linear (C),Nested (inner-tuned),92,172,M,R,False
+3,Linear (C),Nested (inner-tuned),96,73,R,R,True
+3,Linear (C),Nested (inner-tuned),99,181,M,M,True
+3,Linear (C),Nested (inner-tuned),104,69,R,R,True
+3,Linear (C),Nested (inner-tuned),110,56,R,M,False
+3,Linear (C),Nested (inner-tuned),111,180,M,M,True
+3,Linear (C),Nested (inner-tuned),114,64,R,R,True
+3,Linear (C),Nested (inner-tuned),119,68,R,R,True
+3,Linear (C),Nested (inner-tuned),125,62,R,R,True
+3,Linear (C),Nested (inner-tuned),126,166,M,M,True
+3,Linear (C),Nested (inner-tuned),129,173,M,M,True
+3,Linear (C),Nested (inner-tuned),131,185,M,M,True
+3,Linear (C),Nested (inner-tuned),138,171,M,M,True
+3,Linear (C),Nested (inner-tuned),144,61,R,R,True
+4,Linear (C),Nested (inner-tuned),13,193,M,R,False
+4,Linear (C),Nested (inner-tuned),25,195,M,M,True
+4,Linear (C),Nested (inner-tuned),26,200,M,M,True
+4,Linear (C),Nested (inner-tuned),32,206,M,M,True
+4,Linear (C),Nested (inner-tuned),34,196,M,M,True
+4,Linear (C),Nested (inner-tuned),35,83,R,M,False
+4,Linear (C),Nested (inner-tuned),38,207,M,R,False
+4,Linear (C),Nested (inner-tuned),43,81,R,M,False
+4,Linear (C),Nested (inner-tuned),45,80,R,M,False
+4,Linear (C),Nested (inner-tuned),48,192,M,M,True
+4,Linear (C),Nested (inner-tuned),49,87,R,M,False
+4,Linear (C),Nested (inner-tuned),52,197,M,M,True
+4,Linear (C),Nested (inner-tuned),59,79,R,R,True
+4,Linear (C),Nested (inner-tuned),61,76,R,R,True
+4,Linear (C),Nested (inner-tuned),64,85,R,M,False
+4,Linear (C),Nested (inner-tuned),79,96,R,R,True
+4,Linear (C),Nested (inner-tuned),80,189,M,M,True
+4,Linear (C),Nested (inner-tuned),84,201,M,M,True
+4,Linear (C),Nested (inner-tuned),87,188,M,M,True
+4,Linear (C),Nested (inner-tuned),100,89,R,M,False
+4,Linear (C),Nested (inner-tuned),101,191,M,M,True
+4,Linear (C),Nested (inner-tuned),106,75,R,R,True
+4,Linear (C),Nested (inner-tuned),118,95,R,R,True
+4,Linear (C),Nested (inner-tuned),122,78,R,M,False
+4,Linear (C),Nested (inner-tuned),132,198,M,M,True
+4,Linear (C),Nested (inner-tuned),133,93,R,M,False
+4,Linear (C),Nested (inner-tuned),137,194,M,M,True
+4,Linear (C),Nested (inner-tuned),143,190,M,M,True
+0,Quantum (C only),Fixed (random-CV config),1,107,M,R,False
+0,Quantum (C only),Fixed (random-CV config),16,116,M,M,True
+0,Quantum (C only),Fixed (random-CV config),19,0,R,R,True
+0,Quantum (C only),Fixed (random-CV config),21,6,R,M,False
+0,Quantum (C only),Fixed (random-CV config),27,98,M,M,True
+0,Quantum (C only),Fixed (random-CV config),29,13,R,R,True
+0,Quantum (C only),Fixed (random-CV config),33,109,M,R,False
+0,Quantum (C only),Fixed (random-CV config),36,11,R,R,True
+0,Quantum (C only),Fixed (random-CV config),40,115,M,R,False
+0,Quantum (C only),Fixed (random-CV config),42,120,M,R,False
+0,Quantum (C only),Fixed (random-CV config),50,118,M,M,True
+0,Quantum (C only),Fixed (random-CV config),51,9,R,R,True
+0,Quantum (C only),Fixed (random-CV config),63,3,R,M,False
+0,Quantum (C only),Fixed (random-CV config),66,114,M,R,False
+0,Quantum (C only),Fixed (random-CV config),69,121,M,R,False
+0,Quantum (C only),Fixed (random-CV config),81,5,R,M,False
+0,Quantum (C only),Fixed (random-CV config),85,12,R,M,False
+0,Quantum (C only),Fixed (random-CV config),94,8,R,R,True
+0,Quantum (C only),Fixed (random-CV config),98,117,M,R,False
+0,Quantum (C only),Fixed (random-CV config),102,10,R,R,True
+0,Quantum (C only),Fixed (random-CV config),105,100,M,R,False
+0,Quantum (C only),Fixed (random-CV config),113,4,R,M,False
+0,Quantum (C only),Fixed (random-CV config),116,7,R,M,False
+0,Quantum (C only),Fixed (random-CV config),117,113,M,R,False
+0,Quantum (C only),Fixed (random-CV config),128,16,R,R,True
+0,Quantum (C only),Fixed (random-CV config),134,122,M,M,True
+0,Quantum (C only),Fixed (random-CV config),135,106,M,R,False
+0,Quantum (C only),Fixed (random-CV config),136,102,M,R,False
+0,Quantum (C only),Fixed (random-CV config),140,112,M,R,False
+0,Quantum (C only),Fixed (random-CV config),141,15,R,R,True
+1,Quantum (C only),Fixed (random-CV config),0,27,R,M,False
+1,Quantum (C only),Fixed (random-CV config),2,135,M,R,False
+1,Quantum (C only),Fixed (random-CV config),4,141,M,R,False
+1,Quantum (C only),Fixed (random-CV config),8,142,M,R,False
+1,Quantum (C only),Fixed (random-CV config),9,33,R,M,False
+1,Quantum (C only),Fixed (random-CV config),12,132,M,R,False
+1,Quantum (C only),Fixed (random-CV config),24,147,M,R,False
+1,Quantum (C only),Fixed (random-CV config),30,125,M,M,True
+1,Quantum (C only),Fixed (random-CV config),37,136,M,M,True
+1,Quantum (C only),Fixed (random-CV config),39,146,M,M,True
+1,Quantum (C only),Fixed (random-CV config),41,18,R,R,True
+1,Quantum (C only),Fixed (random-CV config),44,25,R,R,True
+1,Quantum (C only),Fixed (random-CV config),55,19,R,M,False
+1,Quantum (C only),Fixed (random-CV config),67,22,R,M,False
+1,Quantum (C only),Fixed (random-CV config),71,139,M,R,False
+1,Quantum (C only),Fixed (random-CV config),74,26,R,R,True
+1,Quantum (C only),Fixed (random-CV config),75,134,M,M,True
+1,Quantum (C only),Fixed (random-CV config),76,138,M,R,False
+1,Quantum (C only),Fixed (random-CV config),77,126,M,M,True
+1,Quantum (C only),Fixed (random-CV config),78,34,R,M,False
+1,Quantum (C only),Fixed (random-CV config),93,28,R,M,False
+1,Quantum (C only),Fixed (random-CV config),95,148,M,R,False
+1,Quantum (C only),Fixed (random-CV config),97,128,M,M,True
+1,Quantum (C only),Fixed (random-CV config),103,30,R,R,True
+1,Quantum (C only),Fixed (random-CV config),120,24,R,R,True
+1,Quantum (C only),Fixed (random-CV config),123,127,M,R,False
+1,Quantum (C only),Fixed (random-CV config),124,31,R,R,True
+1,Quantum (C only),Fixed (random-CV config),127,145,M,R,False
+1,Quantum (C only),Fixed (random-CV config),130,17,R,M,False
+1,Quantum (C only),Fixed (random-CV config),142,35,R,R,True
+2,Quantum (C only),Fixed (random-CV config),5,47,R,M,False
+2,Quantum (C only),Fixed (random-CV config),10,149,M,R,False
+2,Quantum (C only),Fixed (random-CV config),11,44,R,R,True
+2,Quantum (C only),Fixed (random-CV config),14,163,M,R,False
+2,Quantum (C only),Fixed (random-CV config),17,38,R,R,True
+2,Quantum (C only),Fixed (random-CV config),18,162,M,R,False
+2,Quantum (C only),Fixed (random-CV config),22,54,R,R,True
+2,Quantum (C only),Fixed (random-CV config),23,154,M,R,False
+2,Quantum (C only),Fixed (random-CV config),46,152,M,R,False
+2,Quantum (C only),Fixed (random-CV config),54,50,R,R,True
+2,Quantum (C only),Fixed (random-CV config),56,36,R,R,True
+2,Quantum (C only),Fixed (random-CV config),57,151,M,R,False
+2,Quantum (C only),Fixed (random-CV config),60,43,R,R,True
+2,Quantum (C only),Fixed (random-CV config),65,165,M,R,False
+2,Quantum (C only),Fixed (random-CV config),70,42,R,R,True
+2,Quantum (C only),Fixed (random-CV config),73,49,R,M,False
+2,Quantum (C only),Fixed (random-CV config),82,160,M,M,True
+2,Quantum (C only),Fixed (random-CV config),83,46,R,M,False
+2,Quantum (C only),Fixed (random-CV config),86,39,R,R,True
+2,Quantum (C only),Fixed (random-CV config),88,159,M,M,True
+2,Quantum (C only),Fixed (random-CV config),89,45,R,R,True
+2,Quantum (C only),Fixed (random-CV config),91,156,M,M,True
+2,Quantum (C only),Fixed (random-CV config),107,53,R,R,True
+2,Quantum (C only),Fixed (random-CV config),108,153,M,R,False
+2,Quantum (C only),Fixed (random-CV config),109,40,R,R,True
+2,Quantum (C only),Fixed (random-CV config),112,155,M,R,False
+2,Quantum (C only),Fixed (random-CV config),115,164,M,R,False
+2,Quantum (C only),Fixed (random-CV config),121,157,M,M,True
+2,Quantum (C only),Fixed (random-CV config),139,150,M,R,False
+3,Quantum (C only),Fixed (random-CV config),3,55,R,R,True
+3,Quantum (C only),Fixed (random-CV config),6,187,M,M,True
+3,Quantum (C only),Fixed (random-CV config),7,176,M,M,True
+3,Quantum (C only),Fixed (random-CV config),15,183,M,R,False
+3,Quantum (C only),Fixed (random-CV config),20,179,M,R,False
+3,Quantum (C only),Fixed (random-CV config),28,186,M,M,True
+3,Quantum (C only),Fixed (random-CV config),31,72,R,R,True
+3,Quantum (C only),Fixed (random-CV config),47,66,R,R,True
+3,Quantum (C only),Fixed (random-CV config),53,170,M,R,False
+3,Quantum (C only),Fixed (random-CV config),58,65,R,R,True
+3,Quantum (C only),Fixed (random-CV config),62,70,R,R,True
+3,Quantum (C only),Fixed (random-CV config),68,67,R,R,True
+3,Quantum (C only),Fixed (random-CV config),72,167,M,M,True
+3,Quantum (C only),Fixed (random-CV config),90,178,M,R,False
+3,Quantum (C only),Fixed (random-CV config),92,172,M,R,False
+3,Quantum (C only),Fixed (random-CV config),96,73,R,R,True
+3,Quantum (C only),Fixed (random-CV config),99,181,M,M,True
+3,Quantum (C only),Fixed (random-CV config),104,69,R,R,True
+3,Quantum (C only),Fixed (random-CV config),110,56,R,R,True
+3,Quantum (C only),Fixed (random-CV config),111,180,M,R,False
+3,Quantum (C only),Fixed (random-CV config),114,64,R,R,True
+3,Quantum (C only),Fixed (random-CV config),119,68,R,R,True
+3,Quantum (C only),Fixed (random-CV config),125,62,R,R,True
+3,Quantum (C only),Fixed (random-CV config),126,166,M,M,True
+3,Quantum (C only),Fixed (random-CV config),129,173,M,R,False
+3,Quantum (C only),Fixed (random-CV config),131,185,M,R,False
+3,Quantum (C only),Fixed (random-CV config),138,171,M,R,False
+3,Quantum (C only),Fixed (random-CV config),144,61,R,R,True
+4,Quantum (C only),Fixed (random-CV config),13,193,M,R,False
+4,Quantum (C only),Fixed (random-CV config),25,195,M,M,True
+4,Quantum (C only),Fixed (random-CV config),26,200,M,M,True
+4,Quantum (C only),Fixed (random-CV config),32,206,M,M,True
+4,Quantum (C only),Fixed (random-CV config),34,196,M,M,True
+4,Quantum (C only),Fixed (random-CV config),35,83,R,M,False
+4,Quantum (C only),Fixed (random-CV config),38,207,M,R,False
+4,Quantum (C only),Fixed (random-CV config),43,81,R,M,False
+4,Quantum (C only),Fixed (random-CV config),45,80,R,M,False
+4,Quantum (C only),Fixed (random-CV config),48,192,M,M,True
+4,Quantum (C only),Fixed (random-CV config),49,87,R,M,False
+4,Quantum (C only),Fixed (random-CV config),52,197,M,M,True
+4,Quantum (C only),Fixed (random-CV config),59,79,R,R,True
+4,Quantum (C only),Fixed (random-CV config),61,76,R,R,True
+4,Quantum (C only),Fixed (random-CV config),64,85,R,M,False
+4,Quantum (C only),Fixed (random-CV config),79,96,R,R,True
+4,Quantum (C only),Fixed (random-CV config),80,189,M,M,True
+4,Quantum (C only),Fixed (random-CV config),84,201,M,M,True
+4,Quantum (C only),Fixed (random-CV config),87,188,M,M,True
+4,Quantum (C only),Fixed (random-CV config),100,89,R,M,False
+4,Quantum (C only),Fixed (random-CV config),101,191,M,M,True
+4,Quantum (C only),Fixed (random-CV config),106,75,R,R,True
+4,Quantum (C only),Fixed (random-CV config),118,95,R,M,False
+4,Quantum (C only),Fixed (random-CV config),122,78,R,M,False
+4,Quantum (C only),Fixed (random-CV config),132,198,M,M,True
+4,Quantum (C only),Fixed (random-CV config),133,93,R,M,False
+4,Quantum (C only),Fixed (random-CV config),137,194,M,M,True
+4,Quantum (C only),Fixed (random-CV config),143,190,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),1,107,M,R,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),16,116,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),19,0,R,R,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),21,6,R,R,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),27,98,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),29,13,R,R,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),33,109,M,R,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),36,11,R,R,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),40,115,M,R,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),42,120,M,R,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),50,118,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),51,9,R,R,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),63,3,R,M,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),66,114,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),69,121,M,R,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),81,5,R,R,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),85,12,R,M,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),94,8,R,M,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),98,117,M,R,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),102,10,R,R,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),105,100,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),113,4,R,M,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),116,7,R,R,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),117,113,M,R,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),128,16,R,M,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),134,122,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),135,106,M,R,False
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),136,102,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),140,112,M,M,True
+0,"RBF tuned (C,gamma)",Fixed (random-CV config),141,15,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),0,27,R,M,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),2,135,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),4,141,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),8,142,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),9,33,R,M,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),12,132,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),24,147,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),30,125,M,M,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),37,136,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),39,146,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),41,18,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),44,25,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),55,19,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),67,22,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),71,139,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),74,26,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),75,134,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),76,138,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),77,126,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),78,34,R,M,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),93,28,R,M,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),95,148,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),97,128,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),103,30,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),120,24,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),123,127,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),124,31,R,R,True
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),127,145,M,R,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),130,17,R,M,False
+1,"RBF tuned (C,gamma)",Fixed (random-CV config),142,35,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),5,47,R,M,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),10,149,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),11,44,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),14,163,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),17,38,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),18,162,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),22,54,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),23,154,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),46,152,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),54,50,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),56,36,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),57,151,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),60,43,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),65,165,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),70,42,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),73,49,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),82,160,M,M,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),83,46,R,M,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),86,39,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),88,159,M,M,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),89,45,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),91,156,M,M,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),107,53,R,R,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),108,153,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),109,40,R,M,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),112,155,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),115,164,M,R,False
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),121,157,M,M,True
+2,"RBF tuned (C,gamma)",Fixed (random-CV config),139,150,M,R,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),3,55,R,M,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),6,187,M,M,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),7,176,M,M,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),15,183,M,M,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),20,179,M,R,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),28,186,M,M,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),31,72,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),47,66,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),53,170,M,R,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),58,65,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),62,70,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),68,67,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),72,167,M,M,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),90,178,M,R,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),92,172,M,R,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),96,73,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),99,181,M,M,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),104,69,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),110,56,R,M,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),111,180,M,M,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),114,64,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),119,68,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),125,62,R,R,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),126,166,M,R,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),129,173,M,R,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),131,185,M,M,True
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),138,171,M,R,False
+3,"RBF tuned (C,gamma)",Fixed (random-CV config),144,61,R,R,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),13,193,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),25,195,M,R,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),26,200,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),32,206,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),34,196,M,R,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),35,83,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),38,207,M,R,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),43,81,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),45,80,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),48,192,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),49,87,R,R,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),52,197,M,R,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),59,79,R,R,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),61,76,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),64,85,R,R,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),79,96,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),80,189,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),84,201,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),87,188,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),100,89,R,R,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),101,191,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),106,75,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),118,95,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),122,78,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),132,198,M,R,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),133,93,R,M,False
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),137,194,M,M,True
+4,"RBF tuned (C,gamma)",Fixed (random-CV config),143,190,M,M,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),1,107,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),16,116,M,M,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),19,0,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),21,6,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),27,98,M,M,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),29,13,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),33,109,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),36,11,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),40,115,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),42,120,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),50,118,M,M,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),51,9,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),63,3,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),66,114,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),69,121,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),81,5,R,M,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),85,12,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),94,8,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),98,117,M,M,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),102,10,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),105,100,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),113,4,R,M,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),116,7,R,R,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),117,113,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),128,16,R,M,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),134,122,M,M,True
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),135,106,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),136,102,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),140,112,M,R,False
+0,"Polynomial (d,C,gamma)",Fixed (random-CV config),141,15,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),0,27,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),2,135,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),4,141,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),8,142,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),9,33,R,M,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),12,132,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),24,147,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),30,125,M,M,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),37,136,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),39,146,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),41,18,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),44,25,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),55,19,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),67,22,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),71,139,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),74,26,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),75,134,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),76,138,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),77,126,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),78,34,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),93,28,R,M,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),95,148,M,M,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),97,128,M,M,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),103,30,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),120,24,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),123,127,M,M,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),124,31,R,R,True
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),127,145,M,R,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),130,17,R,M,False
+1,"Polynomial (d,C,gamma)",Fixed (random-CV config),142,35,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),5,47,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),10,149,M,R,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),11,44,R,M,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),14,163,M,R,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),17,38,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),18,162,M,M,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),22,54,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),23,154,M,R,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),46,152,M,R,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),54,50,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),56,36,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),57,151,M,R,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),60,43,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),65,165,M,R,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),70,42,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),73,49,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),82,160,M,M,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),83,46,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),86,39,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),88,159,M,M,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),89,45,R,M,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),91,156,M,M,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),107,53,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),108,153,M,R,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),109,40,R,R,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),112,155,M,R,False
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),115,164,M,M,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),121,157,M,M,True
+2,"Polynomial (d,C,gamma)",Fixed (random-CV config),139,150,M,R,False
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),3,55,R,M,False
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),6,187,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),7,176,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),15,183,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),20,179,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),28,186,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),31,72,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),47,66,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),53,170,M,R,False
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),58,65,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),62,70,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),68,67,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),72,167,M,R,False
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),90,178,M,R,False
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),92,172,M,R,False
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),96,73,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),99,181,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),104,69,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),110,56,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),111,180,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),114,64,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),119,68,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),125,62,R,R,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),126,166,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),129,173,M,R,False
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),131,185,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),138,171,M,M,True
+3,"Polynomial (d,C,gamma)",Fixed (random-CV config),144,61,R,R,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),13,193,M,R,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),25,195,M,M,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),26,200,M,M,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),32,206,M,R,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),34,196,M,M,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),35,83,R,M,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),38,207,M,R,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),43,81,R,M,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),45,80,R,M,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),48,192,M,R,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),49,87,R,M,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),52,197,M,M,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),59,79,R,R,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),61,76,R,M,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),64,85,R,M,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),79,96,R,R,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),80,189,M,M,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),84,201,M,M,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),87,188,M,M,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),100,89,R,M,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),101,191,M,R,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),106,75,R,R,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),118,95,R,R,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),122,78,R,M,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),132,198,M,M,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),133,93,R,R,True
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),137,194,M,R,False
+4,"Polynomial (d,C,gamma)",Fixed (random-CV config),143,190,M,M,True
+0,Linear (C),Fixed (random-CV config),1,107,M,R,False
+0,Linear (C),Fixed (random-CV config),16,116,M,M,True
+0,Linear (C),Fixed (random-CV config),19,0,R,R,True
+0,Linear (C),Fixed (random-CV config),21,6,R,R,True
+0,Linear (C),Fixed (random-CV config),27,98,M,M,True
+0,Linear (C),Fixed (random-CV config),29,13,R,R,True
+0,Linear (C),Fixed (random-CV config),33,109,M,R,False
+0,Linear (C),Fixed (random-CV config),36,11,R,R,True
+0,Linear (C),Fixed (random-CV config),40,115,M,R,False
+0,Linear (C),Fixed (random-CV config),42,120,M,M,True
+0,Linear (C),Fixed (random-CV config),50,118,M,M,True
+0,Linear (C),Fixed (random-CV config),51,9,R,R,True
+0,Linear (C),Fixed (random-CV config),63,3,R,R,True
+0,Linear (C),Fixed (random-CV config),66,114,M,M,True
+0,Linear (C),Fixed (random-CV config),69,121,M,M,True
+0,Linear (C),Fixed (random-CV config),81,5,R,M,False
+0,Linear (C),Fixed (random-CV config),85,12,R,R,True
+0,Linear (C),Fixed (random-CV config),94,8,R,R,True
+0,Linear (C),Fixed (random-CV config),98,117,M,M,True
+0,Linear (C),Fixed (random-CV config),102,10,R,R,True
+0,Linear (C),Fixed (random-CV config),105,100,M,M,True
+0,Linear (C),Fixed (random-CV config),113,4,R,M,False
+0,Linear (C),Fixed (random-CV config),116,7,R,M,False
+0,Linear (C),Fixed (random-CV config),117,113,M,R,False
+0,Linear (C),Fixed (random-CV config),128,16,R,M,False
+0,Linear (C),Fixed (random-CV config),134,122,M,M,True
+0,Linear (C),Fixed (random-CV config),135,106,M,R,False
+0,Linear (C),Fixed (random-CV config),136,102,M,R,False
+0,Linear (C),Fixed (random-CV config),140,112,M,R,False
+0,Linear (C),Fixed (random-CV config),141,15,R,R,True
+1,Linear (C),Fixed (random-CV config),0,27,R,M,False
+1,Linear (C),Fixed (random-CV config),2,135,M,M,True
+1,Linear (C),Fixed (random-CV config),4,141,M,M,True
+1,Linear (C),Fixed (random-CV config),8,142,M,M,True
+1,Linear (C),Fixed (random-CV config),9,33,R,R,True
+1,Linear (C),Fixed (random-CV config),12,132,M,M,True
+1,Linear (C),Fixed (random-CV config),24,147,M,M,True
+1,Linear (C),Fixed (random-CV config),30,125,M,M,True
+1,Linear (C),Fixed (random-CV config),37,136,M,M,True
+1,Linear (C),Fixed (random-CV config),39,146,M,M,True
+1,Linear (C),Fixed (random-CV config),41,18,R,R,True
+1,Linear (C),Fixed (random-CV config),44,25,R,R,True
+1,Linear (C),Fixed (random-CV config),55,19,R,M,False
+1,Linear (C),Fixed (random-CV config),67,22,R,M,False
+1,Linear (C),Fixed (random-CV config),71,139,M,R,False
+1,Linear (C),Fixed (random-CV config),74,26,R,M,False
+1,Linear (C),Fixed (random-CV config),75,134,M,M,True
+1,Linear (C),Fixed (random-CV config),76,138,M,M,True
+1,Linear (C),Fixed (random-CV config),77,126,M,M,True
+1,Linear (C),Fixed (random-CV config),78,34,R,R,True
+1,Linear (C),Fixed (random-CV config),93,28,R,M,False
+1,Linear (C),Fixed (random-CV config),95,148,M,M,True
+1,Linear (C),Fixed (random-CV config),97,128,M,M,True
+1,Linear (C),Fixed (random-CV config),103,30,R,R,True
+1,Linear (C),Fixed (random-CV config),120,24,R,R,True
+1,Linear (C),Fixed (random-CV config),123,127,M,M,True
+1,Linear (C),Fixed (random-CV config),124,31,R,R,True
+1,Linear (C),Fixed (random-CV config),127,145,M,M,True
+1,Linear (C),Fixed (random-CV config),130,17,R,R,True
+1,Linear (C),Fixed (random-CV config),142,35,R,R,True
+2,Linear (C),Fixed (random-CV config),5,47,R,R,True
+2,Linear (C),Fixed (random-CV config),10,149,M,R,False
+2,Linear (C),Fixed (random-CV config),11,44,R,M,False
+2,Linear (C),Fixed (random-CV config),14,163,M,R,False
+2,Linear (C),Fixed (random-CV config),17,38,R,R,True
+2,Linear (C),Fixed (random-CV config),18,162,M,M,True
+2,Linear (C),Fixed (random-CV config),22,54,R,R,True
+2,Linear (C),Fixed (random-CV config),23,154,M,R,False
+2,Linear (C),Fixed (random-CV config),46,152,M,R,False
+2,Linear (C),Fixed (random-CV config),54,50,R,R,True
+2,Linear (C),Fixed (random-CV config),56,36,R,R,True
+2,Linear (C),Fixed (random-CV config),57,151,M,R,False
+2,Linear (C),Fixed (random-CV config),60,43,R,R,True
+2,Linear (C),Fixed (random-CV config),65,165,M,R,False
+2,Linear (C),Fixed (random-CV config),70,42,R,R,True
+2,Linear (C),Fixed (random-CV config),73,49,R,M,False
+2,Linear (C),Fixed (random-CV config),82,160,M,M,True
+2,Linear (C),Fixed (random-CV config),83,46,R,R,True
+2,Linear (C),Fixed (random-CV config),86,39,R,R,True
+2,Linear (C),Fixed (random-CV config),88,159,M,M,True
+2,Linear (C),Fixed (random-CV config),89,45,R,R,True
+2,Linear (C),Fixed (random-CV config),91,156,M,M,True
+2,Linear (C),Fixed (random-CV config),107,53,R,R,True
+2,Linear (C),Fixed (random-CV config),108,153,M,R,False
+2,Linear (C),Fixed (random-CV config),109,40,R,M,False
+2,Linear (C),Fixed (random-CV config),112,155,M,R,False
+2,Linear (C),Fixed (random-CV config),115,164,M,M,True
+2,Linear (C),Fixed (random-CV config),121,157,M,M,True
+2,Linear (C),Fixed (random-CV config),139,150,M,R,False
+3,Linear (C),Fixed (random-CV config),3,55,R,M,False
+3,Linear (C),Fixed (random-CV config),6,187,M,M,True
+3,Linear (C),Fixed (random-CV config),7,176,M,M,True
+3,Linear (C),Fixed (random-CV config),15,183,M,M,True
+3,Linear (C),Fixed (random-CV config),20,179,M,M,True
+3,Linear (C),Fixed (random-CV config),28,186,M,M,True
+3,Linear (C),Fixed (random-CV config),31,72,R,R,True
+3,Linear (C),Fixed (random-CV config),47,66,R,R,True
+3,Linear (C),Fixed (random-CV config),53,170,M,R,False
+3,Linear (C),Fixed (random-CV config),58,65,R,R,True
+3,Linear (C),Fixed (random-CV config),62,70,R,R,True
+3,Linear (C),Fixed (random-CV config),68,67,R,R,True
+3,Linear (C),Fixed (random-CV config),72,167,M,R,False
+3,Linear (C),Fixed (random-CV config),90,178,M,R,False
+3,Linear (C),Fixed (random-CV config),92,172,M,R,False
+3,Linear (C),Fixed (random-CV config),96,73,R,R,True
+3,Linear (C),Fixed (random-CV config),99,181,M,M,True
+3,Linear (C),Fixed (random-CV config),104,69,R,R,True
+3,Linear (C),Fixed (random-CV config),110,56,R,M,False
+3,Linear (C),Fixed (random-CV config),111,180,M,M,True
+3,Linear (C),Fixed (random-CV config),114,64,R,R,True
+3,Linear (C),Fixed (random-CV config),119,68,R,R,True
+3,Linear (C),Fixed (random-CV config),125,62,R,R,True
+3,Linear (C),Fixed (random-CV config),126,166,M,M,True
+3,Linear (C),Fixed (random-CV config),129,173,M,M,True
+3,Linear (C),Fixed (random-CV config),131,185,M,M,True
+3,Linear (C),Fixed (random-CV config),138,171,M,M,True
+3,Linear (C),Fixed (random-CV config),144,61,R,R,True
+4,Linear (C),Fixed (random-CV config),13,193,M,M,True
+4,Linear (C),Fixed (random-CV config),25,195,M,M,True
+4,Linear (C),Fixed (random-CV config),26,200,M,M,True
+4,Linear (C),Fixed (random-CV config),32,206,M,M,True
+4,Linear (C),Fixed (random-CV config),34,196,M,M,True
+4,Linear (C),Fixed (random-CV config),35,83,R,M,False
+4,Linear (C),Fixed (random-CV config),38,207,M,R,False
+4,Linear (C),Fixed (random-CV config),43,81,R,M,False
+4,Linear (C),Fixed (random-CV config),45,80,R,M,False
+4,Linear (C),Fixed (random-CV config),48,192,M,M,True
+4,Linear (C),Fixed (random-CV config),49,87,R,M,False
+4,Linear (C),Fixed (random-CV config),52,197,M,M,True
+4,Linear (C),Fixed (random-CV config),59,79,R,R,True
+4,Linear (C),Fixed (random-CV config),61,76,R,R,True
+4,Linear (C),Fixed (random-CV config),64,85,R,M,False
+4,Linear (C),Fixed (random-CV config),79,96,R,R,True
+4,Linear (C),Fixed (random-CV config),80,189,M,M,True
+4,Linear (C),Fixed (random-CV config),84,201,M,M,True
+4,Linear (C),Fixed (random-CV config),87,188,M,M,True
+4,Linear (C),Fixed (random-CV config),100,89,R,M,False
+4,Linear (C),Fixed (random-CV config),101,191,M,M,True
+4,Linear (C),Fixed (random-CV config),106,75,R,R,True
+4,Linear (C),Fixed (random-CV config),118,95,R,R,True
+4,Linear (C),Fixed (random-CV config),122,78,R,M,False
+4,Linear (C),Fixed (random-CV config),132,198,M,M,True
+4,Linear (C),Fixed (random-CV config),133,93,R,M,False
+4,Linear (C),Fixed (random-CV config),137,194,M,M,True
+4,Linear (C),Fixed (random-CV config),143,190,M,M,True

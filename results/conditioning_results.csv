@@ -1,0 +1,5 @@
+Kernel,gamma,Condition number,Quantum / RBF ratio,Note,Frac off-diagonal < 0.01,Frac off-diagonal < 0.05
+Quantum fidelity,—,83232.64395079552,1.0,đo trên Gram 145×145,,
+RBF,gamma_scale,3222515.8132425523,0.03,gamma=0.390,0.0276,0.111
+RBF,matched,18648.94259549341,4.46,gamma=1.309,0.4893,0.7
+RBF,tuned (gamma=2.0),3967.0226334712493,20.98,gamma=2.000,0.6972,0.8429

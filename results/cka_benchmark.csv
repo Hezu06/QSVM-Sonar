@@ -1,0 +1,6 @@
+Kernel,Best RBF gamma,CKA,Correlation,RMSE,Note
+Quantum 6-D (full map),1.3094,0.8924,0.872,0.0766,đo trên 145 mẫu train; giống Bảng 4.7
+Laplacian 60-D (gamma=0.02),0.0237,0.9599,0.9783,0.1332,cấu hình flat CV được chọn trong full_dim_results.csv
+Laplacian 60-D (gamma=0.10),0.2317,0.9801,0.8267,0.0292,kiểm tra độ nhạy theo gamma của Laplacian
+"Polynomial 60-D (d=3, gamma=0.01)",0.0014,0.8724,0.1331,0.5553,cấu hình tuned trong full_dim_results.csv
+RBF 60-D (gamma=scale) — sanity,0.0244,1.0,1.0,0.0027,CKA với chính nó phải xấp xỉ 1

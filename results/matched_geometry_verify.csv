@@ -1,0 +1,4 @@
+Kernel,gamma,Rank,CKA observed,CKA null (closed form),CKA excess,CKA null permutation mean,CKA null permutation SD,r_lambda (lambda=1e-3),r_lambda null mean,r_lambda null SD,r_lambda null MC SE,r_lambda / null,r_lambda null mean across 5 seeds (min-max),Null permutations,Repo CKA observed,Repo CKA null (closed form),Repo CKA excess,Repo r_lambda,Repo r_lambda null mean,Repo r_lambda / null,Delta CKA observed,Delta r_lambda,Delta r_lambda null mean,Repo source
+Gaussian RBF (gamma=1.30),1.3,145,0.1321,0.0446,0.0875,0.0446,0.008,21.29,45.85,6.54,0.146,0.464,"[45.84, 46.14]",2000,0.1321,0.0446,0.0875,21.29,46.05,0.462,0.0,-0.0,-0.2,results/matched_rbf_geometry.csv (provisional)
+Gaussian RBF (gamma=2.00),2.0,145,0.1284,0.0538,0.0745,0.0539,0.0074,14.98,30.79,4.52,0.101,0.487,"[30.77, 30.95]",2000,,,,,,,,,,
+Quantum adjacent ZZ (gamma n/a),,145,0.1572,0.0406,0.1166,0.0406,0.0085,31.15,64.42,8.34,0.187,0.484,"[64.42, 64.83]",2000,,,,,,,,,,

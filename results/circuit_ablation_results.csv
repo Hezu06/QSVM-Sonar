@@ -1,0 +1,4 @@
+Configuration,Holdout Accuracy (%),Holdout Macro-F1 (%),"CV Mean Acc (%, C=1.0 fixed)","CV Std Acc (%, C=1.0 fixed)","CV Mean Acc (%, C tuned)","CV Std Acc (%, C tuned)"
+Single-qubit RY encoding,76.19,76.09,75.86,2.18,73.79,6.4
+Entangling only (H + 10 CNOT),74.6,74.6,66.9,3.52,66.21,3.38
+Full (RY + 10 CNOT),82.54,82.47,70.34,3.52,73.79,5.16

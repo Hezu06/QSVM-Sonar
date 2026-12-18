@@ -1,0 +1,22 @@
+# Dependencies for the Quantum Kernel SVM / Sonar study.
+#
+# VERIFIED ENVIRONMENT — this is the stack that produced every artifact in
+# results/ and 03_So_lieu/, and therefore every number in the report:
+#   Python 3.11.9, PennyLane 0.45.1, scikit-learn 1.9.1, NumPy 2.4.2,
+#   pandas 3.0.0, SciPy 1.17.1, Matplotlib 3.10.8.
+#
+# The paper (Section IV) also reports the original notebook stack — Python
+# 3.13.9, scikit-learn 1.6.1, NumPy 2.3.5, pandas 2.2.3 — on which the same
+# tables were independently re-derived to the quoted precision. Both stacks
+# reproduce every published value to two decimals.
+#
+# Pins are given only for the two libraries that determine the numerics.
+# pandas is used solely for CSV I/O and Matplotlib solely for figures.
+pennylane==0.45.1
+scikit-learn==1.9.1
+numpy==2.4.2
+pandas>=2.2
+matplotlib>=3.10
+seaborn>=0.13
+scipy>=1.12.0
+joblib>=1.4.0

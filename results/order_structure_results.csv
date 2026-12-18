@@ -1,0 +1,6 @@
+Quantity,Value
+label_transitions,1.0
+mine_spearman,0.2735
+mine_pvalue,3.318160113629533e-105
+rock_spearman,0.128
+rock_pvalue,1.7803215342397534e-18

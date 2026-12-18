@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+_work/
+BAO_CAO_NOP/
+models/
+paper/
+assets/
+figures/
+BTQK_repo/
+reference/
+learning-records/
+lessons/
+*.pdf
+*.zip

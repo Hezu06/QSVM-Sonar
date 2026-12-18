@@ -1,0 +1,12 @@
+A,B,Mean diff (pp),SD diff (pp),t,p,p Holm (11)
+Quantum (C only),RBF C only gamma=scale,3.8,2.42,4.964,0.0008,0.0088
+Quantum (C only),RBF C only gamma=1.30,-0.41,3.02,-0.434,0.6748,1.0
+Quantum (C only),RBF C only gamma=4.00,-0.41,1.87,-0.699,0.5025,1.0
+Quantum (C only),RBF C only gamma=2.00,-0.41,2.65,-0.495,0.6327,1.0
+Quantum (C only),"RBF tuned (C,gamma)",2.83,2.4,3.724,0.0047,0.047
+Quantum (C only),"Polynomial (d,C,gamma)",1.24,2.89,1.36,0.2069,1.0
+Quantum (C only),Linear (C),1.1,2.14,1.633,0.1369,1.0
+Ring ZZ 2 reps (C only),RBF C only gamma=4.00,-1.1,4.01,-0.87,0.4072,1.0
+Ring ZZ 2 reps (C only),RBF C only gamma=1.30,-1.1,4.58,-0.762,0.4656,1.0
+Ring ZZ 2 reps (C only),RBF C only gamma=2.00,-1.1,4.99,-0.699,0.502,1.0
+"Quantum (alpha,C)",RBF C only gamma=1.30,-2.48,2.89,-2.714,0.0239,0.2151

@@ -1,0 +1,9 @@
+Model,Blocked K=5 mean (%),Blocked K=5 SD (%),Blocked K=5 min (%),Blocked K=5 max (%),Random reference mean (%),Random reference SD (%),Degradation random-blocked (pp),N configs
+Quantum (C only),57.66,1.06,56.06,58.8,76.69,2.79,19.03,5
+RBF C only gamma=1.30,53.18,4.55,47.82,60.15,78.9,1.28,25.72,5
+"RBF tuned (C,gamma)",56.63,2.5,52.11,58.84,75.1,2.17,18.47,5
+"Polynomial (d,C,gamma)",61.87,4.48,53.08,65.6,75.59,1.83,13.72,5
+Linear (C),72.58,2.62,67.65,75.2,75.59,1.93,3.01,5
+1-NN (6-PC angle),54.08,2.18,50.56,56.34,78.83,1.66,24.75,5
+1-NN (60-D standardised),61.36,1.79,58.8,63.63,82.62,1.01,21.26,5
+Majority class,53.1,0.0,53.1,53.1,53.1,0.0,0.0,5

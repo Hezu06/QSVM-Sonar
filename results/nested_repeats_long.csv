@@ -1,0 +1,101 @@
+Model,Seed,Nested CV Mean (%),Nested CV SD within seed (%)
+Quantum (C only),42,73.79,5.16
+Quantum (C only),43,77.24,11.66
+Quantum (C only),44,79.31,5.77
+Quantum (C only),45,76.55,1.38
+Quantum (C only),46,75.86,6.54
+Quantum (C only),47,74.48,6.39
+Quantum (C only),48,77.93,10.37
+Quantum (C only),49,79.31,6.17
+Quantum (C only),50,77.93,6.4
+Quantum (C only),51,75.17,5.93
+"Quantum (alpha,C)",42,74.48,5.6
+"Quantum (alpha,C)",43,77.24,8.04
+"Quantum (alpha,C)",44,73.79,5.16
+"Quantum (alpha,C)",45,77.24,4.68
+"Quantum (alpha,C)",46,72.41,4.88
+"Quantum (alpha,C)",47,73.79,6.4
+"Quantum (alpha,C)",48,72.41,7.23
+"Quantum (alpha,C)",49,76.55,4.02
+"Quantum (alpha,C)",50,70.34,4.68
+"Quantum (alpha,C)",51,78.62,4.02
+Ring ZZ 2 reps (C only),42,79.31,4.88
+Ring ZZ 2 reps (C only),43,71.03,9.9
+Ring ZZ 2 reps (C only),44,77.24,2.76
+Ring ZZ 2 reps (C only),45,80.0,5.07
+Ring ZZ 2 reps (C only),46,78.62,10.32
+Ring ZZ 2 reps (C only),47,68.97,6.54
+Ring ZZ 2 reps (C only),48,79.31,7.86
+Ring ZZ 2 reps (C only),49,81.38,7.1
+Ring ZZ 2 reps (C only),50,72.41,2.18
+Ring ZZ 2 reps (C only),51,72.41,4.88
+"RBF tuned (C,gamma)",42,72.42,5.77
+"RBF tuned (C,gamma)",43,74.48,8.61
+"RBF tuned (C,gamma)",44,75.86,3.09
+"RBF tuned (C,gamma)",45,77.24,5.16
+"RBF tuned (C,gamma)",46,71.03,5.16
+"RBF tuned (C,gamma)",47,75.86,6.54
+"RBF tuned (C,gamma)",48,71.72,9.1
+"RBF tuned (C,gamma)",49,75.17,5.52
+"RBF tuned (C,gamma)",50,73.79,7.1
+"RBF tuned (C,gamma)",51,71.73,7.68
+RBF C only gamma=scale,42,70.34,6.4
+RBF C only gamma=scale,43,74.48,10.59
+RBF C only gamma=scale,44,72.41,3.78
+RBF C only gamma=scale,45,73.79,2.76
+RBF C only gamma=scale,46,72.41,8.99
+RBF C only gamma=scale,47,73.79,6.4
+RBF C only gamma=scale,48,71.72,8.28
+RBF C only gamma=scale,49,74.48,10.37
+RBF C only gamma=scale,50,71.03,2.76
+RBF C only gamma=scale,51,75.17,8.28
+RBF C only gamma=1.30,42,81.38,9.15
+RBF C only gamma=1.30,43,79.31,7.86
+RBF C only gamma=1.30,44,75.86,3.08
+RBF C only gamma=1.30,45,77.24,5.16
+RBF C only gamma=1.30,46,75.17,6.69
+RBF C only gamma=1.30,47,75.86,6.9
+RBF C only gamma=1.30,48,75.86,5.77
+RBF C only gamma=1.30,49,77.93,7.1
+RBF C only gamma=1.30,50,77.24,3.52
+RBF C only gamma=1.30,51,75.86,5.77
+RBF C only gamma=4.00,42,76.55,7.03
+RBF C only gamma=4.00,43,75.86,6.9
+RBF C only gamma=4.00,44,78.62,4.57
+RBF C only gamma=4.00,45,79.31,6.54
+RBF C only gamma=4.00,46,77.93,8.04
+RBF C only gamma=4.00,47,75.17,7.68
+RBF C only gamma=4.00,48,75.86,5.77
+RBF C only gamma=4.00,49,77.24,5.6
+RBF C only gamma=4.00,50,78.62,4.02
+RBF C only gamma=4.00,51,76.55,6.69
+RBF C only gamma=2.00,42,77.93,4.68
+RBF C only gamma=2.00,43,80.0,6.69
+RBF C only gamma=2.00,44,75.17,2.58
+RBF C only gamma=2.00,45,77.24,4.68
+RBF C only gamma=2.00,46,75.86,5.77
+RBF C only gamma=2.00,47,75.86,10.68
+RBF C only gamma=2.00,48,75.17,5.93
+RBF C only gamma=2.00,49,78.62,6.69
+RBF C only gamma=2.00,50,77.24,3.52
+RBF C only gamma=2.00,51,78.62,5.93
+"Polynomial (d,C,gamma)",42,78.62,5.07
+"Polynomial (d,C,gamma)",43,75.86,5.77
+"Polynomial (d,C,gamma)",44,77.24,6.02
+"Polynomial (d,C,gamma)",45,76.55,3.38
+"Polynomial (d,C,gamma)",46,73.1,4.57
+"Polynomial (d,C,gamma)",47,75.17,5.93
+"Polynomial (d,C,gamma)",48,71.73,8.56
+"Polynomial (d,C,gamma)",49,75.86,4.36
+"Polynomial (d,C,gamma)",50,76.55,2.58
+"Polynomial (d,C,gamma)",51,74.48,10.82
+Linear (C),42,75.17,4.02
+Linear (C),43,76.55,7.98
+Linear (C),44,75.86,2.18
+Linear (C),45,78.62,3.38
+Linear (C),46,75.86,6.54
+Linear (C),47,71.72,5.93
+Linear (C),48,76.55,13.16
+Linear (C),49,75.17,2.58
+Linear (C),50,75.17,5.07
+Linear (C),51,75.86,11.75

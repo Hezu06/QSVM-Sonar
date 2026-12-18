@@ -1,0 +1,8 @@
+Kernel,Input,Flat CV (%),Nested CV (%),Nested Std (%),Holdout (%),Holdout range across ties (%),Selected,Tied configs,Flat CV default (%),Flat CV tuned (%),Nested CV tuned (%),Nested CV tuned sd (%),Holdout default (%),Holdout tuned (%)
+χ² (60-D histogram),60-D histogram,84.83,80.0,5.93,92.06,92.06–92.06,"(20, 2)","(20,2); (20,5); (20,10)",,,,,,
+"Laplacian L1 (60-D, angle-scaled)","60-D, angle-scaled",81.38,82.76,4.88,90.48,90.48–93.65,"(0.02, 5)","(0.02,5); (0.02,10); (0.05,2); (0.05,5); (0.05,10)",,,,,,
+Polynomial (d=3),"60-D, angle-scaled",,,,,,"C=5,g=0.01","C=5,g=0.01",80.0,81.38,66.9,12.45,90.48,88.89
+RBF,"60-D, angle-scaled",,,,,,"C=5,g=0.06","C=5,g=0.06; C=10,g=0.06; C=50,g=0.06",80.0,82.07,68.28,11.62,84.13,93.65
+RBF,"60-D, standardized",,,,,,"C=2,g=0.03","C=2,g=0.03; C=5,g=0.03; C=10,g=0.03; C=50,g=0.03",77.24,80.0,70.34,8.89,85.71,90.48
+Polynomial (d=3),"60-D, standardized",,,,,,"C=0.5,g=0.1","C=0.5,g=0.1; C=1,g=0.1; C=2,g=scale; C=2,g=0.1; C=5,g=0.1; C=10,g=scale; C=10,g=0.1",75.17,76.55,62.07,9.51,80.95,80.95
+Linear,"60-D, standardized",,,,,,C=0.5,C=0.5,73.79,74.48,74.48,2.76,77.78,77.78

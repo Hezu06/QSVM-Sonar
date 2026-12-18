@@ -1,0 +1,7 @@
+Label,Model,Mean across seeds (%),SD across seeds (%),Min (%),Max (%),Per-seed means,Reference,Mean delta vs reference (pp),SD delta (pp),Seeds delta > 0 (of 10),Paired t p (10 seeds),Alpha seed,n_y=+1,n_y=-1,Agreement y_Q vs y_R,"CKA(K_Q, K_RBF1.30)"
+y_Q (quantum DGP),QSVM (C only),80.69,3.07,75.86,84.14,"[80.69, 82.76, 84.14, 82.76, 84.14, 75.86, 80.69, 76.55, 82.76, 76.55]","RBF matched (gamma=1.30, C only)",-2.07,2.49,2,0.0341,2024,72,73,0.8621,0.8924
+y_Q (quantum DGP),"RBF matched (gamma=1.30, C only)",82.76,2.47,79.31,85.52,"[79.31, 84.83, 85.52, 85.52, 84.14, 79.31, 80.0, 80.69, 84.14, 84.14]","RBF matched (gamma=1.30, C only)",0.0,0.0,0,1.0,2024,72,73,0.8621,0.8924
+y_Q (quantum DGP),"RBF tuned (C,gamma)",80.83,1.87,78.62,84.83,"[79.31, 81.38, 78.62, 80.0, 84.83, 82.07, 80.0, 78.62, 82.76, 80.69]","RBF matched (gamma=1.30, C only)",-1.93,2.81,2,0.069,2024,72,73,0.8621,0.8924
+y_R (RBF1.30 DGP),QSVM (C only),83.72,1.8,80.0,85.52,"[84.83, 83.45, 83.45, 85.52, 82.76, 85.52, 85.52, 81.38, 80.0, 84.83]","RBF matched (gamma=1.30, C only)",-2.76,2.0,1,0.0025,2024,72,73,0.8621,0.8924
+y_R (RBF1.30 DGP),"RBF matched (gamma=1.30, C only)",86.48,1.64,83.45,88.97,"[86.21, 87.59, 86.21, 88.28, 87.59, 86.9, 83.45, 84.83, 84.83, 88.97]","RBF matched (gamma=1.30, C only)",0.0,0.0,0,1.0,2024,72,73,0.8621,0.8924
+y_R (RBF1.30 DGP),"RBF tuned (C,gamma)",86.76,1.6,82.76,88.28,"[86.21, 86.9, 88.28, 86.9, 87.59, 86.9, 82.76, 88.28, 85.52, 88.28]","RBF matched (gamma=1.30, C only)",0.28,1.39,3,0.5652,2024,72,73,0.8621,0.8924

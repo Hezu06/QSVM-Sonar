@@ -1,0 +1,11 @@
+Variant,Tuned parameters,Flat CV (%),Selected (flat),Nested CV (%),Nested SD (%),Nested folds,Nested picks,Holdout (%)
+"Adjacent ZZ, 1 rep (proposed)","(alpha, C)",77.24,"alpha=0.4pi, C=2.0",74.48,5.6,"[68.97, 68.97, 79.31, 82.76, 72.41]","alpha=0.75pi, C=1.0 | alpha=1.25pi, C=5.0 | alpha=0.4pi, C=5.0 | alpha=1.25pi, C=2.0 | alpha=1.25pi, C=10.0",73.02
+"Ring ZZ, 2 reps",C,80.0,"alpha=1pi, C=5.0",79.31,4.88,"[82.76, 72.41, 79.31, 86.21, 75.86]","alpha=1pi, C=5.0 | alpha=1pi, C=5.0 | alpha=1pi, C=10.0 | alpha=1pi, C=1.0 | alpha=1pi, C=10.0",82.54
+Full ZZ (15 pairs),"(alpha, C)",77.93,"alpha=0.25pi, C=2.0",75.86,8.99,"[62.07, 72.41, 79.31, 89.66, 75.86]","alpha=0.75pi, C=2.0 | alpha=0.75pi, C=10.0 | alpha=0.25pi, C=2.0 | alpha=1pi, C=5.0 | alpha=1pi, C=2.0",71.43
+"RBF (C only), gamma=scale",C,73.1,"C=1, gamma=0.390",70.34,6.4,"[62.07, 65.52, 79.31, 75.86, 68.97]",C=5 | C=10 | C=2 | C=2 | C=50,77.78
+"RBF (C only), gamma=1.30 (full-map match)",C,80.0,"C=10, gamma=1.300",81.38,9.15,"[82.76, 65.52, 79.31, 93.1, 86.21]",C=50 | C=10 | C=1 | C=5 | C=50,84.13
+"RBF (C only), gamma=4.00 (ring match)",C,78.62,"C=2, gamma=4.000",76.55,7.03,"[75.86, 68.97, 68.97, 82.76, 86.21]",C=2 | C=1 | C=1 | C=1 | C=5,84.13
+"RBF (C only), gamma=2.00 (tuned)",C,80.69,"C=5, gamma=2.000",77.93,4.68,"[79.31, 68.97, 79.31, 79.31, 82.76]",C=10 | C=2 | C=1 | C=1 | C=2,87.3
+Amplitude (raw),C,77.93,C=10.0,,,,,80.95
+Amplitude (mean-centred),C,69.66,C=5.0,,,,,85.71
+Amplitude (clipped >= 0),C,77.93,C=10.0,,,,,80.95

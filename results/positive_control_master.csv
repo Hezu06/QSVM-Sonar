@@ -1,0 +1,19 @@
+Pair,Mode,QSVM arm,Null arm,Q delta,Q A p,Q B CI low,Q B CI high,Q C CI low,Q C CI high,Null delta,Null A p,Null B CI low,Null B CI high,Null C CI low,Null C CI high,Q arm pass (A),Null arm pass (A),PASS (A only)
+reference (145-dim),Fixed prep,y_Q (reference),y_R (reference),0.4828,0.8554,-3.2414,4.2759,-2.7972,3.9729,-0.7586,0.7594,-3.6552,2.2759,-2.7083,1.3287,no,no,no
+reference (145-dim),P2 refit,y_Q (reference),y_R (reference),-2.069,0.5124,-4.3448,0.2069,-3.986,-0.2027,-2.7586,0.3528,-4.6897,-0.8276,-4.1497,-1.3699,no,no,no
+top-1 eigen,Fixed prep,top1_Q,top1_R,0.4828,0.7723,-0.8276,1.8621,-0.9589,1.931,-2.069,0.2767,-4.8966,0.6897,-4.1549,-0.0671,no,no,no
+top-1 eigen,P2 refit,top1_Q,top1_R,-1.931,0.5659,-3.5172,-0.4138,-3.9311,-0.0714,-1.931,0.4153,-4.1379,0.069,-3.6806,-0.0676,no,no,no
+top-3 eigen,Fixed prep,top3_Q,top3_R,1.7241,0.4508,-1.1741,4.6897,-1.5862,4.9315,-6.2069,0.0214,-10.3448,-2.2759,-9.6552,-2.1379,no,yes,no
+top-3 eigen,P2 refit,top3_Q,top3_R,1.3793,0.6221,-0.8966,3.7241,-0.7692,3.3562,-3.2414,0.2087,-5.2431,-1.2414,-5.5479,-0.7691,no,no,no
+top-5 eigen,Fixed prep,top5_Q,top5_R,4.7586,0.2414,0.6897,8.8966,0.8844,8.6808,-1.1724,0.6817,-4.7586,2.2759,-3.5172,1.1189,no,no,no
+top-5 eigen,P2 refit,top5_Q,top5_R,-0.1379,0.9625,-2.7586,2.4828,-2.1623,1.9048,-0.6207,0.8538,-2.6207,1.4483,-2.4828,1.2329,no,no,no
+top-10 eigen,Fixed prep,top10_Q,top10_R,5.5172,0.0987,1.5862,9.7241,1.0811,10.9722,-3.8621,0.2626,-7.5862,-0.2759,-8.3562,0.6897,no,no,no
+top-10 eigen,P2 refit,top10_Q,top10_R,3.3103,0.337,0.6897,6.0,1.0417,5.7639,-1.7241,0.5423,-3.6552,0.2069,-3.8621,0.7434,no,no,no
+centers-5,Fixed prep,centers5_Q,centers5_R,4.069,0.2862,-0.0,8.2069,-0.1444,8.5619,-0.8966,0.7099,-4.1379,2.1379,-5.274,2.9371,no,no,no
+centers-5,P2 refit,centers5_Q,centers5_R,0.5517,0.8585,-1.4483,2.6897,-1.0563,2.2069,-2.2069,0.4379,-4.4828,0.069,-4.1216,-0.2777,no,no,no
+centers-10,Fixed prep,centers10_Q,centers10_R,2.1379,0.4117,-0.6207,5.1034,-0.9655,5.4423,0.8966,0.7743,-1.6552,3.5862,-1.0813,2.8966,no,no,no
+centers-10,P2 refit,centers10_Q,centers10_R,-0.6207,0.8503,-3.0345,1.8621,-3.75,2.5,-0.3448,0.9267,-2.6207,2.069,-2.5517,1.8056,no,no,no
+high-g top-3,Fixed prep,high-g map labels,high-g matched-RBF labels,1.3103,0.4963,-0.4138,3.2414,-0.6081,3.0986,-1.931,0.4097,-4.2759,0.4138,-5.0676,0.7432,no,no,no
+high-g top-3,P2 refit,high-g map labels,high-g matched-RBF labels,0.069,0.9739,-1.381,1.519,-1.1724,1.3014,-1.3793,0.5283,-3.2414,0.4138,-3.0769,0.2759,no,no,no
+high-g top-10,Fixed prep,high-g map labels,high-g matched-RBF labels,1.8621,0.2581,0.4828,3.4483,0.6207,3.0875,0.0,1.0,-1.6552,1.6552,-1.0274,1.4685,no,no,no
+high-g top-10,P2 refit,high-g map labels,high-g matched-RBF labels,0.3448,0.8533,-0.8966,1.6552,-0.8904,1.5972,0.7586,0.6845,-0.3448,1.931,0.1351,1.5278,no,no,no

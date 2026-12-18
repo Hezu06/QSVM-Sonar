@@ -1,0 +1,7 @@
+Kernel,Rank,CKA observed,CKA null (closed form),CKA excess,r_lambda,r_lambda null mean,r_lambda / null,r_lambda null permutations
+Linear,6,0.1361,0.0151,0.121,316.31,373.5,0.847,2000
+Polynomial (d=3),56,0.1375,0.0169,0.1206,248.21,323.96,0.766,2000
+Gaussian RBF,145,0.1442,0.0276,0.1166,79.66,138.51,0.575,2000
+Quantum Kernel,145,0.1572,0.0406,0.1166,31.15,64.54,0.483,2000
+Identity (no information),145,0.0833,0.0833,-0.0,12.04,12.04,1.0,2000
+Random Wishart (n=20 features),20,0.019,0.029,-0.01,362.01,353.39,1.024,2000
