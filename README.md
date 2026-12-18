@@ -49,6 +49,7 @@ QSVM-Sonar/
 │   ├── quantum_kernel.py      # Feature map 6 qubit, Gram, state-vector cache
 │   ├── models.py              # QSVM và các baseline kernel
 │   ├── clean_protocol.py      # P2 clean nested 10 partition, flat, H6/H11
+│   ├── bandwidth_fold_sensitivity.py  # chọn γ trong outer-train fold + sensitivity γ
 │   ├── positive_control_v2.py # Positive control v2 (14 target)
 │   ├── positive_control_highg.py
 │   ├── positive_control_master.py
@@ -82,6 +83,7 @@ Các thư mục/file không đưa lên repo: báo cáo/slide bản nộp, `_work
 pip install -r requirements.txt
 
 python -m sonar_qsvm.clean_protocol
+python -m sonar_qsvm.bandwidth_fold_sensitivity
 python -m sonar_qsvm.blocked_repeated
 python -m sonar_qsvm.blocked_k5_inference
 python -m sonar_qsvm.positive_control_v2
