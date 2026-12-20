@@ -40,7 +40,7 @@ GAMMA_GRID = np.geomspace(0.02, 20.0, 300)
 LAMBDAS = [1e-4, 1e-3, 1e-2, 1e-1]
 
 
-# ------------------------------------------------------- Kübler geometric diff
+# ------------------------------------------------------ Huang geometric difference
 
 def _unit_diag(K):
     v = 1.0 / np.sqrt(np.maximum(np.diag(K), 1e-12))
@@ -53,7 +53,15 @@ def _sqrtm_psd(M):
 
 
 def geometric_difference(K1, K2, lam):
-    """|| sqrt(K1) (K2 + lam I)^{-1/2} ||_2  (Kübler et al. 2021)."""
+    """|| sqrt(K1) (K2 + lam I)^{-1/2} ||_*  (Huang et al. 2021, Eq. 5).
+
+    Spectral (operator) norm = largest singular value; the matrix under the
+    norm is not symmetric in general.  Huang et al. define
+    g(K1 || K2) = sqrt(|| sqrt(K2) K1^{-1} sqrt(K2) ||_inf) with K2 + lam I in
+    place of K2, so this function returns g_Huang(K2 || K1): the argument
+    order is reversed relative to the paper.  Both K1 and K2 must have a unit
+    diagonal (callers apply _unit_diag), hence Tr(K1) = Tr(K2) = N.
+    """
     w, V = np.linalg.eigh(K2)
     inv = V @ np.diag(1.0 / np.sqrt(np.clip(w, 0, None) + lam)) @ V.T
     M = _sqrtm_psd(K1) @ inv

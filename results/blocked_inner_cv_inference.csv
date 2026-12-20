@@ -1,0 +1,36 @@
+Variant,Comparison,Model A,Model B,Mean diff,SE,t,df,p raw,CI low,CI high,Correction factor,MDE80,Per-offset means,Offsets with diff < 0,p Holm (4)
+R,Quantum vs matched RBF,Quantum (C only),RBF C only gamma=1.30,4.4768,7.2185,0.6202,24,0.541,-10.4213,19.375,0.29,21.0834,"[7.02, 9.0, 6.07, 1.81, -1.52]",1,1.0
+R,Quantum vs RBF tuned,Quantum (C only),"RBF tuned (C,gamma)",1.0243,5.6069,0.1827,24,0.8566,-10.5478,12.5964,0.29,16.3764,"[0.14, 4.71, 1.26, -0.78, -0.21]",2,1.0
+R,Quantum vs Polynomial,Quantum (C only),"Polynomial (d,C,gamma)",-4.2079,6.4456,-0.6528,24,0.5201,-17.5109,9.0951,0.29,18.8259,"[2.98, -6.19, -4.78, -6.07, -6.97]",4,1.0
+R,Quantum vs Linear,Quantum (C only),Linear (C),-14.9199,5.1392,-2.9031,24,0.0078,-25.5267,-4.313,0.29,15.0104,"[-11.59, -15.59, -15.04, -17.21, -15.16]",5,0.0312
+R,Polynomial vs RBF tuned,"Polynomial (d,C,gamma)","RBF tuned (C,gamma)",5.2322,6.3034,0.8301,24,0.4147,-7.7775,18.2418,0.29,18.4108,"[-2.84, 10.9, 6.05, 5.29, 6.76]",1,
+A1,Quantum vs matched RBF,Quantum (C only),RBF C only gamma=1.30,5.9156,7.7333,0.765,24,0.4518,-10.0451,21.8763,0.29,22.5869,"[9.83, 10.74, 1.88, 3.0, 4.12]",0,1.0
+A1,Quantum vs RBF tuned,Quantum (C only),"RBF tuned (C,gamma)",-7.0972,8.9396,-0.7939,24,0.435,-25.5476,11.3532,0.29,26.1104,"[-7.09, -4.76, -8.88, -1.78, -12.97]",5,1.0
+A1,Quantum vs Polynomial,Quantum (C only),"Polynomial (d,C,gamma)",-7.5777,8.9458,-0.8471,24,0.4053,-26.0409,10.8856,0.29,26.1285,"[-1.5, -7.4, -8.92, -9.8, -10.26]",5,1.0
+A1,Quantum vs Linear,Quantum (C only),Linear (C),-12.5829,5.9015,-2.1322,24,0.0434,-24.763,-0.4029,0.29,17.2368,"[-13.57, -9.57, -12.23, -13.9, -13.64]",5,0.1737
+A1,Polynomial vs RBF tuned,"Polynomial (d,C,gamma)","RBF tuned (C,gamma)",0.4805,5.5195,0.087,24,0.9314,-10.9112,11.8721,0.29,16.1211,"[-5.59, 2.64, 0.05, 8.02, -2.71]",2,
+A2,Quantum vs matched RBF,Quantum (C only),RBF C only gamma=1.30,-0.5603,7.0349,-0.0796,24,0.9372,-15.0795,13.959,0.29,20.5471,"[-1.55, 5.45, -1.74, 0.53, -5.5]",3,0.9372
+A2,Quantum vs RBF tuned,Quantum (C only),"RBF tuned (C,gamma)",-15.8969,6.6124,-2.4041,24,0.0243,-29.5442,-2.2496,0.29,19.3132,"[-14.5, -17.07, -16.45, -19.85, -11.62]",5,0.0486
+A2,Quantum vs Polynomial,Quantum (C only),"Polynomial (d,C,gamma)",-16.8929,6.3967,-2.6409,24,0.0143,-30.095,-3.6909,0.29,18.6831,"[-21.31, -18.47, -17.33, -17.14, -10.21]",5,0.0441
+A2,Quantum vs Linear,Quantum (C only),Linear (C),-17.5448,6.3693,-2.7546,24,0.011,-30.6905,-4.3992,0.29,18.6032,"[-18.45, -18.45, -17.28, -20.57, -12.97]",5,0.0441
+A2,Polynomial vs RBF tuned,"Polynomial (d,C,gamma)","RBF tuned (C,gamma)",0.9961,4.3037,0.2314,24,0.8189,-7.8864,9.8785,0.29,12.5701,"[6.81, 1.4, 0.88, -2.71, -1.4]",2,
+A1 − R,Quantum (C only): A1 minus R,Quantum (C only),Quantum (C only),2.3281,4.0183,0.5794,24,0.5677,-5.9652,10.6214,0.29,11.7364,"[-0.67, 6.71, 2.12, 2.62, 0.86]",1,
+A1 − R,RBF C only gamma=1.30: A1 minus R,RBF C only gamma=1.30,RBF C only gamma=1.30,0.8893,4.4091,0.2017,24,0.8419,-8.2107,9.9893,0.29,12.878,"[-3.48, 4.97, 6.31, 1.43, -4.79]",2,
+A1 − R,"RBF tuned (C,gamma): A1 minus R","RBF tuned (C,gamma)","RBF tuned (C,gamma)",10.4496,7.6331,1.369,24,0.1837,-5.3044,26.2036,0.29,22.2945,"[6.57, 16.19, 12.26, 3.62, 13.62]",0,
+A1 − R,"Polynomial (d,C,gamma): A1 minus R","Polynomial (d,C,gamma)","Polynomial (d,C,gamma)",5.6979,6.3601,0.8959,24,0.3792,-7.4288,18.8245,0.29,18.5763,"[3.81, 7.93, 6.26, 6.35, 4.14]",0,
+A1 − R,Linear (C): A1 minus R,Linear (C),Linear (C),-0.0089,1.9357,-0.0046,24,0.9964,-4.0039,3.9862,0.29,5.6537,"[1.31, 0.69, -0.69, -0.69, -0.67]",3,
+A1 − R,Quantum vs matched RBF: (A1 diff) minus (R diff),Quantum (C only),RBF C only gamma=1.30,1.4388,6.0983,0.2359,24,0.8155,-11.1476,14.0251,0.29,17.8117,,,
+A1 − R,Quantum vs RBF tuned: (A1 diff) minus (R diff),Quantum (C only),"RBF tuned (C,gamma)",-8.1215,8.4705,-0.9588,24,0.3472,-25.6037,9.3607,0.29,24.7401,,,
+A1 − R,Quantum vs Polynomial: (A1 diff) minus (R diff),Quantum (C only),"Polynomial (d,C,gamma)",-3.3698,6.9731,-0.4833,24,0.6333,-17.7615,11.0219,0.29,20.3666,,,
+A1 − R,Quantum vs Linear: (A1 diff) minus (R diff),Quantum (C only),Linear (C),2.3369,4.3421,0.5382,24,0.5954,-6.6247,11.2986,0.29,12.6822,,,
+A1 − R,Polynomial vs RBF tuned: (A1 diff) minus (R diff),"Polynomial (d,C,gamma)","RBF tuned (C,gamma)",-4.7517,7.0348,-0.6755,24,0.5058,-19.2709,9.7675,0.29,20.5471,,,
+A2 − R,Quantum (C only): A2 minus R,Quantum (C only),Quantum (C only),-2.9192,3.3426,-0.8733,24,0.3911,-9.8179,3.9795,0.29,9.7628,"[-5.62, -2.86, -3.6, -3.33, 0.81]",4,
+A2 − R,RBF C only gamma=1.30: A2 minus R,RBF C only gamma=1.30,RBF C only gamma=1.30,2.1179,3.6343,0.5828,24,0.5655,-5.3829,9.6187,0.29,10.6149,"[2.95, 0.69, 4.21, -2.05, 4.78]",1,
+A2 − R,"RBF tuned (C,gamma): A2 minus R","RBF tuned (C,gamma)","RBF tuned (C,gamma)",14.002,6.5787,2.1284,24,0.0438,0.4241,27.5798,0.29,19.2149,"[9.02, 18.93, 14.11, 15.74, 12.21]",0,
+A2 − R,"Polynomial (d,C,gamma): A2 minus R","Polynomial (d,C,gamma)","Polynomial (d,C,gamma)",9.7658,7.628,1.2803,24,0.2127,-5.9775,25.5092,0.29,22.2795,"[18.67, 9.43, 8.95, 7.73, 4.05]",0,
+A2 − R,Linear (C): A2 minus R,Linear (C),Linear (C),-0.2943,2.3738,-0.124,24,0.9024,-5.1936,4.6051,0.29,6.9333,"[1.24, 0.0, -1.35, 0.02, -1.38]",2,
+A2 − R,Quantum vs matched RBF: (A2 diff) minus (R diff),Quantum (C only),RBF C only gamma=1.30,-5.0371,5.2212,-0.9647,24,0.3443,-15.8131,5.7389,0.29,15.2498,,,
+A2 − R,Quantum vs RBF tuned: (A2 diff) minus (R diff),Quantum (C only),"RBF tuned (C,gamma)",-16.9212,7.6474,-2.2127,24,0.0367,-32.7046,-1.1378,0.29,22.3361,,,
+A2 − R,Quantum vs Polynomial: (A2 diff) minus (R diff),Quantum (C only),"Polynomial (d,C,gamma)",-12.6851,9.2395,-1.3729,24,0.1825,-31.7544,6.3843,0.29,26.9863,,,
+A2 − R,Quantum vs Linear: (A2 diff) minus (R diff),Quantum (C only),Linear (C),-2.625,4.2462,-0.6182,24,0.5423,-11.3886,6.1387,0.29,12.402,,,
+A2 − R,Polynomial vs RBF tuned: (A2 diff) minus (R diff),"Polynomial (d,C,gamma)","RBF tuned (C,gamma)",-4.2361,8.9339,-0.4742,24,0.6397,-22.6749,14.2026,0.29,26.0938,,,

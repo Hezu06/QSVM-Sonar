@@ -1,0 +1,201 @@
+Model,Seed,Fold,Selected,Inner val mean (%),Outer fold acc (%)
+RBF matched orig grid (validation),42,0,"{'C': 5, 'gamma': 1.3}",78.55,72.41
+RBF matched orig grid (validation),42,1,"{'C': 5, 'gamma': 1.3}",80.25,68.97
+RBF matched orig grid (validation),42,2,"{'C': 0.5, 'gamma': 1.3}",71.63,75.86
+RBF matched orig grid (validation),42,3,"{'C': 5, 'gamma': 1.3}",78.44,93.1
+RBF matched orig grid (validation),42,4,"{'C': 10, 'gamma': 1.3}",78.41,82.76
+RBF matched orig grid (validation),43,0,"{'C': 5, 'gamma': 1.3}",81.12,82.76
+RBF matched orig grid (validation),43,1,"{'C': 5, 'gamma': 1.3}",80.94,75.86
+RBF matched orig grid (validation),43,2,"{'C': 10, 'gamma': 1.3}",79.28,72.41
+RBF matched orig grid (validation),43,3,"{'C': 10, 'gamma': 1.3}",77.61,86.21
+RBF matched orig grid (validation),43,4,"{'C': 2, 'gamma': 1.3}",76.7,86.21
+RBF matched orig grid (validation),44,0,"{'C': 0.5, 'gamma': 1.3}",80.22,72.41
+RBF matched orig grid (validation),44,1,"{'C': 2, 'gamma': 1.3}",79.38,86.21
+RBF matched orig grid (validation),44,2,"{'C': 10, 'gamma': 1.3}",78.44,79.31
+RBF matched orig grid (validation),44,3,"{'C': 50, 'gamma': 1.3}",78.44,75.86
+RBF matched orig grid (validation),44,4,"{'C': 5, 'gamma': 1.3}",78.41,79.31
+RBF matched orig grid (validation),45,0,"{'C': 5, 'gamma': 1.3}",77.61,79.31
+RBF matched orig grid (validation),45,1,"{'C': 5, 'gamma': 1.3}",79.2,86.21
+RBF matched orig grid (validation),45,2,"{'C': 5, 'gamma': 1.3}",78.48,68.97
+RBF matched orig grid (validation),45,3,"{'C': 10, 'gamma': 1.3}",78.51,82.76
+RBF matched orig grid (validation),45,4,"{'C': 5, 'gamma': 1.3}",83.62,75.86
+RBF matched orig grid (validation),46,0,"{'C': 1, 'gamma': 1.3}",79.35,68.97
+RBF matched orig grid (validation),46,1,"{'C': 50, 'gamma': 1.3}",77.5,86.21
+RBF matched orig grid (validation),46,2,"{'C': 50, 'gamma': 1.3}",83.62,62.07
+RBF matched orig grid (validation),46,3,"{'C': 5, 'gamma': 1.3}",80.14,79.31
+RBF matched orig grid (validation),46,4,"{'C': 10, 'gamma': 1.3}",75.72,82.76
+RBF matched orig grid (validation),47,0,"{'C': 10, 'gamma': 1.3}",73.26,86.21
+RBF matched orig grid (validation),47,1,"{'C': 5, 'gamma': 1.3}",80.98,68.97
+RBF matched orig grid (validation),47,2,"{'C': 5, 'gamma': 1.3}",80.11,79.31
+RBF matched orig grid (validation),47,3,"{'C': 2, 'gamma': 1.3}",80.18,79.31
+RBF matched orig grid (validation),47,4,"{'C': 5, 'gamma': 1.3}",78.41,82.76
+RBF matched orig grid (validation),48,0,"{'C': 5, 'gamma': 1.3}",76.81,72.41
+RBF matched orig grid (validation),48,1,"{'C': 50, 'gamma': 1.3}",80.25,79.31
+RBF matched orig grid (validation),48,2,"{'C': 5, 'gamma': 1.3}",74.09,86.21
+RBF matched orig grid (validation),48,3,"{'C': 2, 'gamma': 1.3}",75.83,82.76
+RBF matched orig grid (validation),48,4,"{'C': 5, 'gamma': 1.3}",77.61,75.86
+RBF matched orig grid (validation),49,0,"{'C': 2, 'gamma': 1.3}",72.39,89.66
+RBF matched orig grid (validation),49,1,"{'C': 50, 'gamma': 1.3}",79.24,79.31
+RBF matched orig grid (validation),49,2,"{'C': 5, 'gamma': 1.3}",75.91,89.66
+RBF matched orig grid (validation),49,3,"{'C': 5, 'gamma': 1.3}",77.57,72.41
+RBF matched orig grid (validation),49,4,"{'C': 0.5, 'gamma': 1.3}",78.41,68.97
+RBF matched orig grid (validation),50,0,"{'C': 50, 'gamma': 1.3}",73.3,79.31
+RBF matched orig grid (validation),50,1,"{'C': 2, 'gamma': 1.3}",80.94,75.86
+RBF matched orig grid (validation),50,2,"{'C': 2, 'gamma': 1.3}",78.3,75.86
+RBF matched orig grid (validation),50,3,"{'C': 2, 'gamma': 1.3}",75.83,75.86
+RBF matched orig grid (validation),50,4,"{'C': 5, 'gamma': 1.3}",80.11,82.76
+RBF matched orig grid (validation),51,0,"{'C': 5, 'gamma': 1.3}",82.68,86.21
+RBF matched orig grid (validation),51,1,"{'C': 5, 'gamma': 1.3}",84.53,79.31
+RBF matched orig grid (validation),51,2,"{'C': 5, 'gamma': 1.3}",74.06,65.52
+RBF matched orig grid (validation),51,3,"{'C': 10, 'gamma': 1.3}",83.62,86.21
+RBF matched orig grid (validation),51,4,"{'C': 5, 'gamma': 1.3}",71.49,82.76
+Linear orig grid (validation),42,0,{'C': 0.5},78.51,82.76
+Linear orig grid (validation),42,1,{'C': 0.1},78.51,72.41
+Linear orig grid (validation),42,2,{'C': 50},74.24,75.86
+Linear orig grid (validation),42,3,{'C': 0.1},80.11,72.41
+Linear orig grid (validation),42,4,{'C': 0.1},73.19,75.86
+Linear orig grid (validation),43,0,{'C': 0.1},76.78,79.31
+Linear orig grid (validation),43,1,{'C': 0.1},80.22,62.07
+Linear orig grid (validation),43,2,{'C': 0.5},77.57,75.86
+Linear orig grid (validation),43,3,{'C': 5},71.59,82.76
+Linear orig grid (validation),43,4,{'C': 0.5},77.64,79.31
+Linear orig grid (validation),44,0,{'C': 0.5},76.74,75.86
+Linear orig grid (validation),44,1,{'C': 0.5},74.2,79.31
+Linear orig grid (validation),44,2,{'C': 0.1},75.87,75.86
+Linear orig grid (validation),44,3,{'C': 0.1},76.74,72.41
+Linear orig grid (validation),44,4,{'C': 0.1},77.5,75.86
+Linear orig grid (validation),45,0,{'C': 1},79.35,72.41
+Linear orig grid (validation),45,1,{'C': 0.1},79.24,82.76
+Linear orig grid (validation),45,2,{'C': 0.5},75.91,79.31
+Linear orig grid (validation),45,3,{'C': 0.1},77.57,79.31
+Linear orig grid (validation),45,4,{'C': 0.5},77.57,79.31
+Linear orig grid (validation),46,0,{'C': 0.1},75.83,75.86
+Linear orig grid (validation),46,1,{'C': 0.1},79.31,68.97
+Linear orig grid (validation),46,2,{'C': 0.1},79.28,68.97
+Linear orig grid (validation),46,3,{'C': 2},80.25,72.41
+Linear orig grid (validation),46,4,{'C': 2},74.06,82.76
+Linear orig grid (validation),47,0,{'C': 0.5},76.78,72.41
+Linear orig grid (validation),47,1,{'C': 0.1},77.61,58.62
+Linear orig grid (validation),47,2,{'C': 0.1},77.54,75.86
+Linear orig grid (validation),47,3,{'C': 5},75.0,68.97
+Linear orig grid (validation),47,4,{'C': 0.5},74.93,79.31
+Linear orig grid (validation),48,0,{'C': 0.1},80.18,62.07
+Linear orig grid (validation),48,1,{'C': 50},75.18,79.31
+Linear orig grid (validation),48,2,{'C': 10},71.45,93.1
+Linear orig grid (validation),48,3,{'C': 0.1},74.17,89.66
+Linear orig grid (validation),48,4,{'C': 0.1},80.98,62.07
+Linear orig grid (validation),49,0,{'C': 0.1},74.17,79.31
+Linear orig grid (validation),49,1,{'C': 2},72.36,72.41
+Linear orig grid (validation),49,2,{'C': 1},76.78,75.86
+Linear orig grid (validation),49,3,{'C': 0.5},76.74,72.41
+Linear orig grid (validation),49,4,{'C': 5},74.13,75.86
+Linear orig grid (validation),50,0,{'C': 0.5},74.17,68.97
+Linear orig grid (validation),50,1,{'C': 5},71.52,82.76
+Linear orig grid (validation),50,2,{'C': 0.1},73.26,72.41
+Linear orig grid (validation),50,3,{'C': 0.5},72.54,82.76
+Linear orig grid (validation),50,4,{'C': 2},79.31,72.41
+Linear orig grid (validation),51,0,{'C': 0.5},75.0,72.41
+Linear orig grid (validation),51,1,{'C': 0.5},71.52,89.66
+Linear orig grid (validation),51,2,{'C': 10},78.44,65.52
+Linear orig grid (validation),51,3,{'C': 0.5},78.51,65.52
+Linear orig grid (validation),51,4,{'C': 0.5},70.69,89.66
+RBF matched common C,42,0,"{'C': 5.0, 'gamma': 1.3}",78.55,72.41
+RBF matched common C,42,1,"{'C': 5.0, 'gamma': 1.3}",80.25,68.97
+RBF matched common C,42,2,"{'C': 0.5, 'gamma': 1.3}",71.63,75.86
+RBF matched common C,42,3,"{'C': 5.0, 'gamma': 1.3}",78.44,93.1
+RBF matched common C,42,4,"{'C': 10.0, 'gamma': 1.3}",78.41,82.76
+RBF matched common C,43,0,"{'C': 5.0, 'gamma': 1.3}",81.12,82.76
+RBF matched common C,43,1,"{'C': 5.0, 'gamma': 1.3}",80.94,75.86
+RBF matched common C,43,2,"{'C': 10.0, 'gamma': 1.3}",79.28,72.41
+RBF matched common C,43,3,"{'C': 10.0, 'gamma': 1.3}",77.61,86.21
+RBF matched common C,43,4,"{'C': 2.0, 'gamma': 1.3}",76.7,86.21
+RBF matched common C,44,0,"{'C': 0.5, 'gamma': 1.3}",80.22,72.41
+RBF matched common C,44,1,"{'C': 2.0, 'gamma': 1.3}",79.38,86.21
+RBF matched common C,44,2,"{'C': 10.0, 'gamma': 1.3}",78.44,79.31
+RBF matched common C,44,3,"{'C': 50.0, 'gamma': 1.3}",78.44,75.86
+RBF matched common C,44,4,"{'C': 5.0, 'gamma': 1.3}",78.41,79.31
+RBF matched common C,45,0,"{'C': 5.0, 'gamma': 1.3}",77.61,79.31
+RBF matched common C,45,1,"{'C': 5.0, 'gamma': 1.3}",79.2,86.21
+RBF matched common C,45,2,"{'C': 5.0, 'gamma': 1.3}",78.48,68.97
+RBF matched common C,45,3,"{'C': 10.0, 'gamma': 1.3}",78.51,82.76
+RBF matched common C,45,4,"{'C': 5.0, 'gamma': 1.3}",83.62,75.86
+RBF matched common C,46,0,"{'C': 1.0, 'gamma': 1.3}",79.35,68.97
+RBF matched common C,46,1,"{'C': 50.0, 'gamma': 1.3}",77.5,86.21
+RBF matched common C,46,2,"{'C': 50.0, 'gamma': 1.3}",83.62,62.07
+RBF matched common C,46,3,"{'C': 5.0, 'gamma': 1.3}",80.14,79.31
+RBF matched common C,46,4,"{'C': 10.0, 'gamma': 1.3}",75.72,82.76
+RBF matched common C,47,0,"{'C': 10.0, 'gamma': 1.3}",73.26,86.21
+RBF matched common C,47,1,"{'C': 5.0, 'gamma': 1.3}",80.98,68.97
+RBF matched common C,47,2,"{'C': 5.0, 'gamma': 1.3}",80.11,79.31
+RBF matched common C,47,3,"{'C': 2.0, 'gamma': 1.3}",80.18,79.31
+RBF matched common C,47,4,"{'C': 5.0, 'gamma': 1.3}",78.41,82.76
+RBF matched common C,48,0,"{'C': 5.0, 'gamma': 1.3}",76.81,72.41
+RBF matched common C,48,1,"{'C': 50.0, 'gamma': 1.3}",80.25,79.31
+RBF matched common C,48,2,"{'C': 5.0, 'gamma': 1.3}",74.09,86.21
+RBF matched common C,48,3,"{'C': 2.0, 'gamma': 1.3}",75.83,82.76
+RBF matched common C,48,4,"{'C': 5.0, 'gamma': 1.3}",77.61,75.86
+RBF matched common C,49,0,"{'C': 2.0, 'gamma': 1.3}",72.39,89.66
+RBF matched common C,49,1,"{'C': 50.0, 'gamma': 1.3}",79.24,79.31
+RBF matched common C,49,2,"{'C': 5.0, 'gamma': 1.3}",75.91,89.66
+RBF matched common C,49,3,"{'C': 5.0, 'gamma': 1.3}",77.57,72.41
+RBF matched common C,49,4,"{'C': 0.5, 'gamma': 1.3}",78.41,68.97
+RBF matched common C,50,0,"{'C': 50.0, 'gamma': 1.3}",73.3,79.31
+RBF matched common C,50,1,"{'C': 2.0, 'gamma': 1.3}",80.94,75.86
+RBF matched common C,50,2,"{'C': 2.0, 'gamma': 1.3}",78.3,75.86
+RBF matched common C,50,3,"{'C': 2.0, 'gamma': 1.3}",75.83,75.86
+RBF matched common C,50,4,"{'C': 5.0, 'gamma': 1.3}",80.11,82.76
+RBF matched common C,51,0,"{'C': 5.0, 'gamma': 1.3}",82.68,86.21
+RBF matched common C,51,1,"{'C': 5.0, 'gamma': 1.3}",84.53,79.31
+RBF matched common C,51,2,"{'C': 5.0, 'gamma': 1.3}",74.06,65.52
+RBF matched common C,51,3,"{'C': 10.0, 'gamma': 1.3}",83.62,86.21
+RBF matched common C,51,4,"{'C': 5.0, 'gamma': 1.3}",71.49,82.76
+Quantum common C,42,0,{'C': 5.0},79.35,72.41
+Quantum common C,42,1,{'C': 5.0},81.92,65.52
+Quantum common C,42,2,{'C': 0.5},72.46,72.41
+Quantum common C,42,3,{'C': 1.0},83.59,68.97
+Quantum common C,42,4,{'C': 10.0},79.24,75.86
+Quantum common C,43,0,{'C': 2.0},75.07,82.76
+Quantum common C,43,1,{'C': 5.0},80.94,72.41
+Quantum common C,43,2,{'C': 10.0},77.54,62.07
+Quantum common C,43,3,{'C': 50.0},78.44,82.76
+Quantum common C,43,4,{'C': 5.0},71.49,89.66
+Quantum common C,44,0,{'C': 0.5},81.09,79.31
+Quantum common C,44,1,{'C': 0.5},74.24,79.31
+Quantum common C,44,2,{'C': 10.0},80.98,82.76
+Quantum common C,44,3,{'C': 1.0},75.87,65.52
+Quantum common C,44,4,{'C': 50.0},77.5,75.86
+Quantum common C,45,0,{'C': 10.0},77.57,75.86
+Quantum common C,45,1,{'C': 10.0},74.93,82.76
+Quantum common C,45,2,{'C': 5.0},75.91,75.86
+Quantum common C,45,3,{'C': 1.0},76.7,75.86
+Quantum common C,45,4,{'C': 10.0},81.01,75.86
+Quantum common C,46,0,{'C': 0.5},80.18,72.41
+Quantum common C,46,1,{'C': 50.0},74.96,82.76
+Quantum common C,46,2,{'C': 10.0},84.46,58.62
+Quantum common C,46,3,{'C': 0.5},75.04,86.21
+Quantum common C,46,4,{'C': 50.0},76.7,79.31
+Quantum common C,47,0,{'C': 50.0},75.0,79.31
+Quantum common C,47,1,{'C': 10.0},81.85,65.52
+Quantum common C,47,2,{'C': 2.0},79.28,75.86
+Quantum common C,47,3,{'C': 2.0},78.48,79.31
+Quantum common C,47,4,{'C': 50.0},81.01,65.52
+Quantum common C,48,0,{'C': 0.5},79.31,65.52
+Quantum common C,48,1,{'C': 5.0},82.79,72.41
+Quantum common C,48,2,{'C': 50.0},71.52,89.66
+Quantum common C,48,3,{'C': 2.0},78.48,79.31
+Quantum common C,48,4,{'C': 10.0},79.31,75.86
+Quantum common C,49,0,{'C': 50.0},74.13,82.76
+Quantum common C,49,1,{'C': 2.0},75.83,82.76
+Quantum common C,49,2,{'C': 1.0},73.26,79.31
+Quantum common C,49,3,{'C': 10.0},81.96,75.86
+Quantum common C,49,4,{'C': 10.0},76.85,75.86
+Quantum common C,50,0,{'C': 50.0},69.02,75.86
+Quantum common C,50,1,{'C': 0.5},77.57,79.31
+Quantum common C,50,2,{'C': 50.0},77.54,68.97
+Quantum common C,50,3,{'C': 2.0},75.0,62.07
+Quantum common C,50,4,{'C': 10.0},75.83,82.76
+Quantum common C,51,0,{'C': 5.0},82.75,68.97
+Quantum common C,51,1,{'C': 10.0},81.92,72.41
+Quantum common C,51,2,{'C': 50.0},80.94,72.41
+Quantum common C,51,3,{'C': 1.0},81.09,75.86
+Quantum common C,51,4,{'C': 0.5},74.06,89.66

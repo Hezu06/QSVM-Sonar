@@ -1,0 +1,5 @@
+Model,Group,Grid,Mean across seeds (%),SD across seeds (%),Min (%),Max (%),Runtime (s)
+RBF matched orig grid (validation),validation,"[0.5, 1, 2, 5, 10, 50]",78.9,1.28,75.86,80.69,23.0
+Linear orig grid (validation),validation,"[0.1, 0.5, 1, 2, 5, 10, 50]",75.59,1.93,71.03,78.62,25.1
+RBF matched common C,common,"[0.1, 0.5, 1.0, 2.0, 5.0, 10.0, 50.0]",78.9,1.28,75.86,80.69,24.2
+Quantum common C,common,"[0.1, 0.5, 1.0, 2.0, 5.0, 10.0, 50.0]",75.72,2.32,71.03,79.31,24.8
