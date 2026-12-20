@@ -1,4 +1,4 @@
-# QSVM-Sonar — Phân tích và đánh giá Quantum Kernel SVM trên tín hiệu Sonar dưới nước
+# QSVM-Sonar: Phân tích và đánh giá Quantum Kernel SVM trên tín hiệu Sonar dưới nước
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![PennyLane](https://img.shields.io/badge/PennyLane-0.45%2B-purple.svg)](https://pennylane.ai/)
@@ -9,10 +9,10 @@ Repository này chứa mã nguồn thí nghiệm và số liệu nguồn (CSV) c
 
 > **Phân tích và đánh giá Quantum Kernel SVM trong bài toán phân loại tín hiệu Sonar dưới nước**
 
-**Sinh viên:** Nguyễn Trung Hiếu — MSV 24020128 — Lớp 2627I_INT3131_2  
+**Sinh viên:** Nguyễn Trung Hiếu · MSV 24020128 · Lớp 2627I_INT3131_2  
 **Giảng viên hướng dẫn:** TS. Nghiêm Nguyễn Việt Dũng  
-**Đơn vị:** Khoa Công nghệ Thông tin, Trường Đại học Công nghệ — ĐHQGHN (VNU-UET)  
-**Phiên bản số liệu:** commit `2e2a114` — https://github.com/Hezu06/QSVM-Sonar/commit/2e2a114
+**Đơn vị:** Khoa Công nghệ Thông tin, Trường Đại học Công nghệ, ĐHQGHN (VNU-UET)  
+**Phiên bản số liệu:** commit `2e2a114` (https://github.com/Hezu06/QSVM-Sonar/commit/2e2a114)
 
 ---
 
